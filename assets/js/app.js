@@ -159,10 +159,19 @@ document.addEventListener("keydown", e => {
   else if (k === "f") { EX.items[EX.idx].flag = !EX.items[EX.idx].flag; rerender(); }
 });
 
+// The way back to the atlas: pinned first in the rail at every width. It returns to the place the reader left
+// (saved by the atlas's Academy button); the atlas remembers its own map position.
+function atlasHome() {
+  let from = ""; try { from = sessionStorage.getItem("vm-from") || ""; } catch (e) {}
+  return (/\/academy(\/|$)/.test(location.pathname) ? "../" : "https://vitismundi.app/") + (/^[a-z0-9-]{2,120}$/.test(from) ? "#" + from : "");
+}
+document.addEventListener("click", e => {
+  if (e.target.closest(".toatlas") && onExam() && !EX.done && !confirm("Leave for the atlas? This exam is still running and its answers will be lost.")) e.preventDefault();
+});
 function rail() {
   const theme = document.documentElement.dataset.theme === "dark" ? "dark" : "light";
-  $("#rail").innerHTML = `<a class="brand" href="#progress">${MARK}<span><b>Vitis Mundi<br>Academy</b><i>a school for sommeliers</i></span></a>
-  <input type="file" id="restorefile" accept="application/json" hidden><nav class="nav" aria-label="Academy sections">${NAV.map(([k, n], i) => `<a href="#${k}" data-v="${k}"><span class="k">${String(i + 1).padStart(2, "0")}</span>${n}</a>`).join("")}<a class="atlas" href="https://vitismundi.app/" title="The Vitis Mundi atlas: every wine region on a 3D globe"><span class="k">&#8599;</span>The Atlas</a></nav>
+  $("#rail").innerHTML = `<a class="toatlas" href="${atlasHome()}" aria-label="Back to the atlas"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg><span><i>Back to the </i>Atlas</span></a><a class="brand" href="#progress">${MARK}<span><b>Vitis Mundi<br>Academy</b><i>a school for sommeliers</i></span></a>
+  <input type="file" id="restorefile" accept="application/json" hidden><nav class="nav" aria-label="Academy sections">${NAV.map(([k, n], i) => `<a href="#${k}" data-v="${k}"><span class="k">${String(i + 1).padStart(2, "0")}</span>${n}</a>`).join("")}</nav>
   <div class="railfoot"><button data-act="theme">${theme === "dark" ? "Switch to paper" : "Switch to night study"}</button><div class="row" style="gap:6px"><button data-act="backup">Back up progress</button><button data-act="restore">Restore</button><button data-act="reset" title="Erase all progress in this browser">Erase</button></div>
   <div>Progress lives in this browser. Back it up to move devices.</div><div>Floor track models the Court of Master Sommeliers; Analyst track models WSET and the MW. Independent and unaffiliated.</div></div>`;
   route();

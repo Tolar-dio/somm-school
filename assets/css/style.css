@@ -37,8 +37,8 @@ button{font:inherit;color:inherit}
 .rail{position:sticky;top:0;height:100vh;padding:26px 16px 20px;padding-left:max(16px,env(safe-area-inset-left));display:flex;flex-direction:column;gap:6px;border-right:1px solid var(--line);background:var(--bg2)}
 .brand{display:flex;gap:12px;align-items:center;padding:0 8px 22px;text-decoration:none;color:var(--ink)}
 .brand b{font-family:var(--f-display);font-weight:600;font-size:23px;line-height:1.02;letter-spacing:-.2px;display:block}
-.nav a.atlas{margin-top:14px;border-top:1px solid var(--line);padding-top:14px;color:var(--gold)}
-.nav a.atlas .k{color:var(--gold)}
+.toatlas{display:flex;align-items:center;gap:7px;margin:0 0 20px;padding:10px 12px;min-height:44px;box-sizing:border-box;border-radius:var(--r);background:var(--garnet);color:var(--on-garnet);font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap;flex:none}
+.toatlas:hover{background:var(--garnet2)}.toatlas:active{opacity:.8}.toatlas i{font-style:normal}
 .brand i{font-family:var(--f-display);font-style:italic;color:var(--gold);font-size:13px;display:block;margin-top:5px}
 .nav{display:flex;flex-direction:column;gap:1px}
 .nav a{display:grid;grid-template-columns:26px 1fr;align-items:center;padding:9px 10px;border-radius:var(--r);color:var(--ink2);text-decoration:none;font-size:15px;font-weight:500;border:1px solid transparent}
@@ -299,7 +299,7 @@ body.hosting .shell{grid-template-columns:minmax(0,1fr)}
 @media (max-width:900px){
   .shell{grid-template-columns:minmax(0,1fr)}
   .rail{position:sticky;top:0;height:auto;z-index:20;flex-direction:row;align-items:center;padding:10px 12px;padding-top:max(10px,env(safe-area-inset-top));border-right:none;border-bottom:1px solid var(--line);padding-left:max(12px,env(safe-area-inset-left));padding-right:0;background:var(--bg2)}
-  .nav a.atlas{margin:0;border-top:0;padding-top:9px}.brand{padding:0 4px 0 0;flex:none}.brand span,.railfoot{display:none}
+  .toatlas{margin:0;padding:8px 13px 8px 8px;gap:3px}.toatlas i{display:none}.brand{padding:0 4px 0 0;flex:none}.brand span,.railfoot{display:none}
   .nav{flex-direction:row;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none;padding-right:34px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 34px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 34px),transparent)}.nav::-webkit-scrollbar{display:none}
   .nav a{grid-template-columns:1fr;padding:7px 10px;font-size:14px;white-space:nowrap}.nav a .k{display:none}.nav a.on{box-shadow:inset 0 -2px 0 var(--garnet)}
   table.t{font-size:13.5px}table.t th,table.t td{padding:8px 9px}
