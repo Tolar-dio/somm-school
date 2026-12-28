@@ -505,7 +505,7 @@ body:`
 
 
 <h3>Beyond Riesling</h3>
-<p>Germany has about 103,000 hectares, two-thirds of them white. Riesling is the leader at about 23%, which is about 45% of the world's Riesling. Spätburgunder is second: Germany is the world's third-largest grower of Pinot Noir.</p>
+<p>Germany has about 102,000 hectares, 70% of them white. Riesling is the leader at about 23%, which is about 45% of the world's Riesling. Spätburgunder is second: Germany is the world's third-largest grower of Pinot Noir.</p>
 <table class="t"><tr><th>Grape</th><th>Character</th></tr>
 <tr><td>Müller-Thurgau</td><td>Bred in 1882 from Riesling and Madeleine Royale; soft, floral, early</td></tr>
 <tr><td>Silvaner</td><td>Earthy, restrained, at its best in Franken</td></tr>

@@ -316,7 +316,7 @@ body:`
 <p>The second-cheapest wine has been studied specifically, and the common belief that it is always the worst value has not been confirmed: the largest percentage markups tend to fall in the lower middle of the list. The lesson for a buyer is to make sure that the wines guests are most likely to choose for reasons of caution are ones the house is proud of.</p>
 
 <h3>The US three-tier system, worked</h3>
-<p>Producer FOB $30 a bottle; a distributor margin of 33% takes it to about $44.78 wholesale; a retailer's margin of the same size brings the shelf price to about $66.83. A restaurant at 3x wholesale lists it near $134. 17 states (plus parts of four others) are <b>control states</b>; in six, including Pennsylvania and Utah, the state is the sole wholesaler of wine and spirits. <b>Direct-to-consumer</b> winery shipping is legal in 49 states (Mississippi from July 2025, Delaware from August 2026, with tight limits); only Utah still bans it. DTC shipped 6.4 million cases in 2024 and fell 12% in early 2025.</p>
+<p>Producer FOB $30 a bottle; a distributor margin of 33% takes it to about $44.78 wholesale; a retailer's margin of the same size brings the shelf price to about $66.83. A restaurant at 3x wholesale lists it near $134. 17 states (plus parts of four others) are <b>control states</b>; in six, including Pennsylvania and Utah, the state is the sole wholesaler of wine and spirits. <b>Direct-to-consumer</b> winery shipping is legal in 49 states (Mississippi from July 2025, Delaware from August 2026, with tight limits); only Utah still bans it. DTC shipped 5.4 million cases in 2025, down 15% from 6.4 million in 2024, the steepest fall on record.</p>
 
 
 <h3>Why three tiers exist</h3>
@@ -355,7 +355,7 @@ body:`
 <tr><td>World production (OIV)</td><td>227 million hL in 2025, barely above 2024's 225 million, the lowest in over 60 years</td></tr>
 <tr><td>World consumption</td><td>208 million hL in 2025, down 2.7% from 213 million in 2024; the lowest since the early 1960s</td></tr>
 <tr><td>World exports</td><td>€33.8 billion in 2025 (down 6.7%) at €3.56/L, after a record €3.60/L in 2024</td></tr>
-<tr><td>UK duty</td><td>Strength-based since August 2023; wine 8.5-22% pays £30.62 per litre of pure alcohol from 1 February 2026 (about £2.87 on a 12.5% bottle, before VAT). The 11.5-14.5% easement ended February 2025.</td></tr>
+<tr><td>UK duty</td><td>Strength-based since August 2023; wine 8.5-22% pays £30.62 per litre of pure alcohol from 1 February 2026 (about £2.87 on a 12.5% bottle, before VAT), rising to £32.01 on 1 February 2027 (about £3.00). The 11.5-14.5% easement ended February 2025.</td></tr>
 <tr><td>China tariffs</td><td>0% for FTA partners including Australia (since March 2024) and South Africa (May 2026); 14% for the EU; 39% for the US</td></tr>
 <tr><td>Liv-ex Fine Wine 100</td><td>326.31 on 30 September 2026: up 4.35% over one year, down 10.46% over five</td></tr></table>
 <p>The essay arc: volume falling, export value slipping in 2025 after record prices per litre in 2024, DTC shrinking since 2022, and a fine-wine market stabilizing in 2026.</p>
@@ -405,7 +405,7 @@ quiz:[
 [2,"Wine Spectator's Award of Excellence now requires at least:","75 selections",["50 selections","90 selections","120 selections"],"Older materials say 90."],
 [2,"Bordeaux courtiers usually earn:","2% commission, paid by the négociant",["10% commission, paid by the château","A flat fee per barrel sold","5% commission, paid by the importer"],"La Place de Bordeaux."],
 [2,"OIV's 2024 world production was:","The lowest in over 60 years",["A record high","Flat on 2023","The highest since 2004"],"About 225 million hL; 2025 was barely higher at 227 million."],
-[3,"From February 2026, UK duty on wine at 8.5-22% is:","£30.62 per litre of pure alcohol",["A flat £2.67 on every bottle","15% of the declared import value","£10 per litre of finished wine"],"Strength-based since 2023."],
+[3,"From February 2026, UK duty on wine at 8.5-22% is:","£30.62 per litre of pure alcohol",["A flat £2.67 on every bottle","15% of the declared import value","£10 per litre of finished wine"],"Strength-based since 2023. The rate rises to £32.01 on 1 February 2027."],
 [2,"Cash-margin pricing means:","A fixed dollar markup per bottle",["Three times cost on every bottle","Matching the restaurant next door","Charging more for older vintages"],"Better wines become better values."],
 [2,"On an £8 UK bottle, roughly how much is left for the producer and the wine?","About £1",["About £4","About £6","Nothing"],"Duty and VAT take over half; retail margin and packaging take most of the rest."],
 [2,"Why does paying a little more buy much more wine in the UK?","Duty is a flat amount per bottle",["VAT falls as price rises","Retailers take no margin on dear wine","Shipping is free above £10"],"The tax stays fixed, so more of each extra pound reaches the wine."],
