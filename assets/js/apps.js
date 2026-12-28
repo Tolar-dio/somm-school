@@ -12,6 +12,8 @@ function appLoad(src) {
     const s = document.createElement("script"); s.src = src; s.onload = fin; s.onerror = fin; document.head.appendChild(s);
   }));
 }
+// A failed download is forgotten, so opening the list again tries again.
+function appRetry(cc) { Object.keys(appLoads).forEach(k => { if (k.includes("/" + cc + ".js") || k.includes("/full/" + cc + "/")) { delete appLoads[k]; delete appDone[k]; } }); }
 function appNeed(cc, rslugs) {
   const ps = [], need = src => { if (!appDone[src]) ps.push(appLoad(src)); };
   if (!APX[cc]) need(`assets/js/appellations/${cc}.js`);

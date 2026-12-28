@@ -378,3 +378,23 @@ body.hosting .shell{grid-template-columns:minmax(0,1fr)}
   .shell{display:block}main{padding:0}.card,.lens{box-shadow:none;break-inside:avoid}.reveal{filter:none!important}
   .prose{font-size:11.5pt;line-height:1.5}h1{font-size:26pt}a{color:inherit;text-decoration:none}
 }
+
+/* The ledger: appellations and sub-areas under a region lesson */
+.ledger{margin:44px 0 10px}
+.led{border-top:1px solid var(--line)}.led:last-child{border-bottom:1px solid var(--line)}
+.led>summary{cursor:pointer;padding:13px 2px;min-height:46px;font-family:var(--f-display);font-size:18px;font-weight:600}
+.led[open]>summary{color:var(--garnet)}
+.ledin{padding:0 0 18px}
+.ledsub{margin:18px 0 4px}
+.ledrow{border-top:1px solid var(--line);font-size:14.5px;line-height:1.5}
+div.ledrow{padding:11px 10px}
+.ledrow>summary{cursor:pointer;list-style:none;padding:10px;min-height:44px}
+.ledrow>summary::-webkit-details-marker{display:none}
+.ledrow>summary span{display:block;color:var(--muted);font-size:13.5px}
+.ledrow[open]{background:var(--surface)}.ledrow[open]>summary b{color:var(--garnet)}
+.ledrow>p{margin:4px 10px 12px}.ledrow .tw{margin:0 10px 10px}
+.ledrow table.kv td{padding:7px 6px 7px 0;overflow-wrap:anywhere}.ledrow table.kv td:first-child{width:36%}
+
+/* Field notes: sub-areas, sizes and rules set small beside the story */
+.prose .fine{margin:18px 0 30px;padding:2px 0 2px 16px;border-left:2px solid var(--line2);font-size:14.5px;line-height:1.62;color:var(--ink2)}
+.prose .fine p{font-size:inherit;line-height:inherit;margin:0 0 10px}.prose .fine p:last-child{margin-bottom:0}
