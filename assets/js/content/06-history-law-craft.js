@@ -288,12 +288,12 @@ body:`
 <table class="t"><tr><th>Place</th><th>Variety</th><th>Vintage</th><th>Region</th></tr>
 <tr><td>European Union</td><td>85%</td><td>85%</td><td>100% for a PDO; 85% for a PGI</td></tr>
 <tr><td>United States</td><td>75%</td><td>95% with an AVA; 85% otherwise</td><td>85% for an AVA; 75% for a state or county</td></tr>
-<tr><td>Australia, New Zealand, South Africa</td><td>85%</td><td>85%</td><td>85%</td></tr>
+<tr><td>Australia, New Zealand</td><td>85%</td><td>85%</td><td>85%</td></tr> <tr><td>South Africa</td><td>85%</td><td>85%</td><td>100% for a Wine of Origin area</td></tr>
 <tr><td>Chile</td><td>75%</td><td>75%</td><td>75% (85% on exports to the EU)</td></tr>
 <tr><td>Argentina</td><td>85%</td><td>85%</td><td>85%</td></tr></table>
 <p>EU sweetness terms for still wine: <b>dry</b> is up to 4 g/L of sugar, or up to 9 g/L when acidity is high enough; <b>medium dry</b> up to 12; <b>medium</b> up to 45; <b>sweet</b> above 45.</p>
 
-<p>The table has a pattern that makes it easier to hold. Europe and most of the southern hemisphere use 85 percent for everything. The United States is the outlier with 75 percent for variety, and Chile uses 75 at home but meets the European figure on wines it exports there. The percentages exist because blending is normal and useful: a small share of another grape or another year can improve a wine, and the law draws the line at the point where the label would mislead.</p>
+<p>The table has a pattern that makes it easier to hold. Europe and most of the southern hemisphere use 85 percent for variety and vintage. For origin, a European PDO and South Africa's Wine of Origin go further and require 100 percent. The United States is the outlier with 75 percent for variety, and Chile uses 75 at home but meets the European figure on wines it exports there. The percentages exist because blending is normal and useful: a small share of another grape or another year can improve a wine, and the law draws the line at the point where the label would mislead.</p>
 
 <h3>Decoding labels: a field guide</h3>
 <ul><li><b>Burgundy:</b> the smaller the name, the higher the level. "Bourgogne" (regional) &lt; "Gevrey-Chambertin" (village) &lt; "Gevrey-Chambertin 1er Cru Clos Saint-Jacques" &lt; "Chambertin" (Grand Cru, vineyard name only).</li>

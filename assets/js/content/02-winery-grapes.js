@@ -1076,7 +1076,7 @@ body:`
 `,
 floor:`<p>CMS Certified matching item example: pair Valpolicella, Bandol, Tokaj and Gigondas with Corvina, Mourvèdre, Furmint and Grenache. Practice these as fast lookups.</p>`,
 analyst:`<p>Many of these (Garganega, Fiano, Aglianico, Xinomavro, Agiorgitiko, Assyrtiko) are named in the WSET Level 3 specification. Xinomavro (Naoussa), Agiorgitiko (Nemea) and Assyrtiko (Santorini) are the three Greek wines on the Level 3 list.</p>`,
-terms:[["Garganega","White grape of Soave."],["Aglianico","Tannic southern Italian red; Taurasi, Vulture."],["Mencía","Red of Bierzo and Ribeira Sacra."],["Xinomavro","Tannic, high-acid red of Naoussa, Greece."],["Blaufränkisch","Austrian red; Kékfrankos in Hungary, Lemberger in the US."],["Sagrantino","Very tannic red grape of Montefalco in Umbria."],["Petit Manseng","Thick-skinned grape of Jurançon, used for sweet wines."],["Plavac Mali","Dalmatia's main red grape, an offspring of Zinfandel."],["Saperavi","Georgia's red-fleshed, deeply colored red grape."],["Carricante","White grape of Etna Bianco."],["Encruzado","The quality white grape of the Dão."]],
+terms:[["Garganega","White grape of Soave."],["Aglianico","Tannic southern Italian red; Taurasi, Vulture."],["Mencía","Red of Bierzo and Ribeira Sacra."],["Xinomavro","Tannic, high-acid red of Naoussa, Greece."],["Blaufränkisch","Austrian red; Kékfrankos in Hungary, Lemberger in the US."],["Sagrantino","Very tannic red grape of Montefalco in Umbria."],["Petit Manseng","Thick-skinned grape of Jurançon, used for sweet wines."],["Plavac Mali","Dalmatia's main red grape, a close relative of Zinfandel."],["Saperavi","Georgia's red-fleshed, deeply colored red grape."],["Carricante","White grape of Etna Bianco."],["Encruzado","The quality white grape of the Dão."]],
 quiz:[
 [1,"Match Valpolicella with its main grape:","Corvina",["Mourvèdre","Furmint","Grenache"],"From the official CMS matching example."],
 [1,"Match Bandol with its main grape:","Mourvèdre",["Corvina","Furmint","Grenache"],"Bandol reds require at least 50% Mourvèdre."],
@@ -1091,7 +1091,7 @@ quiz:[
 [2,"Jurançon is made mainly from:","Petit Manseng and Gros Manseng",["Mauzac and Chenin","Jacquère and Altesse","Sémillon and Muscadelle"],"Petit Manseng's thick skins let it shrivel on the vine for sweet wines."],
 [3,"Pale color, high acid, firm tannin and a smoky, sour-cherry nose from a volcano suggest:","Nerello Mascalese",["Aglianico","Nero d'Avola","Primitivo"],"Etna Rosso. Aglianico is deep-colored."],
 [2,"Hondarrabi Zuri is the grape of:","Txakoli",["Rías Baixas","Rueda","Ribeiro"],"The sharp, lightly sparkling white of the Basque coast."],
-[2,"Plavac Mali is grown in:","Dalmatia, Croatia",["Georgia","Northern Greece","Slovenia"],"Dingač and Postup on the Pelješac peninsula. It is an offspring of Zinfandel."],
+[2,"Plavac Mali is grown in:","Dalmatia, Croatia",["Georgia","Northern Greece","Slovenia"],"Dingač and Postup on the Pelješac peninsula. It is a close relative of Zinfandel."],
 [2,"Bobal is the main grape of:","Utiel-Requena",["Bierzo","Priorat","Toro"],"A dark, fresh red from inland Valencia."],
 [3,"Fennel and bay leaf with a bitter finish in a Spanish white suggest:","Verdejo",["Albariño","Godello","Viura"],"Rueda. Albariño is peachy and saline."]
 ]});

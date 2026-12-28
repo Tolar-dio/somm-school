@@ -214,7 +214,7 @@ quiz:[
 [2,"Pinot Gris is best described as:","A color mutation of Pinot Noir",["A crossing of Pinot Noir and Riesling","A hybrid bred for cold","A clone of Chardonnay"],"Pinot Noir, Gris, Blanc and Meunier are forms of one variety."],
 [2,"Müller-Thurgau is a crossing of Riesling and:","Madeleine Royale",["Silvaner","Gewürztraminer","Chasselas"],"Bred by Hermann Müller in 1882. It was long believed to be Riesling × Silvaner until DNA testing."],
 [2,"A hybrid differs from a crossing because it:","Has a parent from another Vitis species",["Has two vinifera parents","Is a mutation of one variety","Is grown from a single mother vine"],"Vidal and Seyval Blanc are hybrids; Müller-Thurgau and Pinotage are crossings."],
-[3,"Zinfandel is genetically identical to Puglia's Primitivo and Croatia's:","Tribidrag",["Plavac Mali","Pošip","Teran"],"Also called Crljenak Kaštelanski. Plavac Mali is one of its offspring."],
+[3,"Zinfandel is genetically identical to Puglia's Primitivo and Croatia's:","Tribidrag",["Plavac Mali","Pošip","Teran"],"Also called Crljenak Kaštelanski. Plavac Mali is a close relative."],
 [3,"Which grape is a teinturier?","Alicante Bouschet",["Aglianico","Petit Verdot","Tannat"],"It has red flesh. Saperavi and Dunkelfelder are others."],
 [2,"Steen is the traditional South African name for:","Chenin Blanc",["Sémillon","Colombard","Sauvignon Blanc"],"Chenin Blanc is South Africa's most planted grape."]
 ]});
@@ -334,7 +334,7 @@ body:`
 
 <h3>The business</h3>
 <p>France makes and drinks more rosé than any other country: about a third of world production and a third of consumption. Spain is the largest exporter by volume. The United States and Italy follow as producers. World consumption was about 18.5 million hectoliters in 2023. It has slipped since a peak in 2019, though less than wine as a whole.</p>
-<p>Provence has changed its market completely. Ten years ago about a sixth of its rosé was exported. Now more than two-fifths is, and the United States is Provence's largest export market, taking nearly a third of what leaves France. Provence makes only about one bottle in twenty of the world's rosé, and sets the style and the price for the rest.</p>
+<p>Provence has changed its market completely. Ten years ago about a sixth of its rosé was exported. Now more than two-fifths is, and the United States is Provence's largest export market, taking more than a third of what leaves France. Provence makes only about one bottle in twenty of the world's rosé, and sets the style and the price for the rest.</p>
 <p>Most rosé is sold and drunk within a year or two of harvest, so vintage on the list matters: last year's is right, three years old usually is not, except for Bandol, Tavel and oak-aged examples. For a buyer this makes rosé a perishable product. Order what will sell in a season, and clear the old vintage before the new one arrives in spring.</p>
 
 <h3>Tasting rosé</h3>

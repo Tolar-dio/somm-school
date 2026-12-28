@@ -269,6 +269,13 @@
    "expect": [
     "10"
    ]
+  },
+  {
+   "fact": "Santorini dry white: minimum Assyrtiko (raised from 75 in 2022)",
+   "pattern": "whites at least (\\d+)% Assyrtiko|dry white must be at least (\\d+) percent Assyrtiko",
+   "expect": [
+    "85"
+   ]
   }
  ]
 }

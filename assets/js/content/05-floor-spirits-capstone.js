@@ -507,7 +507,7 @@ body:`
 <h3>Key formulas</h3>
 <ul><li><b>Cost of Goods Sold (COGS)</b> = Beginning Inventory + Purchases - Ending Inventory.</li>
 <li><b>Cost percentage</b> = COGS / Sales. A wine program typically targets roughly 25-35%.</li>
-<li><b>Price from cost %</b> = Cost / Target cost %. A bottle costing $20 at a 30% target sells for about $66.</li>
+<li><b>Price from cost %</b> = Cost / Target cost %. A bottle costing $20 at a 30% target sells for about $67.</li>
 <li><b>Pour cost</b>: cost per pour = bottle cost / pours per bottle. Glass price = cost per pour / target pour cost %.</li></ul>
 <p><b>Worked example (from the CMS Certified guide style):</b> a bottle costs $30, you get 5 pours, and the pour-cost target is 33%. Cost per pour = $6. Price = $6 / 0.33 ≈ <b>$18</b> per glass.</p>
 
