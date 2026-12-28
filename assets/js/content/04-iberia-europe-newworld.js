@@ -2,77 +2,109 @@
 L.push({id:"r8", unit:"R3", title:"Spain", mins:20,
 summary:"Why Spain is high, dry and old-vined, how aging terms came to define its wine, and the regions and grapes that matter, from Rioja to the Atlantic coast.",
 body:` 
-<p>Spain has more land under vine than any other country, and for a long time that was the most interesting thing anybody found to say about it. Much of it is up on the Meseta, the high plateau in the middle, where it's savagely hot in July and freezing in January and the vines stand far apart so that each can find something to drink.</p>
-<p>But Spain also did a thing for the drinker that hardly anyone else would. The old houses kept their wine back until it was ready, for years, in their own cellars and at their own expense, and then printed the waiting on the label: Crianza, Reserva, Gran Reserva. That was the whole country's idea of quality. Since the 1980s a restless generation has been arguing that where a wine comes from matters more than how long it sat still. Both sides have a case, which is what makes Spain such good company at the moment.</p>
+<p>The best way to learn about Spain is to be invited to lunch. So let's say you have been. The people are invented and so is the table, but the wines are real, and so is everything that gets said about them.</p>
+<p>It's a Sunday in June, in Haro, in Rioja, and you were told two o'clock. At a quarter past three you sit down. At the head of the table is Fermín, who is seventy-eight and spent fifty of those years in the cellars down by the railway station. Next to you is his niece Inés, who grows Garnacha on a granite hillside west of Madrid from vines nobody else wanted. They're very fond of each other. They haven't agreed about wine since she was nineteen.</p>
 
-<h3>The fact that explains Spain</h3>
-<p>Spain is a high, dry country, and nearly everything about its wine follows from that. The center of the peninsula is a plateau, the Meseta, six hundred to a thousand meters above the sea and ringed by mountains that keep out the rain. Summers reach forty degrees and winters fall well below freezing; rainfall in much of it is under four hundred millimeters a year. Vines survive there by being planted far apart, sometimes fewer than a thousand to the hectare, as low free-standing bushes that shade their own trunks and share what water there is. Such a vineyard yields very little. Spain has more land under vine than any country in the world and makes less wine than Italy or France, because its average yield is about half of theirs.</p>
-<p>Two consequences shaped the industry. Cheap land and low yields made Spain for a century the supplier of strong, dark blending wine to the rest of Europe, sold in bulk by cooperatives. And the heat, the lack of refrigeration and the habit of long storage in wood produced a taste for old, mellow, oxidized wines, which is why Spanish law classifies wine by how long it has been aged before anything else. The modern history of Spanish wine is the story of how both of these were overturned: how growers came to value the old, low-yielding vineyards for what they are, and how the definition of quality moved from the cellar to the vineyard.</p>
+<h3>Something to begin with</h3>
+<p>There's jamón, and there are fried things in a paper napkin, and Fermín is easing the cork out of a bottle of <strong>Cava</strong>.</p>
+<p>"Eighteen seventy-two," he says. "Josep Raventós, of the Codorníu family. He'd seen what they did in Champagne, he went home to Sant Sadurní and did the same in the bottle with the grapes he had. Three of them. Macabeo for the fruit. Parellada for finesse, from up the hill. Xarel·lo for some backbone, and that taste of herbs."</p>
+<p>"It's not Champagne, though," says Inés, to you. "It's warm there. The grapes get ripe. So it's softer, less acid, a bit earthy. Then two enormous companies sold it so cheap for so long that people think it's a thing you give to guests you don't like. Some of the best growers have left. They call themselves <b>Corpinnat</b> now."</p>
+<p>"They'll be back," says Fermín.</p>
+<p>"They won't."</p>
 
-<h3>Law</h3>
-<p>From the top: <b>Vino de Pago</b> (single estate), <b>DOCa/DOQ</b> (only Rioja and Priorat), <b>DO</b>, <b>Vino de la Tierra</b>, <b>Vino</b>. National minimum aging for reds: Crianza 2 years (6 months in oak), Reserva 3 years (1 in oak), Gran Reserva 5 years (18 months in oak). Rioja is stricter:</p>
-<table class="t"><tr><th>Rioja red</th><th>Total minimum</th><th>In oak (225 L)</th><th>Back-label seal</th></tr>
-<tr><td>Joven / Genérico</td><td>None</td><td>None</td><td>Green</td></tr>
-<tr><td>Crianza</td><td>24 months</td><td>12 months</td><td>Red</td></tr>
-<tr><td>Reserva</td><td>36 months</td><td>12 months (+6 in bottle)</td><td>Garnet</td></tr>
-<tr><td>Gran Reserva</td><td>60 months</td><td>24 months (+24 in bottle)</td><td>Blue</td></tr></table>
-
-
-<h3>What the aging terms meant, and what they mean now</h3>
-<p>The words Crianza, Reserva and Gran Reserva are a promise about time. They tell the buyer that the producer has kept the wine in barrel and then in bottle for a set period and is releasing it ready to drink. This reverses the usual arrangement, in which the buyer pays for a young wine and stores it. It suited a country where few households had cellars, and it gave Spanish wine a clear identity in export markets: a Gran Reserva from a good house is a mature wine of ten years or more at the price of a young one from elsewhere.</p>
-<p>The weakness of the system is that it says nothing about where the wine was grown or how good the grapes were. Any wine that has spent the required months in oak may carry the term, and the time in wood can disguise ordinary fruit. From the 1990s a group of producers began making wines from their best vineyards, aged for a shorter time in new French barrels and sold without any aging term, at prices above those of the Gran Reservas. They were called <em>vinos de autor</em> or <em>alta expresión</em>. The logic of place has since been written into law in the leading regions, and the two systems now sit side by side: a label may say both where a wine comes from and how long it was aged.</p>
-
-<h3>Rioja: how it was made</h3>
-<p>Rioja lies in the upper valley of the Ebro, a hundred kilometers from the Atlantic and cut off from it by the Sierra de Cantabria, which stops the rain and the cold wind. It stands at a meeting of climates. The western end, Rioja Alta and Rioja Alavesa, at four to seven hundred meters, receives enough Atlantic influence to be mild and moderately wet, and its clay and limestone soils suit Tempranillo, which ripens early and wants a cool site. The eastern end, lower and open to the Mediterranean down the Ebro, is hot and dry, and suits Garnacha, which needs heat. The classic Rioja was a blend of the two, the structure and acidity of Tempranillo from the west filled out with the warmth of Garnacha from the east, with a little Graciano for scent and Mazuelo for acid.</p>
-<p>The style dates from the 1850s and 1860s and was imported. Two aristocrats who had lived in Bordeaux, the Marqués de Murrieta and the Marqués de Riscal, brought back its methods: fermenting destemmed grapes in large vats and aging the wine in 225-liter barrels. Then came the accident that made the region. Mildew and phylloxera devastated the vineyards of Bordeaux from the 1860s, and French merchants came over the Pyrenees looking for wine to replace what they had lost. The railway reached Haro in 1864, and the great houses of the town were founded around its station in the following decades to supply them. When phylloxera finally reached Rioja about 1900 and the French had replanted, the export trade collapsed, but the method remained.</p>
-<p>The Riojans made two changes to it. They used American oak, which was cheaper because of Spain's trade with its former colonies, and which gives the vanilla, coconut and dill notes of traditional Rioja. And they left the wine in barrel far longer than Bordeaux did, for years, racking it repeatedly from cask to cask, so that it lost its fruit and took on the tawny color and the leather and tobacco flavors of slow oxidation. The trade was organized around this. Thousands of small growers sold grapes or young wine to a few large houses, which blended across the region and did the aging. That structure explains why Rioja was classified by time in the cellar and why, until 2017, a label could not name a village or a vineyard.</p>
-<div class="glance"><h4>At a glance</h4>
-<p>Three zones: <b>Rioja Alta</b> (higher, cooler, Atlantic-influenced), <b>Rioja Alavesa</b> (Basque, chalky clay, elegant), <b>Rioja Oriental</b> (warmer, Garnacha). Grapes: Tempranillo, Garnacha, Graciano, Mazuelo (Carignan), Maturana; white Viura. In the 1860s Bordeaux merchants fleeing phylloxera and oidium brought barrique aging; Riojans used cheaper American oak, giving the classic dill, coconut and vanilla. Traditionalists: López de Heredia, La Rioja Alta, CVNE, Muga. Since 2017, labels can show zone, municipality and <b>Viñedo Singular</b>.</p>
-</div>
-
-<h3>The Duero: the same grape, a harsher place</h3>
-<p>The Duero crosses the northern Meseta at 750 to 1,000 meters, and Ribera del Duero is among the highest red wine regions in Europe. The climate is as extreme as any that grows fine wine. Winters are long and bitterly cold, frost is possible into May and again from September, the growing season is short, and in summer the temperature may swing twenty degrees between afternoon and night. Tempranillo here, called Tinto Fino, has adapted with smaller berries and thicker skins. The cold nights preserve acidity and the fierce daytime sun builds color and tannin, so the wine is darker, firmer and more concentrated than Rioja, with black fruit where Rioja has red.</p>
-<p>For a century the region was one estate. Vega Sicilia was founded in 1864 by a landowner who had studied in Bordeaux and planted Cabernet, Merlot and Malbec beside the local grape; its wine, aged for ten years in cask and bottle before release, was the most expensive in Spain and almost the only one from the district that was bottled at all. Everything else was made by cooperatives as pale rosé for local drinking. The change came when a grower at Pesquera began in the 1970s to bottle a pure red Tempranillo, which an American critic compared with the great wines of Pomerol. The appellation was created in 1982, when there were about 5,000 hectares of old vines and a handful of wineries. There are now more than 27,000 hectares and over three hundred wineries, and the challenge is that much of the new planting is on the fertile valley floor, on trellises, with clones chosen for yield.</p>
-<p><strong>Toro</strong>, downstream, is lower, hotter and drier, with sandy soils in which many vines survive on their own roots, and its Tempranillo is the most powerful of all. <strong>Rueda</strong>, between them, was a region of fortified, sherry-like wine until the 1970s, when a Rioja house looking for a source of fresh white identified the local Verdejo, picked at night and fermented cold, as the answer. It is now Spain's best-selling white wine.</p>
-<div class="glance"><h4>At a glance</h4>
-<ul><li><b>Ribera del Duero:</b> 700-1,000 m altitude, extreme continental climate with huge diurnal swings. Tempranillo (Tinto Fino / Tinta del País): deeper, more tannic, more black fruit than Rioja. Vega Sicilia Único (the legend, aged 10 years before release), Pingus, Pesquera.</li>
-<li><b>Toro:</b> hotter, powerful Tinta de Toro.</li>
-<li><b>Rueda:</b> Verdejo; crisp, herbal white.</li></ul>
-</div>
-
-<h3>The northeast: Priorat and Cava, two inventions</h3>
-<p><strong>Priorat</strong> is a ring of steep hills inland from Tarragona, named for the Carthusian priory that farmed it from the twelfth century. Its soil is <em>llicorella</em>, a dark, brittle slate that splits into plates, glitters with mica and contains almost no organic matter. Rain runs through it. Vine roots follow the cracks down ten meters or more in search of water, and the old Garnacha and Cariñena bushes that grow there give a kilogram of fruit or less each, with great concentration and a marked mineral character. After phylloxera the district was nearly abandoned; the population fell by two thirds and the terraces went back to scrub.</p>
-<p>In 1989 five friends, among them René Barbier and Álvaro Palacios, pooled their grapes from a few plots around the village of Gratallops and made a wine together, each bottling a share under his own label. Within ten years the wines were among the most highly praised in Spain, and one of them, from a small north-facing plot of old Garnacha, the most expensive. Priorat was raised to Spain's top category in 2009, the second region after Rioja. It has under 2,000 hectares and yields that are among the lowest in Europe.</p>
-<p><strong>Cava</strong> was a deliberate imitation that became something of its own. In 1872 Josep Raventós, of the Codorníu family at Sant Sadurní d'Anoia, having seen Champagne, made a bottle-fermented sparkling wine from the local white grapes. The three traditional varieties each do a job: Macabeo gives delicate fruit, Parellada finesse and acidity from the higher vineyards, and Xarel·lo body, a herbal grip and the capacity to age. The climate is Mediterranean, so the grapes ripen fully and the wines are softer and lower in acid than Champagne, with an earthy note. Two very large firms came to dominate, selling at low prices, and the name suffered. The quarrel that followed, over whether a wine defined by a method and made across several regions can express a place, is treated in the next chapter but one.</p>
-<div class="glance"><h4>At a glance</h4>
-<ul><li><b>Priorat DOCa:</b> steep terraces of <b>llicorella</b> (dark slate and quartz). Old-vine Garnacha and Cariñena; dense, mineral, high alcohol. Revived in the late 1980s by René Barbier and Álvaro Palacios (L'Ermita).</li>
-<li><b>Penedès and Cava:</b> Cava is a DO spread across Spain but about 95% from Penedès. Traditional method, minimum 9 months on lees; Reserva 18, Gran Reserva 30; <b>Cava de Paraje Calificado</b> single-site tier. Some top growers left to form <b>Corpinnat</b>.</li>
-<li><b>Navarra</b> (rosado, Garnacha), <b>Campo de Borja, Calatayud</b> (old-vine Garnacha value).</li></ul>
-</div>
-
-<h3>Green Spain: the Atlantic exception</h3>
-<p>The northwest corner breaks every rule of Spanish wine. Galicia is green, mild and very wet, with over 1,500 millimeters of rain a year on the coast, and its problem is rot and not drought. In Rías Baixas the vines are trained two meters high on pergolas held up by granite posts, so that air circulates beneath the fruit and the bunches dry after rain. The holdings are tiny, a few rows behind a house, and thousands of growers sell to a few dozen wineries. <strong>Albariño</strong>, small-berried and thick-skinned, resists the damp, ripens with high acidity, and on the granite sand of the coast gives a white with peach and citrus and a salty finish. It was scarcely bottled before the 1980s. Inland, as the rain lessens and the heat increases, the grapes change: Treixadura in Ribeiro, Godello in Valdeorras, and the red Mencía on the slate terraces above the gorges of the Sil and in Bierzo, where it gives a fragrant, medium-bodied red that has drawn comparison with Cabernet Franc and Pinot Noir.</p>
+<h3>What came by the sea road</h3>
+<p>Two cousins have driven over from the coast with a cool box. First there are anchovies and a green bottle of <b>Txakoli</b>, which one of them pours from as high as his arm will go, to wake up the bubbles, and mostly hits the glass. Then an octopus, and <strong>Albariño</strong>.</p>
+<p>If your picture of Spain is brown, this will confuse you. The northwest is as green as Ireland. In Galicia, on the coast, more than 1,500 millimeters of rain come down in a year, and a grower lies awake over rot, not drought. In <b>Rías Baixas</b> they train the vines over granite posts two meters high, so you walk about underneath, and the wind can get in and dry the bunches. Hardly anybody has more than a few rows behind the house. Albariño has small berries and thick skins and puts up with it, and tastes of peach and lemon with a lick of salt.</p>
+<p>"Nobody bottled that before the 1980s," Fermín says. "They drank it out of bowls."</p>
+<p>Go inland and the rain eases off, and the grapes change: Treixadura in Ribeiro, and in Valdeorras <b>Godello</b>, which has the weight for a serious dinner. Then you come to slate, and gorges so steep that they bring the grapes out by boat, and a red called <strong>Mencía</strong>, in <b>Ribeira Sacra</b> and <b>Bierzo</b>. Inés has brought one. It smells of cherries and violets and wet stone. Fermín looks at it against the light, says it's very pretty, and asks when the wine is coming.</p>
 <div class="glance"><h4>At a glance</h4>
 <ul><li><b>Rías Baixas</b> (Galicia): Albariño, no oak, saline. Subzones include Val do Salnés and O Rosal.</li>
 <li><b>Ribeiro, Valdeorras</b> (Godello), <b>Ribeira Sacra</b> and <b>Bierzo</b> (Mencía on vertiginous slopes).</li>
 <li><b>Txakoli</b> (Basque): spritzy, poured from height.</li></ul>
 </div>
 
-<h3>The southeast</h3>
-<p><b>Jumilla, Yecla, Alicante</b>: Monastrell (Mourvèdre), ripe and powerful. <b>La Mancha</b>: the largest DO in the world by area; Airén and Tempranillo (Cencibel).</p>
+<h3>Fermín's bottle</h3>
+<p>He has had it standing up since Thursday. There's fine gold wire round it, and he takes this off slowly, because he likes to be asked about it. The Marqués de Riscal thought of it in the nineteenth century. People had been filling his empties with rubbish and selling them again, and you couldn't get at the cork without breaking the net.</p>
+<p>It's a <b>Gran Reserva</b>, from Rioja, more than twenty years old. It has gone the color of a brick. It smells of dried cherries, leather, coconut, a bit of dill. It's as soft as an old shirt, and there's still a freshness running through the middle.</p>
+<p>"Now," says Fermín. "Do you know why it tastes like that? The French."</p>
+<p>In the 1850s two noblemen who knew Bordeaux, the Marqués de Murrieta and the Marqués de Riscal, began making wine the way it was done there: take off the stems, ferment in big vats, age it in 225-liter barrels. Riscal's first vintage was the 1862. It might have stayed a hobby. Then mildew and phylloxera got into the vineyards of Bordeaux, and the French came over the Pyrenees with money in their hands, looking for anything red. The railway had reached Haro in 1863. The great houses were built round the station, so the barrels could roll straight on.</p>
+<p>"Out of that window," says Fermín, "you can still see the platforms."</p>
+<p>When the French had replanted they went home, and round about 1900 the louse arrived here too. But Rioja had learned the method, and made it its own in two ways. They used American oak, which was cheaper, from the trade with the old colonies, and that's your coconut and dill. And they didn't stop. Bordeaux gave a wine a year or two in barrel. Here they gave it five, or eight, or ten, moving it from cask to cask, until the fruit had gone and something else had come instead.</p>
+<p>"Because who had a cellar?" he says. "In a flat in Madrid? We had the cellar. We waited, so that you didn't have to. You bought it and you drank it that night, and it was ready. Tell me who else in the world does that for you."</p>
+<p>It's written on the label, and it's the law:</p>
+<table class="t"><tr><th>Rioja red</th><th>Total minimum</th><th>In oak (225 L)</th><th>Back-label seal</th></tr>
+<tr><td>Joven / Genérico</td><td>None</td><td>None</td><td>Green</td></tr>
+<tr><td>Crianza</td><td>24 months</td><td>12 months</td><td>Red</td></tr>
+<tr><td>Reserva</td><td>36 months</td><td>12 months (+6 in bottle)</td><td>Garnet</td></tr>
+<tr><td>Gran Reserva</td><td>60 months</td><td>24 months (+24 in bottle)</td><td>Blue</td></tr></table>
+<p>That's Rioja, which is stricter than most. The rest of Spain asks two years for a Crianza, six months of it in oak; three for a Reserva, one of them in oak; and five for a Gran Reserva, with eighteen months.</p>
 
+<h3>The lamb, and Inés's reply</h3>
+<p>The chops come in from the yard, where they've been grilled over vine cuttings, and for some time nobody says anything.</p>
+<p>"It's lovely, Tío," says Inés at last. "Where's it from?"</p>
+<p>"Rioja."</p>
+<p>"Where in Rioja?"</p>
+<p>He waves his fork at all of it.</p>
+<p>That's her whole case. Rioja is a hundred kilometers of the Ebro valley, tucked behind the Sierra de Cantabria, which keeps off the rain and the cold. The western end, the <b>Alta</b> and the <b>Alavesa</b>, is up at four to seven hundred meters and still feels the Atlantic. There's clay and limestone, and it suits <strong>Tempranillo</strong>, which ripens early and likes to be cool. The eastern end, the <b>Oriental</b>, is low, hot and Mediterranean, and suits <strong>Garnacha</strong>. The old houses bought grapes from thousands of small growers in both, stirred them together, with a bit of Graciano for scent and Mazuelo for acid, and aged the lot. Until 2017 you weren't allowed to put the name of a village or a vineyard on the label, even if you wanted to.</p>
+<p>"A year in oak is a year in oak," she says. "You can put anybody's grapes in there. The law could tell you to the month how long a wine had been in the barrel, and it couldn't tell you whether the vineyard was any good."</p>
+<p>"The <em>nose</em> tells you."</p>
+<p>"The nose tells you it's been in a barrel."</p>
+<p>In the 1990s some growers stopped asking. They took their best plots, gave the wine a short time in new French oak, left every one of those words off the label, and charged more than the Gran Reservas. The law has since come most of the way to meet them. A Rioja may now say which zone it's from, and which village, and there's a grade for a single vineyard, <b>Viñedo Singular</b>. You can have both on one label, the place and the patience, and it's a very Spanish solution.</p>
+<div class="glance"><h4>At a glance</h4>
+<p>Three zones: <b>Rioja Alta</b> (higher, cooler, Atlantic-influenced), <b>Rioja Alavesa</b> (Basque, chalky clay, elegant), <b>Rioja Oriental</b> (warmer, Garnacha). Grapes: Tempranillo, Garnacha, Graciano, Mazuelo (Carignan), Maturana; white Viura. In the 1860s Bordeaux merchants fleeing phylloxera and oidium brought barrique aging; Riojans used cheaper American oak, giving the classic dill, coconut and vanilla. Traditionalists: López de Heredia, La Rioja Alta, CVNE, Muga. Since 2017, labels can show zone, municipality and <b>Viñedo Singular</b>.</p>
+</div>
 
-<p>The southeast is the heartland of bulk wine and of the grape that best survives it. <strong>La Mancha</strong>, on the southern Meseta, is a single vineyard the size of a small country, planted largely with Airén, a white grape of extraordinary drought resistance and little flavor, most of which is distilled. Toward the Mediterranean, in Jumilla, Yecla and Alicante, the grape is <strong>Monastrell</strong>, the Mourvèdre of France, which needs exactly this heat. Much of it is still on its own roots in sandy soils, and old bush vines there give dark, dense, meaty wine at very low prices. <strong>Bobal</strong>, in Utiel-Requena, long used for bulk rosé because of its deep color and high acid, is being bottled seriously for the first time.</p>
+<h3>A darker red, from colder ground</h3>
+<p>The neighbor, who has said nothing up to now, has come from the Duero and brought his own. In the glass it's nearly black.</p>
+<p>It's the same grape as Fermín's, but you wouldn't guess. <strong>Ribera del Duero</strong> is up on the northern Meseta at 750 to 1,000 meters. "Nine months of winter and three of hell," the neighbor says, as everyone from there does. It can freeze in May, and again in September. In summer the thermometer will fall twenty degrees between the afternoon and the middle of the night. Tempranillo, called Tinto Fino there, has shrunk its berries and thickened its skin to deal with it. So you get black fruit where Rioja has red, and more of everything.</p>
+<p>For about a hundred years there was one estate worth the name. <b>Vega Sicilia</b>, founded in 1864, planted Bordeaux grapes beside the local one and kept its wine for ten years before anybody was let near it. The rest of the valley grew sugar beet and drank pale rosé. Then a man called Alejandro Fernández, who'd left school at twelve, hated lifting beet by hand, and got rich by inventing a machine to do it, spent the money on a winery in the village of Pesquera. His first wine came out in 1975. Ten years later an American critic called it the Pétrus of Spain. The appellation dates from 1982, when there were about 5,000 hectares of old vines and hardly any wineries. There are more than 27,000 hectares now, and over three hundred.</p>
+<p>"Too many," says the neighbor. "On the flat, on wires. It was old bushes that made the name."</p>
+<p>Downstream is <strong>Toro</strong>, lower and hotter, with vines on their own roots in the sand, and the most powerful Tempranillo there is. Between the two is <strong>Rueda</strong>. It made a sort of sherry until the 1970s, when Riscal went looking for somewhere to make a fresh white and found the local grape, <b>Verdejo</b>. Pick it at night, keep it cold, and it's fennel and grapefruit with a bitter-almond finish. It's the best-selling white wine in Spain. There's a bottle in the fridge door, and nobody has thought it worth mentioning.</p>
+<div class="glance"><h4>At a glance</h4>
+<ul><li><b>Ribera del Duero:</b> 700-1,000 m altitude, extreme continental climate with huge diurnal swings. Tempranillo (Tinto Fino / Tinta del País): deeper, more tannic, more black fruit than Rioja. Vega Sicilia Único (the legend, aged 10 years before release), Pingus, Pesquera.</li>
+<li><b>Toro:</b> hotter, powerful Tinta de Toro.</li>
+<li><b>Rueda:</b> Verdejo; crisp, herbal white.</li></ul>
+</div>
 
-<h3>Three Spains</h3>
-<p>Spain has the world's largest vineyard, about 919,000 hectares in 2025, yet ranks only third for the wine it makes. Most of the land is dry, the vines are old and widely spaced, and yields are low.</p>
+<h3>The heat of the afternoon</h3>
+<p>It's past five. Someone has closed the shutters. Fermín asks, politely, what exactly is so wonderful about old vines, and Inés puts down her glass, and you realize this is what she came for.</p>
+<p>Spain, she says, is a tableland. Most of the middle is between six hundred and a thousand meters up, with mountains all round that stop the rain. It's forty degrees in summer and well below freezing in winter, and a lot of it has less than four hundred millimeters of rain in a year. The only way a vine can live there is alone. So they planted them as bushes, low, so that each one shaded its own feet, and as far apart as they could, sometimes under a thousand to the hectare, sharing out the water. That's how Spain has more vineyard than any country in the world, about 919,000 hectares, and comes third in how much wine it makes.</p>
 <table class="t"><tr><th>Zone</th><th>Climate</th><th>What it means</th></tr>
 <tr><td>Green Spain (northwest)</td><td>Atlantic: cool, very wet</td><td>Vines trained high on pergolas (parra) to lift fruit above the damp; crisp whites</td></tr>
 <tr><td>The Meseta (center)</td><td>Continental: 600 to 900 m, scorching days, cold nights, drought</td><td>Low bush vines (en vaso), widely spaced to share scarce water</td></tr>
 <tr><td>The Mediterranean coast</td><td>Warm, dry, sunny</td><td>Ripe Garnacha, Monastrell and Cava's grapes</td></tr></table>
+<p>"So it was poor," she says. "For a hundred years we sold it in tankers to give other people's wine some color. Nobody could afford to replant. And <em>that</em>, Tío, is how we've got more old vines than anyone else on earth. Hundreds of thousands of hectares, fifty years old, a hundred years old, some never grafted. It wasn't virtue. We hadn't the money to ruin it."</p>
+<p>Then the money came. In 1986 Spain joined what's now the European Union, and within ten years there was stainless steel and cold water in every cooperative, and ordinary Spanish wine stopped tasting of the shed it was made in. In 1996 it became legal to irrigate. You could put in new vines on wires, water them, and get several times the crop with a machine. It saved a great many farms. And the old bushes were in the way.</p>
+<p>"My first job," says Inés, "was with a grower who was being <em>paid</em> to pull his up."</p>
 
+<h3>Priorat, and the friends who shared a cellar</h3>
+<p>She's brought two more. The first is from <strong>Priorat</strong>, and she tells it as if it had happened to people she knows.</p>
+<p>It's a bowl of steep hills behind Tarragona, named for a priory of Carthusians who farmed it from the twelfth century. The ground is <em>llicorella</em>, dark slate that breaks into plates and glitters. There's almost nothing in it to eat. The roots go down the cracks ten meters or more looking for water, and an old Garnacha or Cariñena bush will give you a kilo of grapes, if that. After phylloxera two thirds of the people left. In 1979 René Barbier bought some land there anyway, and in 1989 he and four friends, Álvaro Palacios and Daphne Glorian among them, made a wine. They had one cellar and not much money, so they put everybody's grapes in together, and then each stuck on his or her own label. Ten years on, those labels were among the most famous in Spain, and a wine of Palacios's from one small steep plot, L'Ermita, was among the most expensive in the country. In 2009 Priorat was raised to the top rank, the only place besides Rioja. It still has fewer than 2,000 hectares.</p>
+<p>Fermín tries it. He's quiet for a while.</p>
+<p>"It's strong," he says. Then he holds out the glass again.</p>
+<div class="glance"><h4>At a glance</h4>
+<ul><li><b>Priorat DOCa:</b> steep terraces of <b>llicorella</b> (dark slate and quartz). Old-vine Garnacha and Cariñena; dense, mineral, high alcohol. Revived in the late 1980s by René Barbier and Álvaro Palacios (L'Ermita).</li>
+<li><b>Penedès and Cava:</b> Cava is a DO spread across Spain but about 95% from Penedès. Traditional method, minimum 9 months on lees; Reserva 18, Gran Reserva 30; <b>Cava de Paraje Calificado</b> single-site tier. Some top growers left to form <b>Corpinnat</b>.</li>
+<li><b>Navarra</b> (rosado, Garnacha), <b>Campo de Borja, Calatayud</b> (old-vine Garnacha value).</li></ul>
+</div>
 
-<h3>The grapes in the glass</h3>
+<h3>The other end of the table</h3>
+<p>Someone has a rice with rabbit in it, from <b>Alicante</b>, and with that there's <strong>Monastrell</strong>. In France they call it Mourvèdre and fuss about where it will ripen. In <b>Jumilla</b>, <b>Yecla</b> and Alicante it bakes in the sand all summer, often on its own roots, and gives you something dark and meaty for next to nothing. <b>Bobal</b>, from Utiel-Requena, went for bulk rosé for generations and is only now being taken seriously.</p>
+<p>And in the middle of the map is <strong>La Mancha</strong>, the biggest appellation in the world, a sea of vines with a windmill here and there. Most of it is Airén, a white grape that could survive on the moon and tastes about as interesting. A great deal of it is distilled. "You've drunk it," says Fermín. "In the brandy."</p>
+<p>By now there are some words you'll have seen go past on the labels:</p>
+<ul><li><b>Cosecha:</b> vintage. <b>Bodega:</b> winery. <b>Viñas viejas:</b> old vines.</li>
+<li><b>Joven:</b> young, little or no oak. <b>Roble:</b> a few months in oak, less than a Crianza.</li>
+<li><b>Tinto, blanco, rosado.</b> <b>Clarete</b> is a pale red made by fermenting red and white grapes together.</li></ul>
+<p>As for the ranks, from the top: <b>Vino de Pago</b> (single estate), <b>DOCa/DOQ</b> (only Rioja and Priorat), <b>DO</b>, <b>Vino de la Tierra</b>, <b>Vino</b>.</p>
+
+<h3>The last bottle</h3>
+<p>There's coffee, and a cheese, and the light has gone long and yellow. Inés finally pours her own. It's Garnacha, from the Gredos mountains, bushes seventy years old that she found under brambles. It's so pale that Fermín asks if she forgot something. It smells of wild strawberries and pepper and hot rock. It's as delicate as his Rioja, and it's two years old.</p>
+<p>He drinks some. He looks at the label, where there's the name of a village, and under that the name of a hill.</p>
+<p>"My grandfather drank wine like this," he says. "From a jug. Before the railway."</p>
+<p>"I know," says Inés.</p>
+<p>He gets up, not very easily, and goes down to the cellar for something to go with it.</p>
+
+<h3>What was on the table</h3>
 <table class="t"><tr><th>Grape</th><th>Markers</th></tr>
 <tr><td>Tempranillo</td><td>Cherry, plum, leather, tobacco; medium acid. Also Tinto Fino, Tinta de Toro, Cencibel, Ull de Llebre</td></tr>
 <tr><td>Garnacha</td><td>Red fruit, spice, high alcohol, soft tannin</td></tr>
@@ -86,9 +118,21 @@ body:`
 <tr><td>Viura (Macabeo)</td><td>Neutral when young; nutty in old-style white Rioja</td></tr>
 <tr><td>Xarel·lo</td><td>Body and herbal grip; the backbone of Cava</td></tr>
 <tr><td>Airén</td><td>The most planted white; neutral, much of it distilled for brandy</td></tr></table>
+<table class="t"><tr><th>Wine</th><th>Dish</th></tr>
+<tr><td>Rioja Reserva</td><td>Lamb chops grilled over vine cuttings</td></tr>
+<tr><td>Ribera del Duero</td><td>Lechazo, roast suckling lamb</td></tr>
+<tr><td>Albariño</td><td>Octopus, percebes, any shellfish</td></tr>
+<tr><td>Txakoli</td><td>Anchovies and pintxos</td></tr>
+<tr><td>Cava</td><td>Jamón, fried food</td></tr>
+<tr><td>Monastrell</td><td>Rice with rabbit, grilled meats</td></tr></table>
 
+<h3>If you'd been blindfolded</h3>
+<p>You'd have known Fermín's Rioja by the oak: coconut, dill and vanilla over red fruit that has faded to dried cherry and leather, the color pale and bricky, the tannin gone soft. A modern one, in new French barrels, is darker and riper and harder to place. Ribera has the same grape in black, with licorice and a firm, dry finish, and Toro is that again with the volume up.</p>
+<p>Priorat is dense and strong, with dark fruit, pepper, herbs and something like pencil lead. Monastrell is riper and rougher, with a gamey smell. Mencía you might well take for Cabernet Franc, or a cool-climate Syrah, because it's fresh and floral and only medium-bodied.</p>
+<p>Albariño has peach and citrus and salt; it has more flesh than Sauvignon Blanc and less perfume than Viognier. Verdejo could fool you into saying Sauvignon, until the fennel and the bitter almond. Godello could pass for Chardonnay. Old-fashioned white Rioja, aged for years in oak, isn't like anything else at all, nutty and sharp and a bit wild, and people who meet it for the first time usually guess Sherry, or very old white Burgundy.</p>
+<p>And Cava falls between Champagne and Prosecco. It has some of the bread and toast, from its time on the lees, but the fruit is warmer, the acid is lower, and there's that earthiness. The long-aged ones can get past almost anybody.</p>
 
-<h3>Dates worth knowing</h3>
+<h3>For the exam</h3>
 <table class="t"><tr><th>Year</th><th>Event</th></tr>
 <tr><td>About 1100 BC</td><td>Phoenicians found Cádiz and plant vines</td></tr>
 <tr><td>1850s</td><td>Marqués de Murrieta and Marqués de Riscal bring Bordeaux methods to Rioja</td></tr>
@@ -98,33 +142,6 @@ body:`
 <tr><td>1986</td><td>Spain joins what is now the EU; investment follows</td></tr>
 <tr><td>1991</td><td>Rioja becomes the first DOCa</td></tr>
 <tr><td>1996</td><td>Irrigation is legalized nationally</td></tr></table>
-
-
-<p>Two of these dates did more than the others. Entry into the European Community in 1986 brought money for stainless steel, refrigeration and replanting, and opened export markets; within a decade the technical standard of ordinary Spanish wine had been transformed. The legalization of irrigation in 1996 changed the vineyard. It made possible the planting of trellised, mechanized vineyards on the Meseta at several times the old yield, which rescued the economics of many growers and also led to the pulling up of a large part of the country's old bush vines.</p>
-
-<h3>Label words</h3>
-<ul><li><b>Cosecha:</b> vintage. <b>Bodega:</b> winery. <b>Viñas viejas:</b> old vines.</li>
-<li><b>Joven:</b> young, little or no oak. <b>Roble:</b> a few months in oak, less than a Crianza.</li>
-<li><b>Tinto, blanco, rosado.</b> <b>Clarete</b> is a pale red made by fermenting red and white grapes together.</li></ul>
-
-
-<h3>Regional matches</h3>
-<table class="t"><tr><th>Wine</th><th>Dish</th></tr>
-<tr><td>Rioja Reserva</td><td>Lamb chops grilled over vine cuttings</td></tr>
-<tr><td>Ribera del Duero</td><td>Lechazo, roast suckling lamb</td></tr>
-<tr><td>Albariño</td><td>Octopus, percebes, any shellfish</td></tr>
-<tr><td>Txakoli</td><td>Anchovies and pintxos</td></tr>
-<tr><td>Cava</td><td>Jamón, fried food</td></tr>
-<tr><td>Monastrell</td><td>Rice with rabbit, grilled meats</td></tr></table>
-
-<h3>Old vines, and what Spain has to offer</h3>
-<p>Spain's distinctive asset is the thing its bulk-wine history left behind. Because much of the country was too poor and too dry to replant, it has more old vines than any other, hundreds of thousands of hectares of bushes fifty to a hundred years old, many of Garnacha, Monastrell, Bobal, Mencía and Cariñena, some never grafted. A generation of growers since the 1990s has sought these out in places the trade had written off: the granite mountains west of Madrid, the terraces of Galicia, the slate of Priorat and Bierzo, the high villages of Aragon. The wines they make are fresher, paler and less oaked than the Spanish wines of twenty years ago. The appellations are following, with classifications by village and vineyard. The result is that Spain, long the country of the aged blend, has become one of the most rewarding in Europe for a buyer interested in place.</p>
-
-<h3>Telling Spain apart blind</h3>
-<p>Spanish reds are often recognized first by their oak. Traditional Rioja, aged for years in used American oak barrels, shows coconut, dill and vanilla over red fruit that has faded toward dried cherry, strawberry and leather, with pale, bricking color, soft tannins and fresh acidity for its age. Modern Rioja, aged in new French oak, is darker and fuller, with ripe black fruit, toast and cedar, and is harder to tell from other warm-climate reds. Ribera del Duero Tempranillo is darker, more tannic and more concentrated than most Rioja, with black fruit, licorice and a firm, sometimes drying finish that reflects the hot days and cold nights of the high plateau. Toro is the ripest and most powerful of the three.</p>
-<p>Priorat Garnacha and Cariñena give dense, alcoholic reds with dark fruit, a peppery and herbal edge, and a mineral, almost graphite note often attributed to the llicorella slate; the alcohol is high, but good examples carry it with fresh acidity. Monastrell from Jumilla and Yecla in the southeast is darker, riper and more rustic, with black fruit, gamey notes and soft tannins. Mencía from Bierzo and Ribeira Sacra, by contrast, is medium-bodied and fresh, with red and black fruit, a floral, violet note and lively acidity; it is often mistaken for Cabernet Franc or cool-climate Syrah.</p>
-<p>Among whites, Albariño from Rías Baixas shows peach, apricot and citrus with high acidity and a saline finish, more textured than a Sauvignon Blanc and less aromatic than a Viognier. Godello from Valdeorras is fuller and rounder, sometimes compared with Chardonnay. Verdejo from Rueda has a grassy, herbal, fennel character with a slightly bitter almond finish that can resemble Sauvignon Blanc. White Rioja aged in oak in the traditional way is unlike any other white, nutty and oxidative with high acidity, and a taster who meets one for the first time often thinks of Sherry or old white Burgundy.</p>
-<p>Cava, finally, sits between Champagne and Prosecco: made by the traditional method and showing some autolytic character from its time on lees, but riper and less acidic than Champagne, with a slightly earthy, herbal note from Xarel·lo. Long-aged Cava de Paraje Calificado and Gran Reserva wines can be hard to separate from Champagne, and the warmer fruit is usually the giveaway.</p>
 `,
 floor:`<p>CMS Certified examines Albariño (Rías Baixas) and Tempranillo (Rioja Reserva/Gran Reserva) blind. Blind cue: American oak dill and coconut plus leather and dried red fruit, moderate tannin, slightly faded garnet. Wine list check: Vega Sicilia is Ribera del Duero, not Rioja.</p>`,
 analyst:`<p>WSET Level 3 lists Rioja (with its subregions), Ribera del Duero, Toro, Priorat, Navarra, Penedès, Rías Baixas, Rueda, Bierzo, Jumilla, Campo de Borja, Calatayud, Cariñena and La Mancha. Sample MCQ: "Key natural factor in Ribera del Duero?" High altitude.</p>`,

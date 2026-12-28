@@ -133,6 +133,15 @@ table.t tr:hover td{background:var(--goldsoft)}
 .pour h4{margin:0 0 6px;font-family:var(--f-display);font-size:19px;font-weight:600;color:var(--garnet)}
 .pour p{margin:0;font-size:16.5px}
 
+/* A recipe card with corrections: struck lines and handwritten-style additions. */
+.recipe{margin:22px 0;padding:16px 20px 14px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--gold2)}
+.recipe h4{margin:0 0 8px;font-family:var(--f-display);font-size:20px;font-weight:600}
+.recipe h4 span{display:block;font-size:15px;font-style:italic;font-weight:400;color:var(--gold2)}
+.recipe ul{margin:0;padding:0;list-style:none}
+.recipe li{margin:0;padding:6px 0;border-top:1px dotted var(--line)}
+.recipe del{opacity:.6;text-decoration-color:var(--garnet);text-decoration-thickness:2px}
+.recipe ins{text-decoration:none;font-style:italic;color:var(--garnet)}
+
 /* ---------- seminars ---------- */
 .claim{border-top:1px solid var(--line2);border-bottom:1px solid var(--line2);padding:16px 0 18px;margin:20px 0 30px}
 .claim span{font-size:13px;font-weight:600;color:var(--muted)}
