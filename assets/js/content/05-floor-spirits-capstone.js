@@ -7,11 +7,8 @@ body:`
 
 <p>The sequence taught for examinations can look like ritual for its own sake. Each step has a purpose, and the purposes are of three kinds: to protect the wine, to protect the guest's right to choose and refuse, and to keep the table calm and the service invisible. A candidate who understands which purpose each step serves will perform it naturally and will know what to do when something goes wrong, which is what examiners test.</p>
 
-<h3>Mise en place</h3>
+<h3>Mise en place, and why preparation is most of the job</h3>
 <p>Carry two wine openers, two pens, a notepad, and two odorless lighters (for decanting candles). Polish glassware over steam with linen. Only stemware touches the tablecloth; bottles, corks and decanters sit on underliners (small plates). Carry glasses to the table on a lined tray.</p>
-
-
-<h3>Why preparation is most of the job</h3>
 <p>The French phrase means "put in place", and in service it covers everything done before approaching the table. The principle is that the sommelier should never have to leave a table in the middle of serving a bottle to fetch something. A missing coaster, a dirty glass or a forgotten cloth interrupts the guest's evening and shows a lack of control. Before service begins, glasses are polished and checked, service cloths folded, corkscrews and backup corkscrews in pockets, coasters and underliners stacked, ice buckets and stands ready, decanters clean and dry, and the temperatures of the service refrigerators checked. Before each bottle, the correct glasses are set, the bottle is confirmed against the order, including producer, wine, vintage and size, and it is carried to the table with everything needed to open it.</p>
 <p>The same discipline applies to knowledge. The sommelier should know before service what is out of stock, what has changed vintage, which wines are in good condition, and what the kitchen is serving, so that a recommendation never has to be withdrawn.</p>
 
@@ -287,11 +284,8 @@ body:`
 <p>Each style is served at the temperature that flatters it. Sparkling wine is served coldest, to keep its bubbles fine and its acidity crisp. Light, aromatic whites and rosés are served cold, since their appeal is freshness. Full-bodied whites, particularly those aged in oak, are served only cool, because cold hides the texture and complexity that are their point. Light reds with little tannin, such as Beaujolais, benefit from a slight chill, which lifts their fruit. Tannic reds are served at cool room temperature, around 60 to 65°F, since cold would make their tannin harsh and bitter. Sweet wines are served cold enough to balance their sugar. The old instruction to serve red wine at room temperature dates from unheated European houses; a modern dining room at 72°F is too warm, and most red wine in restaurants is served warmer than it should be.</p>
 <p>A wine warms quickly in the glass, by several degrees in ten minutes, so it is better to serve a little too cool than a little too warm. The guest's preference overrides the chart. A sommelier may suggest, and should never insist.</p>
 
-<h3>Glassware</h3>
+<h3>Glassware for the job</h3>
 <p>A tulip-shaped bowl that narrows at the rim concentrates aroma. Large Burgundy bowls expose delicate Pinot Noir to air; tall Bordeaux glasses direct tannic reds; flutes keep bubbles but mute aroma, so many sommeliers now serve top Champagne in white-wine glasses. The <b>ISO tasting glass</b> is the standard for exams. Glasses must be spotless: detergent residue kills mousse and adds off-aromas.</p>
-
-
-<h3>Glasses for the job</h3>
 <table class="t"><tr><th>Glass</th><th>Shape</th><th>Use</th></tr>
 <tr><td>ISO tasting glass</td><td>Small tulip, 215 ml</td><td>Exams and trade tastings</td></tr>
 <tr><td>White wine</td><td>Medium tulip</td><td>Whites, rosé; also the modern choice for fine Champagne</td></tr>
@@ -308,11 +302,8 @@ body:`
 <p>The flute preserves the bubbles of sparkling wine by offering a small surface, and shows them rising, at the cost of aroma; many sommeliers now serve good Champagne in a white wine glass or a tulip, which is wider in the middle and narrows at the top. The shallow coupe loses both bubbles and scent. Fortified and sweet wines are served in smaller glasses because the portion is smaller, though the glass should still be large enough to smell from.</p>
 <p>Material and condition matter as much as shape. A thin rim delivers the wine cleanly. Clear, uncut glass shows the color. And the glass must be free of any smell: residue of detergent or rinse aid kills the foam of sparkling wine and taints the nose, and a cloth that smells of the cupboard leaves that smell behind. Polishing with a clean, lint-free cloth over steam, and smelling the empty glass before it goes to the table, are part of the job.</p>
 
-<h3>Opened bottles</h3>
+<h3>Opened bottles, and how long they last</h3>
 <p>Recork and refrigerate (even reds); vacuum pumps remove air; inert gas (argon) blankets the surface; Coravin-type systems extract through the cork for by-the-glass programs. Sparkling: a hinged stopper. Fino and Manzanilla fade within days; Madeira lasts months.</p>
-
-
-<h3>How long an opened bottle lasts</h3>
 <table class="t"><tr><th>Wine</th><th>Method</th><th>Good for</th></tr>
 <tr><td>Still white, rosé, light red</td><td>Recork and refrigerate</td><td>2 to 3 days</td></tr>
 <tr><td>Full red</td><td>Recork, cool place or refrigerator</td><td>3 to 5 days</td></tr>
@@ -415,16 +406,9 @@ body:`
 <tr><td>Smoked, cured</td><td>Salt and smoke</td><td>Off-dry Riesling, Fino, Pinot Noir, Syrah</td></tr></table>
 
 
-<h3>Strategies</h3>
-<ul><li><b>Complement</b>: earthy Pinot Noir with mushrooms; nutty Amontillado with almonds.</li>
-<li><b>Contrast</b>: Sauternes with salty Roquefort; acidic Champagne cutting fried chicken.</li>
-<li><b>Regional</b>: "what grows together goes together." Chianti with bistecca, Sancerre with Crottin de Chavignol, Albariño with octopus, Fino with jamón.</li>
-<li><b>Sauce over protein</b>: chicken in cream sauce wants a different wine from chicken in red-wine sauce.</li></ul>
-
-
 <h3>Congruent and contrasting matches</h3>
-<p>A pairing can work by similarity or by opposition. A congruent match echoes a quality of the dish in the wine: an earthy Pinot Noir with mushrooms, a buttery Chardonnay with lobster in butter, a peppery Syrah with pepper-crusted meat. The effect is harmony and intensification. A contrasting match sets a quality of the wine against the dish: sharp Champagne against fried food, sweet Sauternes against salty Roquefort, crisp Riesling against rich pork. The effect is balance and refreshment. Neither is better. Contrast keeps the palate lively through a meal, and a menu of nothing but rich, congruent pairings is tiring.</p>
-<p>Regional pairing is a third approach and a useful shortcut. The food and wine of a place have developed together over centuries, and combinations such as Sancerre with the goat cheese of its own district, Muscadet with oysters, or Chianti with tomato-based dishes are reliable because local taste has already done the selecting. The principle fails where the cuisine and the wine do not share a history.</p>
+<p>A pairing can work by similarity or by opposition. A congruent match echoes a quality of the dish in the wine: an earthy Pinot Noir with mushrooms, a nutty Amontillado with almonds, a buttery Chardonnay with lobster in butter, a peppery Syrah with pepper-crusted meat. The effect is harmony and intensification. A contrasting match sets a quality of the wine against the dish: sharp Champagne against fried food, sweet Sauternes against salty Roquefort, crisp Riesling against rich pork. The effect is balance and refreshment. Neither is better. Contrast keeps the palate lively through a meal, and a menu of nothing but rich, congruent pairings is tiring.</p>
+<p>Regional pairing, "what grows together goes together", is a third approach and a useful shortcut. The food and wine of a place have developed together over centuries, and combinations such as Sancerre with Crottin de Chavignol, the goat cheese of its own district, Muscadet with oysters, Albariño with octopus, Fino with jamón, or Chianti with bistecca are reliable because local taste has already done the selecting. The principle fails where the cuisine and the wine do not share a history.</p>
 
 <h3>A five-step method for any dish</h3>
 <ol><li><b>Weigh it.</b> How rich is the dish as a whole? Match the wine's body to it.</li>
@@ -450,22 +434,12 @@ body:`
 <p>The old rule has a real cause: tannic reds can taste metallic with fish, especially oily fish. The exception is just as real: low-tannin reds work with meaty or fatty fish. Pinot Noir with salmon or seared tuna, and chilled Beaujolais with grilled fish, are sound calls.</p>
 
 
-<h3>Think of wine as a seasoning</h3>
-<ul><li><b>Acid</b> is a squeeze of lemon: it lifts rich, salty and fried food.</li>
-<li><b>Tannin</b> scrubs fat and protein from the palate.</li>
-<li><b>Sweetness</b> puts out fire and balances salt.</li>
-<li><b>Bubbles</b> cut through oil and reset the mouth.</li>
-<li><b>Alcohol</b> adds weight, and turns chili heat up.</li></ul>
-
-
 <h3>Classic pairings to know</h3>
 <p>Oysters + Muscadet or Chablis. Goat cheese + Sancerre. Foie gras + Sauternes or Tokaji. Lamb + Pauillac or Rioja. Duck + Pinot Noir. Salmon + Pinot Noir or rosé. Stilton + Vintage Port. Chocolate + Banyuls, Maury or Ruby Port. Thai or Sichuan + off-dry Riesling or Gewürztraminer. Pizza + Barbera or Chianti. Asparagus and artichoke + Grüner Veltliner or Sauvignon Blanc.</p>
 
 
-<h3>Four wines that rarely fail</h3>
+<h3>Four wines that rarely fail, and why</h3>
 <p>When a table orders six different dishes and wants one bottle, reach for Champagne, dry or off-dry Riesling, Pinot Noir or a dry rosé. Each has high acid, modest tannin and no heavy oak, which is why they are called the universal pairings.</p>
-
-<h3>Why some wines are flexible</h3>
 <p>The wines that sommeliers reach for when a table has ordered very different dishes share a profile: high acidity, moderate alcohol, little or no new oak, and low or supple tannin. Acidity is the key, since it refreshes the palate and stands up to acid and salt in food, and the absence of heavy tannin, oak and alcohol removes the features that clash most often. Champagne and other dry sparkling wines, dry and off-dry Riesling, Chablis and similar unoaked whites, dry rosé, and light, fresh reds such as Pinot Noir, Gamay and Barbera all fit. The difficult wines at the table are the opposite: very tannic, very oaky, very alcoholic or very low in acid. They can be magnificent with the right dish and awkward with most others.</p>
 
 <h3>A tasting menu</h3>
@@ -546,11 +520,8 @@ body:`
 <p>The same sale can be described from three directions, and each is used by a different person for a different purpose. <strong>Cost percentage</strong> is cost divided by selling price. It is the figure owners and accountants watch, because it can be calculated for a whole program from two totals, purchases adjusted for inventory and sales, and compared from month to month. <strong>Markup</strong> is the multiple applied to cost to reach a price, and is how a buyer thinks when pricing a new wine. <strong>Gross margin</strong> or gross profit is selling price minus cost, in money, and is what pays the rent and wages. The three are linked by arithmetic: a markup of three times is a cost of thirty-three percent and a margin of sixty-seven percent.</p>
 <p>The distinction between percentage and money matters in practice. A wine bought for ten and sold for forty has a cost of twenty-five percent and earns thirty. A wine bought for a hundred and sold for two hundred has a cost of fifty percent, which looks poor, and earns a hundred. A program judged only on cost percentage will be pushed toward cheap wines at high multiples, and one that looks also at the money earned per bottle will see the case for pricing expensive wines more gently so that they sell. That reasoning is the basis of the sliding scale.</p>
 
-<h3>Pricing philosophy</h3>
+<h3>Pricing philosophy: a sliding scale, worked</h3>
 <p>Many restaurants use a sliding markup: higher multiples on cheap bottles, lower on expensive ones, so guests trade up. Cash margin pays the rent, not percentage: selling a $200 bottle at 40% cost earns $120; a $40 bottle at 25% earns $30.</p>
-
-
-<h3>A sliding scale, worked</h3>
 <table class="t"><tr><th>Bottle cost</th><th>Multiple</th><th>List price</th><th>Cost %</th><th>Cash margin</th></tr>
 <tr><td>$10</td><td>4x</td><td>$40</td><td>25%</td><td>$30</td></tr>
 <tr><td>$25</td><td>3x</td><td>$75</td><td>33%</td><td>$50</td></tr>
@@ -568,11 +539,8 @@ body:`
 <li>A 5 oz glass gets about 5 pours per 750 ml; a 6 oz pour about 4.</li></ul>
 
 
-<h3>What over-pouring costs</h3>
+<h3>What over-pouring costs, and why the pour is a financial decision</h3>
 <p>A $30 bottle poured at 5 oz gives five glasses at $6 each. Poured at 6 oz it gives a little over four, at about $7.10 each. Cost per glass rises by 20%, and an $18 glass moves from a 33% pour cost to 39%. Across a year of by-the-glass sales that gap is often the difference between hitting and missing budget. Marked glassware or measured carafes fix it.</p>
-
-
-<h3>Why the pour size is a financial decision</h3>
 <p>A standard bottle holds 750 milliliters, a little over twenty-five ounces. The number of glasses a restaurant gets from it, five at five ounces, four at six, is fixed by its pour, and the price per glass is set on that assumption. If servers pour a little over, the bottle yields fewer glasses than the price assumed, and the cost percentage of the whole by-the-glass program rises without any single event to explain it. Half an ounce extra on a five-ounce pour is ten percent of the revenue from that bottle. Consistent pours are obtained with glasses that carry a subtle mark or whose shape makes the correct level obvious, with small carafes, with measured pourers for spirits, and with training. The same applies to spirits, where a bottle yields a fixed number of measures and free pouring is a common source of loss.</p>
 
 <h3>Inventory</h3>
@@ -594,14 +562,11 @@ body:`
 <p>A count of stock, usually monthly, serves three purposes. It allows the true cost of goods sold to be calculated: opening inventory plus purchases minus closing inventory is what was used, whether it was sold, spilled, given away or stolen. It shows how much money is tied up in the cellar. And, compared with the record of sales, it reveals <strong>variance</strong>, the difference between what should have been used according to the till and what was used according to the count. A small variance is normal. A large or growing one means something is wrong, and the task is to find where.</p>
 <p><strong>Turnover</strong> measures how many times a year the stock is sold and replaced. A restaurant with a small list of wines for current drinking may turn its inventory eight or ten times a year and has little capital tied up. A restaurant with a deep cellar of wines laid down to mature turns slowly, by design, and accepts the cost in return for being able to offer mature wine. Neither is wrong, but the owner must intend it, since money sitting in bottles is money unavailable for anything else, and wine that does not sell may pass its best.</p>
 
-<h3>Where the losses hide</h3>
+<h3>Where the losses hide, and the controls that find them</h3>
 <ul><li><b>Comps and tastings:</b> record every one. Unrecorded generosity looks exactly like theft in the numbers.</li>
 <li><b>Spoilage:</b> open bottles past their life; corked bottles not returned for credit.</li>
 <li><b>Receiving errors:</b> wrong vintage, short cases, a price that changed without notice.</li>
 <li><b>Pricing drift:</b> wholesale costs rise and the list price doesn't.</li></ul>
-
-
-<h3>Controls and why they exist</h3>
 <p>Beverage stock is valuable, portable and easily consumed, and every well-run program has controls to protect it. Deliveries are checked against the order and the invoice by someone other than the person who placed the order. The cellar is locked and access limited. Bottles leave storage only against a record, a requisition or a sale. Breakages, corked bottles, staff tastings and complimentary pours are written down, so that they can be counted and are not used to disguise other losses. Sales are rung in before the bottle is opened. Counts are done by two people, or by someone independent.</p>
 <p>None of this implies distrust of any individual. Controls make honest mistakes visible, remove temptation, and protect staff from suspicion when figures do not reconcile. They also produce the information a manager needs: which wines sell, which sit, and where waste occurs.</p>
 
@@ -670,11 +635,8 @@ summary:"What distillation does, pot against column, what a cask contributes, an
 body:`
 <p>A sommelier is responsible for the whole beverage list, and spirits appear in every examination from the introductory level upward. All spirits share one process, distillation, applied to different raw materials and followed by different treatments, and nearly every difference between a vodka and a Cognac can be traced to three choices: what was fermented, how it was distilled, and whether and how it was aged. This chapter explains those choices so that the categories can be understood as variations on a single theme.</p>
 
-<h3>Distillation basics</h3>
-<p>Alcohol boils at about 173°F (78°C), below water, so heating a fermented liquid and condensing the vapor concentrates alcohol. <b>Pot stills</b> work in batches, keep more flavor, and usually need two runs (Cognac, single malt Scotch). <b>Column (continuous) stills</b> produce higher-proof, lighter spirit efficiently (vodka, most rum, grain whisky, Armagnac's single-column alambic armagnacais is a lower-proof exception). The distiller separates <b>heads</b> (volatile, harsh), <b>heart</b> (keep), and <b>tails</b> (oily). Oak aging adds color, vanilla and spice, and slowly oxidizes the spirit.</p>
-
-
 <h3>What distillation does</h3>
+<p>Alcohol boils at about 173°F (78°C), below water, so heating a fermented liquid and condensing the vapor concentrates alcohol. <b>Pot stills</b> work in batches, keep more flavor, and usually need two runs (Cognac, single malt Scotch). <b>Column (continuous) stills</b> produce higher-proof, lighter spirit efficiently (vodka, most rum, grain whisky, Armagnac's single-column alambic armagnacais is a lower-proof exception). The distiller separates <b>heads</b> (volatile, harsh), <b>heart</b> (keep), and <b>tails</b> (oily). Oak aging adds color, vanilla and spice, and slowly oxidizes the spirit.</p>
 <p>Distillation is a method of separation that relies on a difference in boiling points. Alcohol boils at about 78 degrees Celsius and water at 100. When a fermented liquid of perhaps eight percent alcohol is heated, the vapor that rises is richer in alcohol than the liquid it left, and when that vapor is cooled and condensed, the result is stronger than the original. Repeating the process increases the strength further. No fermentation can produce much more than about fifteen percent alcohol, because yeast dies; distillation is the only way to obtain a stronger drink.</p>
 <p>The process concentrates more than alcohol. A fermented liquid contains hundreds of other volatile substances, called <strong>congeners</strong>, which include esters, aldehydes, acids and heavier alcohols, and these carry the flavor of the raw material and the fermentation. Some evaporate before ethanol, some with it and some after. The distiller's task is to decide how many of them to keep. A spirit distilled to very high strength, near 96 percent, has had almost everything except alcohol and water removed and is close to neutral. A spirit distilled to a low strength, 60 or 70 percent, retains a great deal of flavor. That single variable, the strength at which the spirit comes off the still, divides the world's spirits into the neutral and the characterful, and laws defining each category usually set a maximum strength for that reason.</p>
 
@@ -1138,11 +1100,8 @@ body:`
 <b>Readiness:</b> drink now: not suitable for further ageing.</p>
 
 
-<h3>Quality: BLIC</h3>
+<h3>Quality: counting BLIC</h3>
 <p>Justify the level with <b>Balance</b> (fruit, acid, tannin, alcohol, sweetness in harmony?), <b>Length</b> (how long the finish lasts), <b>Intensity</b> (of flavor), and <b>Complexity</b> (range of aromas across families). A model sentence: "Very good: the ripe fruit is balanced by high acidity and medium(+) tannin; the finish is long; flavors are pronounced and complex, showing primary black fruit with secondary vanilla and tertiary leather."</p>
-
-
-<h3>Counting BLIC</h3>
 <p>A working rule most candidates use: count how many of balance, length, intensity and complexity the wine clearly has.</p>
 <table class="t"><tr><th>Clear strengths</th><th>Quality level</th></tr>
 <tr><td>None or one</td><td>Acceptable</td></tr>
@@ -1156,11 +1115,8 @@ body:`
 <p>The four criteria are an attempt to define quality in terms any trained taster can verify, independent of whether they enjoy the style. <strong>Balance</strong> asks whether any component sticks out: whether the acidity is in proportion to the fruit and sugar, the tannin to the concentration, the alcohol to the body, the oak to the fruit beneath it. <strong>Length</strong> asks how long the agreeable flavors last after swallowing; a wine whose taste disappears at once, or that leaves only bitterness or heat, scores low. <strong>Intensity</strong> asks whether the flavors are concentrated and well defined or dilute. <strong>Complexity</strong> asks how many different things there are to notice.</p>
 <p>The criteria reward the features that distinguish fine wine: low yields give intensity, ripe healthy fruit and careful winemaking give balance, good sites and time give complexity and length. They also allow a simple, fresh wine to be judged fairly, as good of its kind, without being penalized for what it was never meant to be. The justification matters as much as the verdict. An examiner gives marks for each criterion addressed with evidence from the note, so a conclusion of "very good" must be followed by the reasons.</p>
 
-<h3>Readiness</h3>
-<p>Writing just "drink now" earns no mark: you must choose the full phrase. A wine with high acid or tannin, concentrated fruit and youthful aromas "can drink now, but has potential for ageing." A simple, fruity wine is "drink now: not suitable for ageing."</p>
-
-
 <h3>Deciding readiness</h3>
+<p>Writing just "drink now" earns no mark: you must choose the full phrase, and each phrase has its own evidence.</p>
 <ul><li><b>Too young:</b> tannin or acid so firm that the wine is unpleasant now, with the fruit to outlast them.</li>
 <li><b>Can drink now, but has potential for ageing:</b> concentrated fruit plus high acid, tannin or sugar, and aromas still youthful or developing.</li>
 <li><b>Drink now: not suitable for ageing:</b> simple, fruity and light in structure, or already fully developed.</li>

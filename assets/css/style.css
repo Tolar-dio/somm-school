@@ -121,6 +121,11 @@ table.t tr:hover td{background:var(--goldsoft)}
 .lens .eyebrow{margin-bottom:6px}
 .lens p{margin:4px 0;font-size:15.5px;color:var(--ink2)}
 
+/* The recap that closes a merged section: the bare facts, after the prose that explains them. */
+.glance{margin:20px 0 26px;padding:14px 18px 6px;border-top:1px solid var(--line2);border-bottom:1px solid var(--line2);background:var(--surface);font-size:15.5px;line-height:1.6}
+.glance h4{margin:0 0 6px;font-family:var(--f-display);font-size:18px;font-weight:600;color:var(--gold2)}
+.glance p{margin:0 0 10px}.glance ul,.glance ol{margin:0 0 10px;padding-left:20px}.glance li{margin:4px 0}
+
 /* ---------- seminars ---------- */
 .claim{border-top:1px solid var(--line2);border-bottom:1px solid var(--line2);padding:16px 0 18px;margin:20px 0 30px}
 .claim span{font-size:13px;font-weight:600;color:var(--muted)}

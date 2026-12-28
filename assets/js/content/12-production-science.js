@@ -512,14 +512,11 @@ body:`
 
 <p>Wine is among the most climate-sensitive of all agricultural products. A grape variety makes fine wine within a narrow band of average temperature, perhaps two degrees wide for Pinot Noir, and the reputation of every classic region rests on a match between variety and climate established over centuries. A shift of one or two degrees moves that match. This chapter sets out what has happened, how growers, winemakers and regulators are responding, and what is at stake, and then surveys the other current questions that examination essays raise.</p>
 
-<h3>What has already changed</h3>
+<h3>What has already changed, and why warmth matters</h3>
 <ul><li><b>Earlier harvests</b>: in many classic regions, harvests now begin weeks earlier than in the mid-20th century. Champagne has started picking in August in recent years.</li>
 <li><b>Higher sugar, alcohol and pH; lower acidity</b>: classic reds once at 12.5% now commonly reach 14%.</li>
 <li><b>More extreme events</b>: spring frosts after early budburst (Burgundy and Chablis 2021), hail, drought, heat spikes (France saw over 45°C in June 2019), wildfires and smoke taint (California, Australia), floods (Germany's Ahr in 2021).</li>
 <li><b>New regions</b>: southern England, Tasmania, Belgium, Denmark, higher-altitude sites everywhere.</li></ul>
-
-
-<h3>Why warmth changes wine</h3>
 <p>The effects in the list follow from the physiology of ripening. As a grape ripens, sugar accumulates and acid declines, and both processes run faster in warmth. The compounds that give color, tannin and flavor develop on their own timetable, which depends more on time and light than on heat. In a cool climate the two tracks arrive together: when sugar is sufficient, flavor and tannin are ripe. In a hotter one sugar races ahead. If the grower waits for ripe tannin and flavor, the sugar is very high and so the alcohol, and the acidity has fallen. If the grower picks at moderate sugar, flavors may be green and tannins hard. The rise in alcohol in wines from Bordeaux, the Rhône, Napa and Australia over the last forty years, by one to two degrees, is the direct result, together with a preference for riper styles.</p>
 <p>Warmth also moves the whole season forward. Budbreak, flowering and the change of color all come earlier, so ripening now takes place in the heat of August instead of the cooler days of late September, which compounds the effect. Warm nights are especially harmful, since acidity is lost by respiration at night and the cool nights that preserved it are becoming less frequent. Changes in rainfall matter as much as temperature in the Mediterranean, where drought is the main threat.</p>
 <p>Until now the change has benefited as many regions as it has harmed. Vintages in northern Europe are more consistent and of higher average quality than at any time in history, and regions such as the Mosel, Champagne and Burgundy have had a run of ripe years unknown to earlier generations. The concern is with what further warming will do.</p>
@@ -539,18 +536,17 @@ body:`
 
 
 <h3>Adaptation in the vineyard</h3>
+<p>Growers have more room to adapt than is often assumed, and the measures fall into three groups by cost and permanence. The first group changes how existing vines are managed. For decades growers in cool regions removed leaves around the bunches to expose them to sun and trained shoots high to increase leaf area. Both are being reversed, to shade the fruit and reduce the production of sugar. Pruning late in winter delays budbreak by a week or more and so reduces the risk of frost. Soil management has changed: cover crops, mulches and compost increase the soil's capacity to hold water and keep it cooler.</p>
+<p>The second group changes the plant. Rootstocks differ widely in their tolerance of drought and their vigor, and those bred from a deep-rooting American species suited to dry, calcareous soils are in demand. Clones chosen in the 1970s and 1980s for early ripening and high sugar are being replaced by later ones. Old, mixed plantings are being studied because their diversity spreads risk. And growers are turning to varieties from hotter places, Greek, Portuguese, southern Italian and Spanish grapes that ripen late and hold acidity, which have been planted experimentally from Australia to California to Bordeaux.</p>
+<p>The third group changes the place. Vineyards are moving uphill, where temperatures are lower and nights colder; toward the poles; to slopes facing away from the sun; and nearer to the sea. This is the most effective and the most expensive response, and for appellations with fixed boundaries it is the hardest. Irrigation, where water exists and the law allows, is an obvious answer to drought and a contested one, since water is growing scarcer in the very regions that need it.</p>
+<div class="glance"><h4>At a glance</h4>
 <ul><li>Site: plant higher, cooler aspects (north-facing in the Northern Hemisphere), closer to water.</li>
 <li>Plant material: later-ripening clones, drought-tolerant rootstocks (110R, 1103P), heat-tolerant grapes, and new disease-resistant varieties (PIWI hybrids).</li>
 <li>Canopy: keep more leaves for shade, use shade cloth, avoid excessive leaf removal, kaolin clay sprays against sunburn.</li>
 <li>Training: return to bush vines and taller trunks in some places; change row orientation.</li>
 <li>Water: drip irrigation where allowed, cover crops and mulches to hold moisture, agroforestry.</li>
 <li>Frost defense: wind machines, heaters, sprinklers, delayed pruning to delay budburst.</li></ul>
-
-
-<h3>The vineyard responses in more depth</h3>
-<p>Growers have more room to adapt than is often assumed, and the measures fall into three groups by cost and permanence. The first group changes how existing vines are managed. For decades growers in cool regions removed leaves around the bunches to expose them to sun and trained shoots high to increase leaf area. Both are being reversed, to shade the fruit and reduce the production of sugar. Pruning late in winter delays budbreak by a week or more and so reduces the risk of frost. Soil management has changed: cover crops, mulches and compost increase the soil's capacity to hold water and keep it cooler.</p>
-<p>The second group changes the plant. Rootstocks differ widely in their tolerance of drought and their vigor, and those bred from a deep-rooting American species suited to dry, calcareous soils are in demand. Clones chosen in the 1970s and 1980s for early ripening and high sugar are being replaced by later ones. Old, mixed plantings are being studied because their diversity spreads risk. And growers are turning to varieties from hotter places, Greek, Portuguese, southern Italian and Spanish grapes that ripen late and hold acidity, which have been planted experimentally from Australia to California to Bordeaux.</p>
-<p>The third group changes the place. Vineyards are moving uphill, where temperatures are lower and nights colder; toward the poles; to slopes facing away from the sun; and nearer to the sea. This is the most effective and the most expensive response, and for appellations with fixed boundaries it is the hardest. Irrigation, where water exists and the law allows, is an obvious answer to drought and a contested one, since water is growing scarcer in the very regions that need it.</p>
+</div>
 
 <h3>Adaptation in the cellar</h3>
 <p>Earlier picking, acidification, whole-bunch for freshness, lower extraction, alcohol reduction technology, picking at night.</p>
@@ -558,15 +554,14 @@ body:`
 
 <p>The winery can correct some of what the vineyard delivers. Acid may be added where the law permits, and the range of permitted techniques has widened. Alcohol can be lowered by a few tenths of a degree with yeast strains that convert sugar less efficiently, or by more with membranes or a spinning-cone column that remove alcohol from a portion of the wine, and European rules were changed in 2021 to allow partial and total dealcoholization for most categories. Winemakers seeking freshness in ripe years include stems in the fermentation, extract less, and move from small new barrels to large casks, concrete and clay. Each of these treats a symptom, and most producers regard them as secondary to work in the vineyard.</p>
 
-<h3>Adaptation in the law</h3>
+<h3>Adaptation in the law: the appellation dilemma</h3>
+<p>Appellation rules define a wine by its place, its grapes and its methods, on the premise that their combination is stable. Climate change removes the premise. If the grapes that made a region's name no longer ripen there in balance, the appellation must choose between keeping its rules and accepting a different wine, or changing its rules and accepting a different definition. The decisions taken so far show both caution and movement. Bordeaux's admission of new varieties is limited to a small percentage of the blend, to its basic appellations, and to a trial period, and the varieties may not be named on the label. Champagne's trial of a resistant hybrid is similarly restricted. France has created a general framework that lets appellations test varieties for adaptation under such limits.</p>
+<p>Other rules have been relaxed more quietly: bans on irrigation lifted or suspended in dry years, maximum alcohol levels raised, minimum ripeness requirements made irrelevant, permitted planting extended to higher ground. Some producers have chosen to leave their appellations for the freedom of a lesser category. The question an essay should address is how far a region's identity lies in its grape varieties and how far in its soils, its sites and its people, since the answer determines what may change.</p>
+<div class="glance"><h4>At a glance</h4>
 <ul><li><b>Bordeaux</b> approved new varieties for trial in its generic AOCs, including <b>Touriga Nacional</b>, <b>Marselan</b>, <b>Castets</b> and <b>Arinarnoa</b> (reds) and <b>Alvarinho</b> and <b>Liliorila</b> (whites), up to limited percentages. A seventh candidate, Petit Manseng, was not approved.</li>
 <li><b>Champagne</b> approved the disease-resistant hybrid <b>Voltis</b> for limited trial use.</li>
 <li>Many appellations have relaxed irrigation bans and adjusted alcohol or harvest rules.</li></ul>
-
-
-<h3>The appellation dilemma</h3>
-<p>Appellation rules define a wine by its place, its grapes and its methods, on the premise that their combination is stable. Climate change removes the premise. If the grapes that made a region's name no longer ripen there in balance, the appellation must choose between keeping its rules and accepting a different wine, or changing its rules and accepting a different definition. The decisions taken so far show both caution and movement. Bordeaux's admission of new varieties is limited to a small percentage of the blend, to its basic appellations, and to a trial period, and the varieties may not be named on the label. Champagne's trial of a resistant hybrid is similarly restricted. France has created a general framework that lets appellations test varieties for adaptation under such limits.</p>
-<p>Other rules have been relaxed more quietly: bans on irrigation lifted or suspended in dry years, maximum alcohol levels raised, minimum ripeness requirements made irrelevant, permitted planting extended to higher ground. Some producers have chosen to leave their appellations for the freedom of a lesser category. The question an essay should address is how far a region's identity lies in its grape varieties and how far in its soils, its sites and its people, since the answer determines what may change.</p>
+</div>
 
 <h3>How smoke taint works</h3>
 <ul><li>Smoke carries volatile phenols such as <b>guaiacol</b>. They pass into the grape and bind to sugars, which hides them. The fruit can smell clean.</li>
@@ -575,13 +570,12 @@ body:`
 <li>Responses: hand picking, whole-bunch pressing with no skin contact, making rosé or sparkling instead, carbon fining or reverse osmosis. None is a complete cure.</li></ul>
 
 
-<h3>Sustainability beyond climate</h3>
-<p>Glass bottles drive much of wine's carbon footprint (lighter bottles, kegs, bag-in-box and cans reduce it); certifications proliferate (organic, biodynamic, B Corp, regional sustainability schemes); water use, biodiversity and labor conditions are increasingly scrutinized; regenerative viticulture is the new buzzword.</p>
-
-
-<h3>What sustainability means in practice</h3>
+<h3>Sustainability: what it means in practice</h3>
 <p>Wine both suffers from climate change and contributes to it, and the industry has had to examine its own footprint. The surprising finding of every study is how little of a bottle's emissions come from the vineyard. Glass is the largest single item, because it is made at very high temperatures and is heavy to ship, and for a wine sent across the world packaging and transport together account for more than half the total. The weight of a bottle has no effect on the wine inside and has long been used as a signal of quality, which is why reducing it has required collective agreements. Alternative formats, bag-in-box, cans, kegs for restaurants, and returnable bottles, have far lower footprints and are held back by image and, for fine wine, by doubts about long aging.</p>
 <p>In the vineyard the questions are chemicals, water, soil and biodiversity. <strong>Organic</strong> farming forbids synthetic pesticides, herbicides and fertilizers and relies chiefly on copper and sulfur against mildew; its critics point to the accumulation of copper in soils and to the extra tractor passes required. <strong>Biodynamic</strong> farming adds a set of preparations and a calendar derived from the teachings of Rudolf Steiner and treats the farm as a self-sustaining organism. <strong>Regenerative</strong> viticulture, the newest term, emphasizes soil health, cover crops, reduced tillage and the integration of animals, with the aim of storing carbon. Regional sustainability schemes, which cover most of the vineyards of New Zealand, South Africa, Chile and California, take a broader and less strict approach that includes energy, water and labor. A sommelier should be able to explain the differences, since guests ask.</p>
+<div class="glance"><h4>At a glance</h4>
+<p>Glass bottles drive much of wine's carbon footprint (lighter bottles, kegs, bag-in-box and cans reduce it); certifications proliferate (organic, biodynamic, B Corp, regional sustainability schemes); water use, biodiversity and labor conditions are increasingly scrutinized; regenerative viticulture is the new buzzword.</p>
+</div>
 
 <h3>The carbon side</h3>
 <ul><li>Packaging and transport are the largest part of a bottle's footprint. Heavy bottles approach 900 grams; light ones are near 400.</li>

@@ -7,15 +7,14 @@ body:`
 
 <p>The region runs from the Alps to the Caucasus and from the Black Sea to the Levant, and its countries have little in common except their history. Nearly all were once major producers; nearly all lost their place through conquest, ideology or war; and nearly all are now recovering with native grapes and old methods that the rest of the world finds new. For a sommelier the area is a source of distinctive wines at fair prices and of some of the best stories in the trade.</p>
 
-<h3>The Caucasus</h3>
-<ul><li><b>Georgia:</b> some 500 native grapes. <b>Saperavi</b> (one of the few red-fleshed teinturier grapes; deep, high acid) and <b>Rkatsiteli</b> (white; crisp or amber). Kakheti in the east is the heartland. Qvevri amber wines ferment whites on skins for months. UNESCO heritage method since 2013.</li>
-<li><b>Armenia:</b> the Areni-1 cave winery; native <b>Areni</b> grape grown at high altitude.</li></ul>
-
-
-<h3>The oldest wine country</h3>
+<h3>The Caucasus: the oldest wine country</h3>
 <p>The wild grapevine was domesticated somewhere between the Black Sea and the Caspian, and the earliest chemical traces of wine yet found come from Neolithic jars in Georgia, about eight thousand years old. The country has made wine continuously since, and its culture is bound up with it: the vine appears in its church architecture and its national symbols, and wine is made in most rural households.</p>
 <p>Georgia is small and mountainous, with the Greater Caucasus to the north shielding it from Russian cold. <strong>Kakheti</strong>, in the east, holds about three quarters of the vineyard, in two river valleys with a continental climate of hot summers. The west of the country is humid and subtropical, under the influence of the Black Sea, and grows lighter wines from different grapes. Two varieties dominate: <strong>Rkatsiteli</strong>, a hardy, acid white, and <strong>Saperavi</strong>, a red with colored flesh as well as skin, deep, tart and long-lived.</p>
 <p>Under Soviet rule Georgia was the wine cellar of the union. Production was concentrated in large factories, the hundreds of native varieties were reduced in practice to a handful, and the preferred style was semi-sweet red. The traditional method survived in village houses and monasteries. It was a small number of growers and a monastery, bottling wine made in clay in the 2000s, who brought it to foreign attention, and the Russian embargo of 2006 gave the whole industry a reason to look west.</p>
+<div class="glance"><h4>At a glance</h4>
+<ul><li><b>Georgia:</b> some 500 native grapes. <b>Saperavi</b> (one of the few red-fleshed teinturier grapes; deep, high acid) and <b>Rkatsiteli</b> (white; crisp or amber). Kakheti in the east is the heartland. Qvevri amber wines ferment whites on skins for months. UNESCO heritage method since 2013.</li>
+<li><b>Armenia:</b> the Areni-1 cave winery; native <b>Areni</b> grape grown at high altitude.</li></ul>
+</div>
 
 <h3>The evidence and the present trade</h3>
 <p>The claim that Georgia is the birthplace of wine rests on a study published in 2017 by an international team supported by the country's wine agency. Chemical analysis of residues in pottery from two Neolithic villages south of Tbilisi, Gadachrili Gora and Shulaveris Gora, found the compounds characteristic of grape wine in jars dated to about 6000 to 5800 BC, some five centuries earlier than the previous oldest evidence, from a site in the mountains of Iran. The same paper is careful on a point often blurred: the earliest archaeological evidence for winemaking in the buried clay jar, the qvevri, is much later, from the Iron Age, around the eighth century BC. The tradition is ancient, and its continuity over eight thousand years is an inference.</p>
@@ -32,30 +31,28 @@ body:`
 <p>Amber wine, also called orange wine, is white wine made as red wine is made, and the method explains the result. In conventional white winemaking the juice is separated from the skins at once. Here the crushed grapes ferment with their skins, seeds and often stems, and stay in contact with them afterward. The skins give color, which oxidizes from gold to amber; tannin, which gives the wine a grip unknown in ordinary whites; and aromas of dried fruit, tea, nuts and herbs in place of fresh fruit. The buried jar contributes temperature control, since the earth keeps the wine near fourteen degrees through fermentation and aging, and its shape sets up a slow circulation that keeps the solids in motion until they finally sink into the pointed base and leave the wine clear above them.</p>
 <p>The tannins and the exposure to oxygen during the long maceration protect the wine, so that many are bottled with little or no added sulfur. The style is served cool and suits foods that defeat most whites: walnuts, fermented and pickled dishes, strong cheese, spiced meat. The method was taken up in the late 1990s by growers on the border of Italy and Slovenia, who imported Georgian jars, and has since spread through the natural wine movement worldwide.</p>
 
-<h3>Central and Southeast Europe</h3>
+<h3>Central and Southeast Europe: the Adriatic and the Danube</h3>
+<p>The countries of the western Balkans divide into a coastal zone and an inland one. Along the Adriatic the climate is Mediterranean. <strong>Slovenia</strong>'s western districts are continuous with the hills of Friuli across the Italian border, the same marl and sandstone soils and the same grapes under different names, and the frontier drawn in 1947 runs through individual vineyards. <strong>Croatia</strong>'s Dalmatian coast and islands grow Plavac Mali on steep limestone slopes above the sea, where the vines receive sunlight three ways, direct, reflected from the water and reflected from the white rock; the grapes can reach very high sugar, and the wines are strong, dark and sometimes slightly sweet. Research at the turn of this century established that Zinfandel is a Croatian grape, an old variety called Tribidrag or Crljenak Kaštelanski, of which Plavac Mali is an offspring.</p>
+<p>Inland the climate is continental and the landscape that of the Danube basin. <strong>Romania</strong> has one of the largest vineyards in Europe and a wine history as long as any, with the Carpathian foothills providing its best sites. <strong>Moldova</strong> has the highest proportion of its land and its workforce devoted to wine of any country, and for decades sold almost everything to Russia. <strong>Bulgaria</strong> built a state industry in the 1960s and 1970s on international varieties planted for export, and its Cabernet Sauvignon was a fixture of British supermarkets in the 1980s; the break-up of the collective farms after 1989 disorganized production for a generation.</p>
+<p><strong>Switzerland</strong> belongs to this chapter by obscurity only. Its wines are expensive to produce on steep Alpine terraces and are drunk almost entirely at home, so that barely one bottle in a hundred is exported. Chasselas, a neutral grape elsewhere, is taken seriously there, giving subtle, low-acid wines that reflect their site, and the valley of the upper Rhône, the Valais, is one of the driest places in the Alps and holds a collection of rare native grapes.</p>
+<div class="glance"><h4>At a glance</h4>
 <ul><li><b>Slovenia:</b> Goriška Brda (continuous with Italy's Collio), Rebula (Ribolla Gialla), orange-wine leaders; Štajerska for aromatic whites.</li>
 <li><b>Croatia:</b> <b>Plavac Mali</b> (a Zinfandel offspring) on the Dalmatian coast; Dingač on the Pelješac peninsula was Croatia's first protected appellation (1961); <b>Malvazija Istarska</b> in Istria; Graševina (Welschriesling) inland.</li>
 <li><b>Romania:</b> one of Europe's larger producers; Fetească Neagră and Fetească Albă; Dealu Mare reds; Cotnari sweet whites.</li>
 <li><b>Moldova:</b> wine is central to the economy; <b>Cricova</b> and <b>Mileștii Mici</b> have vast underground limestone cellars (Mileștii Mici holds a Guinness record for the largest wine collection). Bordeaux varieties alongside Fetească and Rara Neagră.</li>
 <li><b>Bulgaria:</b> Mavrud and Melnik; once a huge supplier of cheap Cabernet to the UK.</li>
 <li><b>Switzerland:</b> little exported. <b>Chasselas</b> in Vaud (the Lavaux terraces, a UNESCO site since 2007; Dézaley and Calamin Grands Crus); Valais grows Petite Arvine, Cornalin, Humagne Rouge and Pinot Noir (Dôle blends with Gamay); Ticino makes Merlot.</li></ul>
+</div>
 
-
-<h3>The Adriatic and the Danube</h3>
-<p>The countries of the western Balkans divide into a coastal zone and an inland one. Along the Adriatic the climate is Mediterranean. <strong>Slovenia</strong>'s western districts are continuous with the hills of Friuli across the Italian border, the same marl and sandstone soils and the same grapes under different names, and the frontier drawn in 1947 runs through individual vineyards. <strong>Croatia</strong>'s Dalmatian coast and islands grow Plavac Mali on steep limestone slopes above the sea, where the vines receive sunlight three ways, direct, reflected from the water and reflected from the white rock; the grapes can reach very high sugar, and the wines are strong, dark and sometimes slightly sweet. Research at the turn of this century established that Zinfandel is a Croatian grape, an old variety called Tribidrag or Crljenak Kaštelanski, of which Plavac Mali is an offspring.</p>
-<p>Inland the climate is continental and the landscape that of the Danube basin. <strong>Romania</strong> has one of the largest vineyards in Europe and a wine history as long as any, with the Carpathian foothills providing its best sites. <strong>Moldova</strong> has the highest proportion of its land and its workforce devoted to wine of any country, and for decades sold almost everything to Russia. <strong>Bulgaria</strong> built a state industry in the 1960s and 1970s on international varieties planted for export, and its Cabernet Sauvignon was a fixture of British supermarkets in the 1980s; the break-up of the collective farms after 1989 disorganized production for a generation.</p>
-<p><strong>Switzerland</strong> belongs to this chapter by obscurity only. Its wines are expensive to produce on steep Alpine terraces and are drunk almost entirely at home, so that barely one bottle in a hundred is exported. Chasselas, a neutral grape elsewhere, is taken seriously there, giving subtle, low-acid wines that reflect their site, and the valley of the upper Rhône, the Valais, is one of the driest places in the Alps and holds a collection of rare native grapes.</p>
-
-<h3>The Eastern Mediterranean</h3>
+<h3>The Eastern Mediterranean: the Levant and Anatolia</h3>
+<p>The eastern shore of the Mediterranean was the commercial heart of the ancient wine trade. Phoenician merchants from the coast of what is now Lebanon carried wine and the vine itself across the sea in the first millennium BC. The modern industries of the region are recent and operate under difficult conditions. In <strong>Lebanon</strong> nearly all the vineyards lie in the Bekaa, a high valley between two mountain ranges, where altitude of around a thousand meters gives cool nights, snowmelt supplies water, and the summer is so dry that disease is rare. The French mandate between the wars left a preference for the grapes of the southern Rhône and Bordeaux. The country's most famous estate missed only one or two vintages in fifteen years of civil war, trucking its grapes across front lines, and became known abroad for a red of idiosyncratic, old-fashioned character.</p>
+<p><strong>Turkey</strong> has one of the largest areas of vines in the world and makes little wine, since most of the fruit is eaten fresh or dried and alcohol is heavily taxed and may not be advertised. Its native wine grapes, from the high interior of Anatolia, are of real interest. <strong>Cyprus</strong> escaped phylloxera and keeps ungrafted vines at altitude in the Troodos mountains. Its sweet wine from sun-dried grapes was described in antiquity and named in the Middle Ages for the Commandery of the knights who held the island, which makes it a candidate for the oldest named wine in the world.</p>
+<div class="glance"><h4>At a glance</h4>
 <ul><li><b>Lebanon:</b> the Bekaa Valley at about 1,000 m. <b>Château Musar</b> (Gaston Hochar, later Serge Hochar) made wine through the civil war; Cabernet, Cinsault and Carignan reds aged long; native whites Obaideh and Merwah.</li>
 <li><b>Israel:</b> Golan Heights and Upper Galilee lead quality; much wine is kosher (kosher status concerns production supervision, not style).</li>
 <li><b>Turkey:</b> huge grape-growing country, small wine output; Öküzgözü, Boğazkere, Kalecik Karası (reds), Narince and Emir (whites).</li>
 <li><b>Cyprus:</b> <b>Commandaria</b>, a sweet wine from sun-dried Xynisteri and Mavro, claims to be the oldest named wine still in production (linked to the Knights Templar and Hospitaller).</li></ul>
-
-
-<h3>The Levant and Anatolia</h3>
-<p>The eastern shore of the Mediterranean was the commercial heart of the ancient wine trade. Phoenician merchants from the coast of what is now Lebanon carried wine and the vine itself across the sea in the first millennium BC. The modern industries of the region are recent and operate under difficult conditions. In <strong>Lebanon</strong> nearly all the vineyards lie in the Bekaa, a high valley between two mountain ranges, where altitude of around a thousand meters gives cool nights, snowmelt supplies water, and the summer is so dry that disease is rare. The French mandate between the wars left a preference for the grapes of the southern Rhône and Bordeaux. The country's most famous estate missed only one or two vintages in fifteen years of civil war, trucking its grapes across front lines, and became known abroad for a red of idiosyncratic, old-fashioned character.</p>
-<p><strong>Turkey</strong> has one of the largest areas of vines in the world and makes little wine, since most of the fruit is eaten fresh or dried and alcohol is heavily taxed and may not be advertised. Its native wine grapes, from the high interior of Anatolia, are of real interest. <strong>Cyprus</strong> escaped phylloxera and keeps ungrafted vines at altitude in the Troodos mountains. Its sweet wine from sun-dried grapes was described in antiquity and named in the Middle Ages for the Commandery of the knights who held the island, which makes it a candidate for the oldest named wine in the world.</p>
+</div>
 
 <h3>The long view</h3>
 <table class="t"><tr><th>When</th><th>What happened</th></tr>
@@ -142,26 +139,24 @@ summary:"Why England makes sparkling wine, the return of hybrids, Latin America'
 body:`
 <p>The map of wine is being redrawn at its margins. Regions once too cold are ripening grapes, countries with no reputation are making wine that wins international tastings, and old producers long ignored by the trade are finding buyers. This chapter covers the most important of these: England, the smaller countries of Latin America, Asia, and the American states beyond the Pacific coast. None requires the detailed knowledge of the classic regions. Each offers a case study in how wine adapts to an unusual place, and all are increasingly likely to appear on a wine list or in an examination.</p>
 
-<h3>England</h3>
-<p>Climate change has turned southern England into a serious sparkling-wine region. The chalk of the North and South Downs is the same geological seam as Champagne. Traditional-method wines from Chardonnay, Pinot Noir and Meunier dominate; still Bacchus and Pinot Noir are improving. <b>Sussex</b> gained its own PDO in 2022, the first for a whole English county (Cornwall's single-vineyard Darnibole PDO dates from 2017). Producers: Nyetimber, Ridgeview, Gusbourne, Chapel Down, Hambledon. Several Champagne houses (Taittinger, Pommery partnerships) have invested.</p>
-
-
-<h3>Why England makes sparkling wine</h3>
+<h3>England: why it makes sparkling wine</h3>
 <p>England lies between fifty and fifty-two degrees north, beyond the old northern limit of commercial viticulture. Its summers are cool and often wet, and until recently grapes ripened fully in only a few years in ten. Those are poor conditions for still wine and close to ideal for sparkling, which needs grapes picked at low sugar and very high acidity with ripe flavor, the result of a long, slow season. Average temperatures in the growing season in southeast England have risen by about a degree since the 1980s, enough to bring the three Champagne grapes to that point in most years.</p>
 <p>The geology is a second advantage. The chalk that underlies Champagne dips beneath the Channel and reappears in the Downs of Kent, Sussex and Hampshire. Chalk drains freely yet holds water in its pores, reflects light, and gives base wines of high acidity and finesse. Many of the best vineyards are on it, though others on greensand and clay have proved just as good, and the warmest, driest part of the country, the Essex coast, on clay, has become the source of the ripest fruit, including for still Chardonnay and Pinot Noir.</p>
 <p>The industry's modern history is short. Vineyards planted from the 1950s grew early-ripening German crossings for light, off-dry still wines. The change came when a couple from Chicago planted the Champagne varieties in West Sussex in 1988, against local advice, and made a wine by the bottle method that won international competitions in the late 1990s. Investment followed, and two Champagne houses have since bought land and planted in England, a notable endorsement.</p>
+<div class="glance"><h4>At a glance</h4>
+<p>Climate change has turned southern England into a serious sparkling-wine region. The chalk of the North and South Downs is the same geological seam as Champagne. Traditional-method wines from Chardonnay, Pinot Noir and Meunier dominate; still Bacchus and Pinot Noir are improving. <b>Sussex</b> gained its own PDO in 2022, the first for a whole English county (Cornwall's single-vineyard Darnibole PDO dates from 2017). Producers: Nyetimber, Ridgeview, Gusbourne, Chapel Down, Hambledon. Several Champagne houses (Taittinger, Pommery partnerships) have invested.</p>
+</div>
 
-<h3>England in more detail</h3>
+<h3>England by the numbers</h3>
+<p>The official figures show how fast the industry is growing and how unstable its harvests are. The area under vine in England and Wales reached 4,841 hectares in the 2025 industry report, more than six times the 793 hectares of 2005, in over 1,100 vineyards and about 240 wineries. Kent is the largest county, with 1,239 hectares, almost twice the next, West Sussex, at 671; Essex, with 469, has overtaken East Sussex and Hampshire on the strength of recent planting. Chardonnay accounts for 33 percent of vines and Pinot Noir for 30, and ninety-nine varieties are grown in all. In the southeast those two and Meunier dominate; in the Midlands, the north and Wales the leading white is Solaris, one of the disease-resistant crossings.</p>
+<p>Production swings with the weather. The record harvest of 2023 gave 21.6 million bottles. The wet year of 2024 gave 10.7 million, half as much. The warm, dry season of 2025 gave 16.5 million, up 55 percent. Between two thirds and three quarters of the wine each year is sparkling, and nine tenths of that is made by the traditional method. Sales were 9.1 million bottles in 2024, of which 6.2 million were sparkling. The gap between what is made and what is sold is deliberate, since sparkling wine must be aged before release, but it also means that producers are carrying large stocks and need the market to keep growing. The interest of a Burgundy estate, which formed a joint venture in 2025 with an Essex producer after tasting its Pinot Noir, shows that still wine from the warmest sites is now taken seriously abroad.</p>
+<div class="glance"><h4>At a glance</h4>
 <ul><li><b>Size.</b> The 2025 industry report counted 4,841 hectares and 1,104 vineyards in England and Wales, roughly six times the area of 2005. It is still tiny: Champagne alone has about 34,000 hectares.</li>
 <li><b>Grapes.</b> Chardonnay, Pinot Noir and Meunier cover well over half the vineyard. <b>Bacchus</b> is the leading still white: elderflower, nettle and grapefruit, England's answer to Sauvignon Blanc. Older vineyards still hold Seyval Blanc and other hardy varieties.</li>
 <li><b>Where.</b> Kent, Sussex, Hampshire and Surrey, on chalk and greensand, make most of the sparkling wine. The <b>Crouch Valley</b> in Essex is drier and warmer, on clay, and has become the source of England's best still Chardonnay and Pinot Noir. Cornwall's Camel Valley holds a single-vineyard PDO for its Darnibole Bacchus.</li>
 <li><b>History.</b> Hambledon in Hampshire, planted in 1952, was the first commercial vineyard of the modern era. In 1988 two Americans, Stuart and Sandy Moss, planted Nyetimber in Sussex with the Champagne grapes only. Its first wines won international trophies in the late 1990s and set the model everyone followed.</li>
 <li><b>Risk.</b> This is the edge of where vines ripen. Spring frost and rain at flowering swing the crop wildly: 2018 and 2023 were record harvests, 2024 was small and wet.</li></ul>
-
-
-<h3>England by the numbers</h3>
-<p>The official figures show how fast the industry is growing and how unstable its harvests are. The area under vine in England and Wales reached 4,841 hectares in the 2025 industry report, more than six times the 793 hectares of 2005, in over 1,100 vineyards and about 240 wineries. Kent is the largest county, with 1,239 hectares, almost twice the next, West Sussex, at 671; Essex, with 469, has overtaken East Sussex and Hampshire on the strength of recent planting. Chardonnay accounts for 33 percent of vines and Pinot Noir for 30, and ninety-nine varieties are grown in all. In the southeast those two and Meunier dominate; in the Midlands, the north and Wales the leading white is Solaris, one of the disease-resistant crossings.</p>
-<p>Production swings with the weather. The record harvest of 2023 gave 21.6 million bottles. The wet year of 2024 gave 10.7 million, half as much. The warm, dry season of 2025 gave 16.5 million, up 55 percent. Between two thirds and three quarters of the wine each year is sparkling, and nine tenths of that is made by the traditional method. Sales were 9.1 million bottles in 2024, of which 6.2 million were sparkling. The gap between what is made and what is sold is deliberate, since sparkling wine must be aged before release, but it also means that producers are carrying large stocks and need the market to keep growing. The interest of a Burgundy estate, which formed a joint venture in 2025 with an Essex producer after tasting its Pinot Noir, shows that still wine from the warmest sites is now taken seriously abroad.</p>
+</div>
 <h3>English labels and one trap</h3>
 <ul><li><b>English Wine</b> and <b>Welsh Wine</b> are the PDOs; <b>English Regional Wine</b> is the PGI.</li>
 <li><b>Sussex</b> sparkling must be made by the traditional method and spend at least 15 months in bottle, 12 of them on the lees.</li>
@@ -178,33 +173,28 @@ body:`
 
 <p>The comparison in the table follows from climate and age. English base wines have more malic acid than those of Champagne and so a sharper, greener edge, and many producers put them through malolactic conversion and give long lees aging to soften it. The houses are young and have not had time to build the deep stocks of reserve wines that give a great Champagne blend its complexity and consistency, so vintage variation shows more. Yields are low and irregular, land and labor are expensive, and the wines cannot be cheap. Their case rests on purity, tension and a distinctive orchard-fruit character.</p>
 
-<h3>The new cold frontier</h3>
+<h3>The new cold frontier, and the return of hybrids</h3>
 <p>Warmer summers are only half the story further north. Belgium, the Netherlands, Denmark, Sweden and Poland now make wine largely with <b>PIWI</b> grapes: modern crossings bred to resist mildew, such as Solaris, Souvignier Gris and Johanniter. They ripen early and need far fewer sprays, which matters in damp climates.</p>
-
-
-<h3>Hybrids return</h3>
-<p>The resistant varieties mentioned above deserve a fuller explanation, since they are likely to matter everywhere. The European vine has no natural defense against the two mildews and the insect that arrived from America in the nineteenth century. Grafting solved the insect, and spraying has controlled the mildews ever since, at a cost in money, labor and chemicals: vineyards receive a share of Europe's fungicides far out of proportion to their area. Breeders have crossed European vines with American and Asian species that carry resistance genes and then crossed the offspring back to European varieties over several generations, selecting for wine quality. The modern results are mostly European in ancestry, need a fraction of the spraying, and make wine that no longer has the off-flavors of the old hybrids. European law has admitted them to appellation wines since 2021, and for countries with wet summers and no vinous tradition to protect they are the obvious choice.</p>
+<p>Resistant varieties deserve a fuller explanation, since they are likely to matter everywhere. The European vine has no natural defense against the two mildews and the insect that arrived from America in the nineteenth century. Grafting solved the insect, and spraying has controlled the mildews ever since, at a cost in money, labor and chemicals: vineyards receive a share of Europe's fungicides far out of proportion to their area. Breeders have crossed European vines with American and Asian species that carry resistance genes and then crossed the offspring back to European varieties over several generations, selecting for wine quality. The modern results are mostly European in ancestry, need a fraction of the spraying, and make wine that no longer has the off-flavors of the old hybrids. European law has admitted them to appellation wines since 2021, and for countries with wet summers and no vinous tradition to protect they are the obvious choice.</p>
 
 <h3>Latin America beyond Argentina and Chile</h3>
+<p><strong>Uruguay</strong> is the fourth producer of South America and the one most unlike its neighbors. It has no mountains and no desert. Its vineyards lie on gentle hills near the River Plate and the Atlantic, with rain through the year and a humid, temperate climate that the trade compares to Bordeaux. Family holdings are small and the wine was made for local drinking. Tannat, the fiercely tannic grape of Madiran in southwest France, was brought by Basque immigrants in the 1870s and took to the clay soils, and modern producers manage its tannin through ripeness, gentle extraction and blending. New vineyards on granite hills in the east, close to the ocean, have added fresher reds and whites.</p>
+<p><strong>Brazil</strong> grows most of its wine in the hills of its southernmost state, settled by Italians from the Veneto in the 1870s. The climate is wet and humid, difficult for red wine, and the region found its vocation in sparkling: both dry wines by the bottle and tank methods and a sweet, aromatic Muscat modeled on Asti. A wholly different viticulture exists in the dry northeast, close to the equator, where the vine never goes dormant and irrigation and pruning allow two harvests or more a year. <strong>Mexico</strong> has the oldest winery in the Americas and a history interrupted when the Spanish crown restricted colonial wine to protect its own. Nearly all its quality wine now comes from valleys in the north of Baja California, where the cold Pacific gives a Mediterranean climate; water is the limiting factor, and salinity in the wells can be tasted in some wines. <strong>Bolivia</strong> farms vines at seventeen hundred to over two thousand meters, with intense light, and <strong>Peru</strong>'s coastal desert valleys, the first wine region of South America in the sixteenth century, grow grapes chiefly for distillation.</p>
+<div class="glance"><h4>At a glance</h4>
 <ul><li><b>Uruguay:</b> Atlantic-influenced, humid; <b>Tannat</b> is the national grape, softer than Madiran. Canelones near Montevideo produces most; Maldonado on the coast is the quality frontier.</li>
 <li><b>Brazil:</b> Serra Gaúcha in the far south; traditional-method and Moscatel sparkling wine are its strength.</li>
 <li><b>Mexico:</b> Casa Madero in Coahuila (founded 1597) is the oldest winery in the Americas. Baja California's <b>Valle de Guadalupe</b> makes most of the country's wine: Mediterranean climate, Nebbiolo, Tempranillo and blends.</li>
 <li><b>Bolivia and Peru:</b> very high-altitude vineyards in Tarija; Peru's grapes mostly become Pisco.</li></ul>
-
-
-<h3>Latin America's other producers</h3>
-<p><strong>Uruguay</strong> is the fourth producer of South America and the one most unlike its neighbors. It has no mountains and no desert. Its vineyards lie on gentle hills near the River Plate and the Atlantic, with rain through the year and a humid, temperate climate that the trade compares to Bordeaux. Family holdings are small and the wine was made for local drinking. Tannat, the fiercely tannic grape of Madiran in southwest France, was brought by Basque immigrants in the 1870s and took to the clay soils, and modern producers manage its tannin through ripeness, gentle extraction and blending. New vineyards on granite hills in the east, close to the ocean, have added fresher reds and whites.</p>
-<p><strong>Brazil</strong> grows most of its wine in the hills of its southernmost state, settled by Italians from the Veneto in the 1870s. The climate is wet and humid, difficult for red wine, and the region found its vocation in sparkling: both dry wines by the bottle and tank methods and a sweet, aromatic Muscat modeled on Asti. A wholly different viticulture exists in the dry northeast, close to the equator, where the vine never goes dormant and irrigation and pruning allow two harvests or more a year. <strong>Mexico</strong> has the oldest winery in the Americas and a history interrupted when the Spanish crown restricted colonial wine to protect its own. Nearly all its quality wine now comes from valleys in the north of Baja California, where the cold Pacific gives a Mediterranean climate; water is the limiting factor, and salinity in the wells can be tasted in some wines. <strong>Bolivia</strong> farms vines at seventeen hundred to over two thousand meters, with intense light, and <strong>Peru</strong>'s coastal desert valleys, the first wine region of South America in the sixteenth century, grow grapes chiefly for distillation.</p>
+</div>
 
 <h3>Asia</h3>
+<p><strong>China</strong>'s modern industry dates from joint ventures with French companies in the 1980s and grew rapidly with the domestic market for red wine until about 2012, since when production has fallen sharply. The eastern coast, where it began, has a monsoon climate with summer rain and rot. The most promising region is Ningxia, on the upper Yellow River at about eleven hundred meters, an arid plain irrigated from the river and sheltered from the desert by a mountain range. Summers are sunny and dry; winters reach minus twenty-five degrees, so each autumn the vines are taken off their wires and buried under a mound of soil, and uncovered in spring, a labor that adds greatly to cost and shortens the life of the vine. Cabernet Sauvignon and a French crossing, Marselan, dominate. Vineyards in the far southwest, near Tibet, at over two thousand meters, are owned by a French luxury group.</p>
+<p><strong>Japan</strong>'s summers are hot, humid and wet, with typhoons at harvest, and growers traditionally trained vines on high overhead pergolas to lift the fruit into moving air, sometimes with a paper cap over each bunch. Koshu, a pink-skinned grape of mostly European descent that reached Japan along the Silk Road centuries ago, has thick skins that resist rot and makes a delicate, low-alcohol white with flavors of citrus and a slight bitterness, well suited to Japanese food. The northern island, cooler and drier, is planted with German and Burgundian varieties. <strong>India</strong>'s wine region lies inland from Mumbai at about six hundred meters, within the tropics; growers prune twice, once after harvest to rest the vine through the monsoon and once in autumn, so that the grapes ripen in the dry, cooler months and are picked from January to March.</p>
+<div class="glance"><h4>At a glance</h4>
 <ul><li><b>China:</b> now among the world's largest vineyard areas (much for table grapes). <b>Ningxia</b>, at the foot of the Helan Mountains, makes Bordeaux-style reds; winters are so cold vines are buried for protection. LVMH's Ao Yun grows Cabernet high in Yunnan near the Himalayas. Penfolds and others have invested.</li>
 <li><b>Japan:</b> the native-adapted <b>Koshu</b> grape in Yamanashi (delicate, citrusy whites); Hokkaido is emerging for Pinot Noir and sparkling.</li>
 <li><b>India:</b> Nashik in Maharashtra; Sula Vineyards is the leading producer.</li></ul>
-
-
-<h3>Asia in more detail</h3>
-<p><strong>China</strong>'s modern industry dates from joint ventures with French companies in the 1980s and grew rapidly with the domestic market for red wine until about 2012, since when production has fallen sharply. The eastern coast, where it began, has a monsoon climate with summer rain and rot. The most promising region is Ningxia, on the upper Yellow River at about eleven hundred meters, an arid plain irrigated from the river and sheltered from the desert by a mountain range. Summers are sunny and dry; winters reach minus twenty-five degrees, so each autumn the vines are taken off their wires and buried under a mound of soil, and uncovered in spring, a labor that adds greatly to cost and shortens the life of the vine. Cabernet Sauvignon and a French crossing, Marselan, dominate. Vineyards in the far southwest, near Tibet, at over two thousand meters, are owned by a French luxury group.</p>
-<p><strong>Japan</strong>'s summers are hot, humid and wet, with typhoons at harvest, and growers traditionally trained vines on high overhead pergolas to lift the fruit into moving air, sometimes with a paper cap over each bunch. Koshu, a pink-skinned grape of mostly European descent that reached Japan along the Silk Road centuries ago, has thick skins that resist rot and makes a delicate, low-alcohol white with flavors of citrus and a slight bitterness, well suited to Japanese food. The northern island, cooler and drier, is planted with German and Burgundian varieties. <strong>India</strong>'s wine region lies inland from Mumbai at about six hundred meters, within the tropics; growers prune twice, once after harvest to rest the vine through the monsoon and once in autumn, so that the grapes ripen in the dry, cooler months and are picked from January to March.</p>
+</div>
 
 <h3>The United States beyond the West Coast</h3>
 <p>Every US state makes wine. Notables: Virginia (Viognier, Cabernet Franc, Petit Manseng), Texas Hill Country (Tempranillo, Rhône grapes), Michigan (Riesling), Idaho (Snake River Valley), Arizona, and New Mexico (Gruet sparkling).</p>
@@ -294,9 +284,6 @@ body:`
 <h3>Questions that open, questions that close</h3>
 <ul><li><b>Good:</b> "What do you usually enjoy?" "Lighter or richer tonight?" "Something familiar, or shall I show you something new?" "What are you thinking of eating?"</li>
 <li><b>Poor:</b> "What's your budget?" "Do you know much about wine?" "Red or white?" as the only question. Each puts the guest on the spot or tells you nothing.</li></ul>
-
-
-<h3>Why questions work better than recommendations</h3>
 <p>A recommendation made before the guest has spoken is a guess. Two or three questions turn it into a fitted suggestion and, as important, make the guest feel heard. The useful questions concern what the table is eating, what they usually enjoy drinking, whether they want something familiar or something new, and the style they have in mind: lighter or fuller, crisp or rich. Naming a wine they have liked before is the most informative answer a guest can give, since it reveals taste and price range together. Open questions gather information early, and closed questions, offering a choice between two things, help a hesitant guest decide.</p>
 <p>The answers should be translated, since guests often use words loosely. "Dry" commonly means not fruity or not oaky. "Smooth" means low in tannin and acidity. "Not too heavy" may refer to alcohol, oak or body. Asking for an example settles it.</p>
 
@@ -334,11 +321,8 @@ body:`
 <p>A description should let the guest imagine the wine and decide whether they want it. That means plain words about what it will be like to drink: its weight, whether it is crisp or soft, dry or fruity, and one or two flavors a person can picture. It means comparison with something the guest knows, "like a richer Sancerre" or "lighter than a Napa Cabernet". And it often means a sentence of story, the family that makes it, the old vines, the hillside, which gives a guest something to tell their companions and makes the wine memorable. A list of six aromas means little to most people, and technical terms such as malolactic or phenolic are for colleagues.</p>
 <p>Enthusiasm is persuasive when it is real. A sommelier who says a wine is a personal favorite, and can say why, will sell it. Honesty is equally persuasive: steering a guest away from an expensive bottle that is not showing well, toward a cheaper one that is, earns trust that pays back many times.</p>
 
-<h3>Upselling the right way</h3>
-<p>Upselling means suggesting the wine that improves the meal, sometimes the more expensive bottle, sometimes a better-value one the guest hasn't heard of. Trust earned this way brings people back. Classic moves: a magnum for a large table, a half bottle of dessert wine, a by-the-glass pairing flight, a mature vintage for a special occasion.</p>
-
-
 <h3>Selling up without pushing</h3>
+<p>Upselling means suggesting the wine that improves the meal, sometimes the more expensive bottle, sometimes a better-value one the guest hasn't heard of. Trust earned this way brings people back. Classic moves: a magnum for a large table, a half bottle of dessert wine, a by-the-glass pairing flight, a mature vintage for a special occasion.</p>
 <p>There is a clear line between suggesting something better and pressing a guest to spend more than they wish. The first is service. It consists of offering options the guest may not have considered, a half bottle of something to start, a second bottle of a different kind, a glass of sweet wine with dessert, a better wine at a modest step up in price that suits the food particularly well, and of doing so once, with a reason, and accepting the answer. The second damages the relationship and is noticed immediately. The test is whether the guest will be glad afterward that the suggestion was made.</p>
 <p>Much selling up is a matter of timing and attention. An empty bottle with the main course still to come is an opportunity to ask whether the table would like another. Aperitifs sell when offered as guests sit down, and after-dinner drinks when offered with the dessert menu. Water, coffee and by-the-glass pairings all follow the same principle: offer at the moment of need.</p>
 
@@ -350,15 +334,12 @@ body:`
 <li>Offer dessert wine with the dessert menu, not after the plates land.</li></ul>
 
 
-<h3>Problems</h3>
+<h3>When things go wrong</h3>
 <ul><li><b>Faulty bottle:</b> taste it discreetly, agree, replace it, no argument.</li>
 <li><b>Guest dislikes a sound wine:</b> usually replace it and sell the bottle by the glass; offer an alternative that fits what they didn't like.</li>
 <li><b>Wrong vintage on the list:</b> tell the guest before opening and offer the alternative or a price adjustment.</li>
 <li><b>Corkage:</b> know the policy; taste the guest's wine if offered; treat their bottle with the same ceremony.</li>
 <li><b>Over-served guest:</b> responsible service is law and duty: slow down service, offer water and food, involve a manager.</li></ul>
-
-
-<h3>When things go wrong</h3>
 <p>Complaints and mishaps are the test of a professional, and the same approach applies to nearly all of them. Listen without interrupting, acknowledge the problem without arguing, apologize, fix it quickly, and follow up. A guest who believes a wine is faulty is given another, whether or not the sommelier agrees, since proving the guest wrong at the table wins nothing. A guest who simply dislikes a recommended wine should have it replaced gracefully, because the recommendation was the sommelier's responsibility. A spill is dealt with at once and the cleaning offered. A wrong bottle opened is the restaurant's cost.</p>
 <p>The harder cases involve judgment. A guest who has had too much to drink must be refused further service, for legal reasons as well as for their safety, and this is done quietly, with the support of a manager, by slowing service, offering food and water, and speaking privately if necessary. A guest who is rude to staff is handled with calm firmness. A host whose guests are ordering beyond what the host seems comfortable with can be helped by discreetly directing suggestions to the host. In every case the aim is to solve the problem without drawing the attention of the room.</p>
 
@@ -406,16 +387,13 @@ summary:"Designing a list for a particular room, why the glass program carries t
 body:`
 <p>A wine director is a buyer, a merchant, a teacher, a stock controller and a salesperson, and in most restaurants spends more hours on those tasks than on opening bottles for guests. This chapter describes how a wine program is designed and run. Its theme is that every decision, what to list, how to price, what to pour by the glass, how to train, should follow from a clear idea of what the restaurant is and who its guests are.</p>
 
-<h3>Designing the list</h3>
+<h3>Designing the list as a statement of purpose</h3>
 <ul><li><b>Fit the restaurant:</b> cuisine, price point, guests, storage space.</li>
 <li><b>Core and rotation:</b> reliable staples guests return for, plus rotating discoveries.</li>
 <li><b>Breadth vs depth:</b> a neighborhood bistro needs breadth across styles; a destination restaurant may need depth (verticals of a great producer, multiple vintages).</li>
 <li><b>Organization:</b> by country and region (traditional), by style from light to full (a "progressive" list, guest-friendly), or by grape. Keep one logic throughout.</li>
 <li><b>Price ladder:</b> every section has an entry, middle and splurge option.</li>
 <li><b>Accuracy:</b> producer, wine, appellation, vintage, bin number. Errors cost trust and money.</li></ul>
-
-
-<h3>The list as a statement of purpose</h3>
 <p>A wine list is the most visible expression of a program, and a good one is designed for a particular room. The questions that shape it come before any wine is chosen. What is the cuisine, and which wines suit it? What do guests spend on a meal, and so on a bottle? How many of them are regulars, visitors, business diners, enthusiasts? How much storage is there, and how much capital may be tied up? How many staff will sell the list, and how much do they know? A neighborhood bistro with forty wines, chosen to suit the menu and priced for weekly visits, has a better list than one with four hundred that nobody on the floor can describe.</p>
 <p>Within those limits a list needs balance and character. Balance means that a guest of any taste and budget finds something: familiar names for those who want reassurance, a spread of prices with real choice at the lower end, a range of styles in each color. Character means a point of view, a region in depth, a commitment to small growers, a strength in mature wines, that gives the restaurant an identity and gives guests a reason to explore. The proportion is a matter of judgment. Too little of the familiar and guests feel lost; too much and the list could belong to anyone.</p>
 <p>Organization should serve the guest. Lists are arranged by country and region, by grape variety, or by style and weight, and the last is easiest for a guest without specialist knowledge. Whatever the system, each entry needs the producer, the wine, the place, the vintage and the price, stated accurately, and the list must be kept current: a guest told that the first two wines chosen are unavailable has been let down before the meal begins.</p>
@@ -432,15 +410,12 @@ body:`
 <p>The by-the-glass list is often the highest-margin part of a program and the place guests try new things. Price a glass so that the first pour or two covers the bottle cost (a common rule of thumb), then protect the rest with preservation: inert gas, Coravin-style systems for premium pours, and strict rotation. Track open bottles daily.</p>
 
 
-<h3>Building the by-the-glass list</h3>
+<h3>The by-the-glass list, and why it carries the business</h3>
 <ul><li><b>Size:</b> 10 to 20 wines suit most restaurants. More than the staff can describe is too many.</li>
 <li><b>Coverage:</b> at least one sparkling, a crisp white, an aromatic white, a rich white, a rosé, a light red, a medium red, a full red and something sweet.</li>
 <li><b>Price spread:</b> a clear entry glass, a cluster in the middle, one or two premium pours under a preservation system.</li>
 <li><b>Familiar and new:</b> a guest should always find one name they know and one they don't.</li>
 <li><b>Pour size:</b> 5 or 6 oz, stated on the list, with half-glasses or carafes if the room suits them.</li></ul>
-
-
-<h3>Why the glass program carries the business</h3>
 <p>In most restaurants wines by the glass account for a large share of wine sales, often more than half, and a still larger share of guests' experience, since many never order a bottle. The selection must therefore do several things in few slots: cover the main styles, suit the menu, include safe choices and at least one or two that are interesting, and turn over fast enough that open bottles do not spoil. Each wine is costed so that the first glass roughly pays for the bottle. Freshness is managed by matching the number of wines to the volume of trade, by dating open bottles, by tasting them at the start of each service, and by preservation systems for the slower and more expensive pours.</p>
 <p>The glass list is also the best tool for introducing guests to something new, since a glass is a small commitment, and for moving stock: a wine that is not selling by the bottle can be poured by the glass, and the last bottles of a bin can be offered as a special. Pairings by the glass with a tasting menu combine both functions.</p>
 
@@ -469,14 +444,11 @@ body:`
 <li><b>Temperature.</b> Refuse wine that arrives hot from a truck in summer; the damage won't show until a guest tastes it.</li></ol>
 
 
-<h3>Cellar and inventory</h3>
+<h3>The cellar as a working system</h3>
 <ul><li>Assign bin numbers, store by bin, and match list to physical stock.</li>
 <li>Count at least monthly; reconcile against sales (variance analysis).</li>
 <li>Rotate first in, first out; track drinking windows of aging stock.</li>
 <li>Keep temperature at 50-60°F (10-15°C) and humidity about 60-70%.</li></ul>
-
-
-<h3>The cellar as a working system</h3>
 <p>The physical organization of storage decides how smoothly service runs. Each wine has a location, a bin number recorded on the list or in the inventory system, so that anyone can find it quickly. Wines for immediate service are kept at serving temperature close to the floor, with reserves in the main cellar. New deliveries are placed behind existing stock. Counts are easier and more accurate when storage is orderly, and modern inventory software, linked to the till, records every sale against stock and flags what is running low. The discipline is unglamorous and it is the difference between a program that knows what it has and one that discovers shortages at the table.</p>
 
 <h3>Numbers the owner will ask for</h3>
@@ -493,11 +465,8 @@ body:`
 <p>The sommelier can't be at every table. Train servers with short daily tastings ("pre-shift") on two wines: how to describe them, what they pair with, what they cost. A server who can sell the by-the-glass list moves more wine than any list design.</p>
 
 
-<h3>Training that sticks</h3>
+<h3>Training that sticks, and why it pays</h3>
 <p>Five minutes before every service: one wine, tasted by everyone, with three facts on a card: what it is, what it tastes like in plain words, and which two dishes to sell it with. Once a month, a longer class on one region. A server who has tasted a wine sells it; a server who has only read about it recommends the house pour.</p>
-
-
-<h3>Why training is the best investment</h3>
 <p>In most restaurants the sommelier speaks to a minority of tables. The servers sell most of the wine, and a program is only as good as their ability to describe and recommend it. Staff who are unsure avoid the subject or default to the cheapest familiar name. Staff who have tasted the wines and can say one true, appealing thing about each sell more, sell better, and enjoy the work more, which reduces turnover.</p>
 <p>Effective training is short, frequent and practical. A few minutes before each service, tasting one or two wines with the dishes they suit, does more than an occasional long seminar. The aim is confidence with a small number of wines, built up over time: what it tastes like in plain words, what to serve it with, one fact about where it comes from. Staff should also be trained in the mechanics of service, in responsible service of alcohol, and in when to call the sommelier. Incentives, such as recognition for the best sales of a featured wine, help, provided they reward what is good for the guest.</p>
 
@@ -519,10 +488,8 @@ body:`
 <p>A wine program grows in reputation through the things it does beyond the nightly list. Dinners with visiting winemakers, themed tastings, pairing menus and classes bring in guests on quiet nights, deepen the loyalty of regulars and attract the attention of the press and of suppliers. A list entered for awards, a presence in guides and online, and word of mouth among enthusiasts all draw a kind of guest who spends on wine. Private dining and corporate events are an important source of beverage revenue and reward careful planning of menus and quantities.</p>
 <p>Growth should be deliberate. A cellar can be built by laying down a few cases each year of wines that will improve, bought on release when prices are lowest, so that in five or ten years the restaurant can offer mature bottles at fair prices, an attraction no newly opened competitor can match.</p>
 
-<h3>The law</h3>
+<h3>The law, and your responsibility</h3>
 <p>Selling alcohol is a licensed privilege. The wine director is responsible for checking age, refusing service to intoxicated guests, keeping to licensed hours and knowing the local rules on corkage and carrying out unfinished bottles. In many US states "dram shop" laws make the business liable for harm caused by a guest it over-served.</p>
-
-<h3>Responsibility</h3>
 <p>The sale of alcohol is licensed and regulated everywhere, and a wine director is responsible for compliance. The essentials are common to most jurisdictions: alcohol may not be served to anyone under the legal age, which requires checking identification where there is doubt, nor to anyone who is visibly intoxicated, and in many places the establishment and the server can be held liable for harm done by a guest who was served too much. Hours of sale, the purchase of stock only from licensed sources, the keeping of records, and rules on guests bringing or taking away wine are all fixed by local law, which varies widely and must be learned for the place of work. Beyond the law there is a duty of care. Knowing how to slow service tactfully, to offer food and water, and to arrange a safe way home is part of the profession.</p>
 
 <h3>Building a list from nothing: a worked example</h3>
@@ -564,26 +531,22 @@ summary:"Whisky from grain to cask, what the Scotch categories mean, how far reg
 body:`
 <p>Whisky is spirit distilled from grain and aged in wood, and its many kinds are variations on four decisions: which grain, which still, which cask, and how long. National laws fix those decisions differently, and the result is a family of spirits that ranges from the smoky malts of a Scottish island to the sweet, vanilla-rich whiskey of Kentucky. This chapter explains the stages of production and then shows how each country's rules produce its style. The spelling follows custom: whisky in Scotland, Canada and Japan, whiskey in Ireland and the United States.</p>
 
-<h3>Production</h3>
+<h3>Production: from grain to spirit</h3>
+<p>The process begins with turning starch into sugar. <strong>Malting</strong> does this for barley: the grain is steeped in water, allowed to germinate for several days so that it develops enzymes, and then dried in a kiln to stop growth. If the kiln is fired with <strong>peat</strong>, partly decayed vegetation cut from bogs, the smoke deposits phenolic compounds on the malt that survive into the whisky as the smoky, medicinal, tarry character associated with certain Scotch. The degree of peating is the distiller's choice and is measured in parts per million of phenols in the malt. Other grains, maize, rye and wheat, are not usually malted; they are cooked to release their starch and converted with a portion of malted barley or added enzymes.</p>
+<p>The ground grain is mixed with hot water in the <em>mash</em>, the sugary liquid is drawn off and fermented with yeast for two to four days into a kind of beer of seven to ten percent alcohol, called the wash, and this is distilled. Long fermentation gives more fruity esters. Malt whisky is distilled in copper pot stills, twice in Scotland as a rule and three times in the traditional Irish method, and the shape of the still affects the result: tall stills with long, narrow necks let only the lightest vapors through and give delicate spirit, and short, squat ones give heavy, oily spirit. Grain whisky is distilled in column stills to a higher strength and is lighter.</p>
+<p>The new spirit is diluted to about 63 percent and filled into oak casks. In Scotland and Ireland it must age at least three years; most is aged much longer. The cask, its size, its wood and what it held before, supplies most of the mature flavor.</p>
+<div class="glance"><h4>At a glance</h4>
 <ol><li><b>Malting</b> (for malt whisky): barley is steeped, germinated, then dried. Drying over peat fires gives smoky phenols, measured in parts per million (Islay malts can exceed 40 ppm).</li>
 <li><b>Mashing:</b> hot water converts starch to sugar; the sweet liquid is wort.</li>
 <li><b>Fermentation:</b> yeast makes a beer-like "wash" of about 8% abv.</li>
 <li><b>Distillation:</b> pot stills (usually twice; triple in much Irish whiskey and at Auchentoshan) or column stills (grain whisky, most bourbon in a column-plus-doubler setup).</li>
 <li><b>Maturation:</b> most flavor comes from the cask: ex-bourbon barrels (vanilla, coconut), ex-Sherry butts (dried fruit, spice, nuts), wine casks, and "finishing" in a second cask. The "angel's share" evaporates each year.</li></ol>
+</div>
 
-
-<h3>From grain to spirit</h3>
-<p>The process begins with turning starch into sugar. <strong>Malting</strong> does this for barley: the grain is steeped in water, allowed to germinate for several days so that it develops enzymes, and then dried in a kiln to stop growth. If the kiln is fired with <strong>peat</strong>, partly decayed vegetation cut from bogs, the smoke deposits phenolic compounds on the malt that survive into the whisky as the smoky, medicinal, tarry character associated with certain Scotch. The degree of peating is the distiller's choice and is measured in parts per million of phenols in the malt. Other grains, maize, rye and wheat, are not usually malted; they are cooked to release their starch and converted with a portion of malted barley or added enzymes.</p>
-<p>The ground grain is mixed with hot water in the <em>mash</em>, the sugary liquid is drawn off and fermented with yeast for two to four days into a kind of beer of seven to ten percent alcohol, called the wash, and this is distilled. Long fermentation gives more fruity esters. Malt whisky is distilled in copper pot stills, twice in Scotland as a rule and three times in the traditional Irish method, and the shape of the still affects the result: tall stills with long, narrow necks let only the lightest vapors through and give delicate spirit, and short, squat ones give heavy, oily spirit. Grain whisky is distilled in column stills to a higher strength and is lighter.</p>
-<p>The new spirit is diluted to about 63 percent and filled into oak casks. In Scotland and Ireland it must age at least three years; most is aged much longer. The cask, its size, its wood and what it held before, supplies most of the mature flavor.</p>
-
-<h3>Label terms</h3>
+<h3>Label terms, and what the Scotch categories mean</h3>
 <ul><li>An age statement is the age of the <b>youngest</b> whisky in the bottle. NAS = no age statement.</li>
 <li><b>Single malt:</b> 100% malted barley, pot-distilled at one distillery. <b>Blended malt:</b> malts from several distilleries. <b>Blended Scotch:</b> malt plus grain whisky (most Scotch sold).</li>
 <li><b>Cask strength:</b> bottled without dilution. <b>Non-chill-filtered:</b> keeps oils and texture.</li></ul>
-
-
-<h3>What the Scotch categories mean</h3>
 <p>The Scotch terms describe two things, the grain and still, and whether the whisky comes from one distillery. A <strong>single malt</strong> is made from malted barley alone, in pot stills, at a single distillery; the word single refers to the distillery, and the bottle is normally a blend of many casks of different ages from that one place. A <strong>single grain</strong> comes from one distillery and is made in column stills from other cereals. A <strong>blended Scotch</strong> combines malts from many distilleries with grain whisky, and accounts for about nine bottles in ten sold. Blending was the innovation of nineteenth-century grocers who mixed the pungent malts of the Highlands with lighter grain whisky to make a consistent, approachable product, and it built the worldwide trade. A <strong>blended malt</strong> contains malts from several distilleries and no grain whisky.</p>
 <p>Other label terms concern handling. <em>Cask strength</em> means bottled without dilution, at fifty to sixty percent or more. <em>Single cask</em> means the contents of one barrel. <em>Non-chill-filtered</em> means the whisky has not been chilled and filtered to remove compounds that cause haze when cold, which some believe also removes texture. Caramel coloring is permitted in Scotch to standardize appearance, and some producers state that they do not use it.</p>
 
@@ -644,9 +607,6 @@ body:`
 
 <h3>Whisky elsewhere</h3>
 <p>Serious single malts now come from Taiwan (Kavalan), India (Amrut, Paul John), Australia (Sullivans Cove, Starward), England, Wales and the Nordic countries. Hot climates mature whisky several times faster than Scotland, so young ages there are no mark of immaturity.</p>
-
-
-<h3>The other traditions</h3>
 <p><strong>Irish whiskey</strong> was the world's leading spirit in the nineteenth century and nearly disappeared in the twentieth, through the loss of the American market to Prohibition, a trade war with Britain and its distillers' refusal to adopt the column still. Its distinctive style is single pot still whiskey, made from a mash of both malted and unmalted barley, a practice that began as a way to avoid a tax on malt and gives a spicy, creamy, oily spirit. Triple distillation and the general absence of peat make most Irish whiskey smooth and light. The industry has revived since the 1990s from three distilleries to several dozen.</p>
 <p><strong>Japanese whisky</strong> was founded in the 1920s by a man who had studied distilling in Scotland and the company owner who employed him, and it follows the Scotch model closely, with malt and grain whiskies blended. Because Japanese companies do not exchange stock with competitors, each makes a wide range of styles in-house, with different stills, yeasts and casks, including native oak. International awards from the early 2000s led to a shortage of aged stock, and rules agreed by the industry in 2021 defined the term more tightly, since some products sold as Japanese had contained imported whisky. <strong>Canadian whisky</strong> is typically a blend of a light base spirit with smaller amounts of flavoring whiskies, often of rye, each grain distilled and aged separately. New producers in Taiwan, India, Australia and across Europe have shown that warm climates mature whisky quickly and that the category is no longer tied to its old homes.</p>
 
@@ -729,12 +689,11 @@ body:`
 <p>The wine is distilled twice in a small copper pot still of a design fixed by law, heated by a direct flame. The first distillation gives a cloudy liquid of about thirty percent; the second, of the hearts of the first, gives a clear spirit of about seventy percent. Many producers distill the wine with its lees, the dead yeast, which adds richness and a creamy texture. The spirit then ages in casks of French oak, traditionally from the forests of Limousin, whose wide grain gives up tannin and vanilla readily, and its progress is managed by moving it from newer to older casks and from drier to damper cellars. A dry cellar gives a firmer, spicier spirit, a damp one a rounder, softer one. Over decades the oldest spirits develop a prized character called <em>rancio</em>, with notes of nuts, mushroom and old leather, and are eventually transferred to glass demijohns to stop further change.</p>
 <p>The region is divided into six districts ranked by the quality of spirit they give, which follows the chalk content of the soil. The two at the center, whose name refers to open chalky country and has nothing to do with sparkling wine, give the finest and longest-lived spirit. The grades on the label state the minimum age of the youngest spirit in the blend: two years for the first, four for the next, and ten for the highest regular grade. Nearly all Cognac is blended across districts, ages and often hundreds of casks to a house style, and four large houses sell most of it.</p>
 
-<h3>Armagnac</h3>
-<p>Older than Cognac, mostly single continuous distillation in the <b>alambic armagnacais</b> at low strength, so it keeps more character. Areas: <b>Bas-Armagnac</b> (finest), Ténarèze, Haut-Armagnac. Grapes: Ugni Blanc, <b>Baco 22A</b> (a hybrid), Folle Blanche, Colombard. Vintage-dated Armagnacs are common. Blanche d'Armagnac is unaged.</p>
-
-
-<h3>Armagnac by contrast</h3>
+<h3>Armagnac, by contrast with Cognac</h3>
 <p>Armagnac, from Gascony in the southwest, is the older brandy and differs from Cognac at almost every step. It uses several grape varieties, including a hybrid found nowhere else in French appellation spirits, which gives a full, prune-like character. Most is distilled once, in a small continuous column still peculiar to the region, to a low strength of fifty-two to sixty percent, so it retains more of the heavier flavor compounds and is more rustic and aromatic when young. It ages in local black oak, which is rich in tannin. Production is in the hands of many small growers and a few merchants, and the region has kept a tradition of bottling single vintages. The result is a brandy of more individual and less polished character than Cognac, with flavors of dried fruit, toffee and spice, usually at a lower price for a given age.</p>
+<div class="glance"><h4>At a glance</h4>
+<p>Older than Cognac, mostly single continuous distillation in the <b>alambic armagnacais</b> at low strength, so it keeps more character. Areas: <b>Bas-Armagnac</b> (finest), Ténarèze, Haut-Armagnac. Grapes: Ugni Blanc, <b>Baco 22A</b> (a hybrid), Folle Blanche, Colombard. Vintage-dated Armagnacs are common. Blanche d'Armagnac is unaged.</p>
+</div>
 
 <h3>Other brandies</h3>
 <ul><li><b>Calvados:</b> apple and pear brandy; Pays d'Auge double distilled; Domfrontais at least 30% pear.</li>
@@ -863,14 +822,11 @@ body:`
 <li>Business and list questions: a guest asks why one wine costs more than another.</li></ul>
 
 
-<h3>What examiners score</h3>
+<h3>What examiners score: the examination as theater</h3>
 <ul><li><b>Technique:</b> standards for opening, pouring, decanting, glass placement and handling.</li>
 <li><b>Knowledge:</b> accurate, quick, specific (producer, vintage, region, grape, method).</li>
 <li><b>Salesmanship and hospitality:</b> poise, warmth, reading the guests, steering without pushing.</li>
 <li><b>Composure:</b> recovering gracefully from a drip, a stuck cork, or a curveball.</li></ul>
-
-
-<h3>Why the examination is theater</h3>
 <p>The format imitates the conditions of a difficult night in a fine restaurant because that is where the qualification is supposed to hold. A sommelier at that level will meet guests who know a great deal, guests who are testing, guests who change their minds, and situations nobody planned for, while several other tables need attention. The examiners therefore construct scenarios with interruptions and complications built in, and observe how the candidate behaves as well as what the candidate does. They are asking one question throughout: would they be content to have this person serve their own guests?</p>
 <p>The four scored areas follow from that question. <strong>Technique</strong> shows training and care. <strong>Knowledge</strong> must be available instantly, in conversation, while the hands are busy, which is a different thing from knowing it at a desk. <strong>Salesmanship and hospitality</strong> show whether the candidate can make guests comfortable and guide them to something they will enjoy. <strong>Composure</strong> is tested by everything that goes wrong, and it is weighted heavily because it is the quality that protects a guest's evening when service falters.</p>
 
@@ -928,8 +884,6 @@ body:`
 
 <h3>Recovery is a skill</h3>
 <p>Something will go wrong: a drip, a crumbling cork, a question you cannot answer. The response examiners want has three parts. <b>Acknowledge</b> it without drama. <b>Fix</b> it by the standard: wipe, fetch the Ah-So, say "let me confirm that for you." <b>Continue</b> at the same pace. Candidates who apologize repeatedly or speed up lose more marks for the reaction than for the error.</p>
-
-<h3>The psychology of recovery</h3>
 <p>Mistakes are certain in a long practical examination, and the examiners know it. What they observe is what happens next. A small error, a drip, a glass set slightly wrong, a hesitation, costs a point or two if it is corrected calmly and the service continues. The same error becomes a failure when the candidate apologizes repeatedly, loses the thread, rushes, and makes three more mistakes in consequence. The discipline is to acknowledge an error briefly where a guest would notice it, correct it, and give full attention to the present task, leaving the error behind.</p>
 <p>Several habits support this. Breathing slowly before approaching the table lowers the pulse. A fixed routine for each service, practiced until it is automatic, leaves attention free for the guests and for surprises. Preparation of everything needed in advance removes the commonest source of trouble. And a candidate who has rehearsed with interruptions and awkward questions will find the real thing familiar.</p>
 
@@ -994,7 +948,7 @@ body:`
 <p>In sweet wines, <b>acid level</b> separates Tokaji and German wines (very high) from Sauternes (moderate). In fortified wines, <b>alcohol warmth with sweetness</b> separates Port from unfortified sweet wines; <b>acidity</b> separates Madeira from everything.</p>
 
 
-<h3>Start with alcohol</h3>
+<h3>Start with alcohol, and why</h3>
 <p>For sweet and fortified wines, alcohol is the fastest first sort. Feel the warmth before you think about flavor.</p>
 <table class="t"><tr><th>Alcohol</th><th>Sweet wines that live there</th></tr>
 <tr><td>5 to 8%</td><td>Moscato d'Asti; German Auslese, Beerenauslese and Trockenbeerenauslese</td></tr>
@@ -1003,9 +957,6 @@ body:`
 <tr><td>15 to 17%</td><td>Vins Doux Naturels (Muscat de Beaumes-de-Venise, Banyuls, Maury); Pedro Ximénez</td></tr>
 <tr><td>17 to 18%</td><td>Rutherglen Muscat, Marsala</td></tr>
 <tr><td>19 to 22%</td><td>Port; Madeira (17 to 22%); sweetened Oloroso (Cream)</td></tr></table>
-
-
-<h3>Why alcohol comes first</h3>
 <p>Alcohol is the most useful first measurement because the methods of making these wines fix it within narrow bands. A wine whose fermentation was stopped early to leave sugar, without fortification, is low in alcohol: five to eight percent for Moscato d'Asti and the sweetest German Rieslings. A wine fermented normally from very ripe or concentrated grapes is in the ordinary range, twelve to fourteen and a half percent, as Sauternes and Tokaji are. A fortified wine is fifteen percent or more, since spirit has been added: around fifteen for Fino and the sweet fortified Muscats of southern France, seventeen to twenty-two for Port, Madeira, Oloroso and the rest.</p>
 <p>The first sip therefore divides the field into three. Warmth in the throat and chest that persists after swallowing indicates fortification. A light, almost weightless feel with sweetness indicates arrested fermentation. Anything between is an unfortified wine made from concentrated grapes. Tasters who begin with the aromas, which overlap widely among these wines, often mistake one category for another; those who begin with alcohol rarely do.</p>
 

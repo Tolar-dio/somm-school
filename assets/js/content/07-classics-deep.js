@@ -350,7 +350,10 @@ summary:"The rest of the map: the South West by river and by grape, Bergerac and
 body:`
 <p>A large part of French wine is grown outside the famous regions, and what those growers make fills more of a restaurant list every year. An earlier chapter treated the Jura, Savoie, Corsica and the four best-known appellations of the South West in detail. This one completes the map: the rest of the South West, the fortified and brandy country of the Atlantic coast, the small survivals of the east and center, and the new vineyards now being planted in places that had none for a century. It also draws out what these regions have in common, which is the more useful thing to carry away.</p>
 
-<h3>South West France</h3>
+<h3>The South West by river</h3>
+<p>The region is easiest to hold as four river systems. The <strong>Dordogne</strong> carries Bergerac and its satellites, a continuation of Bordeaux. The <strong>Garonne</strong> and its tributaries carry the high country proper: Buzet and the Côtes du Marmandais just beyond the Bordeaux boundary, Cahors on the Lot, Gaillac on the Tarn and Fronton near Toulouse. The <strong>Adour</strong>, flowing west through Gascony to Bayonne, carries Madiran, Saint-Mont and the white wine country of the Gers. And the streams of the <strong>Pyrenees</strong> carry Jurançon, Béarn and Irouléguy. The first two basins drained toward Bordeaux and were subject to its control. The second two reached the sea at Bayonne and traded with the Netherlands and northern Europe, which is one reason Jurançon was known abroad when Cahors was not.</p>
+<p>The grapes change with the basins. Near Bordeaux they are Bordeaux's own, with a local addition here and there, such as the dark, early-ripening Abouriou of Marmande. On the Lot it is Malbec, on the Tarn the Gaillac varieties, at Fronton Négrette. In Gascony and the Pyrenees the Cabernets give way to Tannat and the white Mansengs. A student who can place an appellation on its river can usually deduce its grape.</p>
+<div class="glance"><h4>At a glance</h4>
 <p>Often called France's "museum of grapes," the Southwest kept dozens of native varieties because it sits apart from the Bordeaux machine.</p>
 <ul><li><b>Bergerac and Monbazillac:</b> Bordeaux varieties next door to Bordeaux; Monbazillac is botrytized sweet white like a softer Sauternes.</li>
 <li><b>Cahors:</b> Malbec (Côt, or Auxerrois locally), at least 70%. The historic "black wine" of London. Argentina's Malbec success revived it.</li>
@@ -359,11 +362,7 @@ body:`
 <li><b>Gaillac:</b> Mauzac, Len de l'El, Duras, Braucol (Fer Servadou); also sparkling.</li>
 <li><b>Irouléguy:</b> Basque reds from Tannat and Cabernet Franc.</li>
 <li><b>Côtes de Gascogne IGP:</b> crisp whites from Colombard, Ugni Blanc, Gros Manseng; the region also makes Armagnac.</li></ul>
-
-
-<h3>The South West by river</h3>
-<p>The region is easiest to hold as four river systems. The <strong>Dordogne</strong> carries Bergerac and its satellites, a continuation of Bordeaux. The <strong>Garonne</strong> and its tributaries carry the high country proper: Buzet and the Côtes du Marmandais just beyond the Bordeaux boundary, Cahors on the Lot, Gaillac on the Tarn and Fronton near Toulouse. The <strong>Adour</strong>, flowing west through Gascony to Bayonne, carries Madiran, Saint-Mont and the white wine country of the Gers. And the streams of the <strong>Pyrenees</strong> carry Jurançon, Béarn and Irouléguy. The first two basins drained toward Bordeaux and were subject to its control. The second two reached the sea at Bayonne and traded with the Netherlands and northern Europe, which is one reason Jurançon was known abroad when Cahors was not.</p>
-<p>The grapes change with the basins. Near Bordeaux they are Bordeaux's own, with a local addition here and there, such as the dark, early-ripening Abouriou of Marmande. On the Lot it is Malbec, on the Tarn the Gaillac varieties, at Fronton Négrette. In Gascony and the Pyrenees the Cabernets give way to Tannat and the white Mansengs. A student who can place an appellation on its river can usually deduce its grape.</p>
+</div>
 
 <h3>The museum of grapes</h3>
 <p>The phrase is literal. The basin of the Garonne and the Adour, between the Pyrenees and the Massif Central, is one of the places where the wine grape was domesticated from local wild vines and crossed with varieties brought from the east, and genetic studies since the 1990s have traced a surprising share of the world's famous grapes back to it. Cabernet Franc, the parent of Cabernet Sauvignon and of Merlot, appears to have come from the Basque country. Merlot and Malbec share a mother, an obscure variety that had no name until it was found growing in a few gardens in Brittany and the Charente and was christened Magdeleine Noire des Charentes. Malbec's father is Prunelard, which survives in Gaillac. Tannat, the Mansengs, Fer Servadou and Négrette are all natives.</p>
@@ -388,16 +387,15 @@ body:`
 
 <p>Both regions are treated fully in the earlier chapter. What they add to this survey is a pattern. In each, altitude or the sea replaces latitude as the source of freshness, and in each the local market, skiers in one case and summer visitors in the other, long absorbed everything produced, so that the wines were hardly seen elsewhere.</p>
 
-<h3>Other corners</h3>
+<h3>Other corners: the Diois and the Auvergne</h3>
+<p>Two mountain districts deserve more than a mention. The <strong>Diois</strong>, in the valley of the Drôme east of the Rhône, has some of the highest vineyards in France, up to about 700 meters, and makes one of its oldest sparkling wines. Clairette de Die, despite its name, is at least three quarters Muscat. It is made by a local form of the ancestral method: the juice ferments slowly at low temperature, is chilled and filtered to hold the fermentation back, and is bottled with sugar remaining, where it finishes fermenting to about seven or eight percent alcohol. Nothing is added, and the wine is sweet, light and intensely grapey. The appellation dates from 1942, and a single cooperative makes most of it. Crémant de Die, dry and made from Clairette by the Champagne method, is the lesser-known sibling.</p>
+<p>The <strong>Auvergne</strong> shows how completely a wine region can vanish. In the 1890s, when phylloxera had ruined the south and had not yet reached the center, the department around Clermont-Ferrand was among the largest wine producers in France, sending Gamay to Paris by rail. The louse arrived, the market went elsewhere, and a vineyard of tens of thousands of hectares shrank to a few hundred. What survives, as Côtes d'Auvergne, is Gamay and Pinot Noir on the slopes of extinct volcanoes, on basalt, ash and limestone, at four hundred meters and more. The wines are light, peppery and fresh, the land is cheap, and the district has become a base for young growers working without additives. <strong>Saint-Pourçain</strong>, to the north, keeps a local white grape, Tressallier, blended with Chardonnay.</p>
+<div class="glance"><h4>At a glance</h4>
 <ul><li><b>Lorraine and Moselle:</b> pale gris wines (Côtes de Toul).</li>
 <li><b>Die:</b> Clairette de Die, a sweet, Muscat-based ancestral-method sparkling, and Crémant de Die.</li>
 <li><b>Cognac and Armagnac:</b> brandy country, covered in Beyond Wine.</li>
 <li><b>Pineau des Charentes and Floc de Gascogne:</b> grape must fortified with Cognac or Armagnac (mistelles).</li></ul>
-
-
-<h3>The Diois and the Auvergne</h3>
-<p>Two mountain districts deserve more than a mention. The <strong>Diois</strong>, in the valley of the Drôme east of the Rhône, has some of the highest vineyards in France, up to about 700 meters, and makes one of its oldest sparkling wines. Clairette de Die, despite its name, is at least three quarters Muscat. It is made by a local form of the ancestral method: the juice ferments slowly at low temperature, is chilled and filtered to hold the fermentation back, and is bottled with sugar remaining, where it finishes fermenting to about seven or eight percent alcohol. Nothing is added, and the wine is sweet, light and intensely grapey. The appellation dates from 1942, and a single cooperative makes most of it. Crémant de Die, dry and made from Clairette by the Champagne method, is the lesser-known sibling.</p>
-<p>The <strong>Auvergne</strong> shows how completely a wine region can vanish. In the 1890s, when phylloxera had ruined the south and had not yet reached the center, the department around Clermont-Ferrand was among the largest wine producers in France, sending Gamay to Paris by rail. The louse arrived, the market went elsewhere, and a vineyard of tens of thousands of hectares shrank to a few hundred. What survives, as Côtes d'Auvergne, is Gamay and Pinot Noir on the slopes of extinct volcanoes, on basalt, ash and limestone, at four hundred meters and more. The wines are light, peppery and fresh, the land is cheap, and the district has become a base for young growers working without additives. <strong>Saint-Pourçain</strong>, to the north, keeps a local white grape, Tressallier, blended with Chardonnay.</p>
+</div>
 
 <h3>Mistelles and the brandy regions</h3>
 <p>A <em>mistelle</em>, or <em>vin de liqueur</em>, is grape juice to which spirit has been added before it ferments. It differs from a <em>vin doux naturel</em>, in which the spirit is added during fermentation, and tastes more of fresh grapes and of the spirit itself. Every French brandy region makes one from its own distillate. <strong>Pineau des Charentes</strong> is the oldest and largest. Legend dates it to 1589, when a grower is supposed to have poured must into a cask that still held Cognac and found, years later, a clear sweet wine. The rules require the must and the Cognac to come from the same estate; the spirit must be at least a year old and at least 60 percent alcohol. White Pineau is aged for a minimum of eighteen months, twelve of them in oak, and red or rosé for twelve months with eight in oak. Wines labeled <em>vieux</em> have spent five years in cask and <em>très vieux</em> ten, and take on the nutty, rancio character of old brandy. It was recognized in October 1945, the first appellation in France for a wine of this kind.</p>
@@ -527,9 +525,14 @@ body:`
 <p>Montepulciano d'Abruzzo (grape) vs Vino Nobile di Montepulciano (town, Sangiovese). Vernaccia di San Gimignano (white) vs Vernaccia di Serrapetrona (sparkling red). Moscato d'Asti (frizzante, about 5%) vs Asti (spumante, higher pressure, about 7-9.5%).</p>
 
 
-<p>The name traps are not accidents. Italian wines are named in three different ways, and the confusion arises where the systems collide. Some are named for a place alone, as Barolo and Chianti are. Some are named for a grape and a place, as Barbera d'Asti and Montepulciano d'Abruzzo are. And a few are named for a style or a legend, as Vino Nobile and Cerasuolo are. Montepulciano is both a Tuscan town and an unrelated grape of the Adriatic. Vernaccia is a name given in the Middle Ages to several unrelated local grapes, from a Latin word meaning native, which is why a Tuscan white, a sparkling red of the Marche and a Sardinian wine aged under yeast share it. Cerasuolo means cherry-colored and was applied independently to a rosé in Abruzzo and a red in Sicily. Knowing how the name was formed is usually enough to resolve it.</p>
+<p>The name traps are not accidents. Italian wines are named in three different ways, and the confusion arises where the systems collide. Some are named for a place alone, as Barolo and Chianti are. Some are named for a grape and a place, as Barbera d'Asti and Montepulciano d'Abruzzo are. And a few are named for a style or a legend, as Vino Nobile and Cerasuolo are. Montepulciano is both a Tuscan town and an unrelated grape of the Adriatic. Vernaccia is a name given in the Middle Ages to several unrelated local grapes, from a Latin word meaning native, which is why a Tuscan white, a sparkling red of the Marche and a Sardinian wine aged under yeast share it. Cerasuolo means cherry-colored and was applied independently to a rosé in Abruzzo and a red in Sicily. Knowing how the name was formed is usually enough to resolve it. A few others must simply be learned:</p>
+<ul><li><b>Cerasuolo d'Abruzzo</b> is a deep cherry-colored rosé from Montepulciano, and a DOC. <b>Cerasuolo di Vittoria</b> is a red DOCG from Sicily.</li>
+<li><b>Roero</b> DOCG covers Nebbiolo reds and the white <b>Roero Arneis</b>.</li>
+<li><b>Chianti</b> and <b>Chianti Classico</b> are two separate DOCGs with different rules.</li>
+<li><b>Amarone</b> and <b>Recioto</b> are DOCG; <b>Ripasso</b>, made on their skins, is DOC.</li>
+<li><b>Brachetto d'Acqui</b> is sweet, red and sparkling. <b>Gavi</b> is white, from Cortese.</li></ul>
 
-<h3>How the ladder was built</h3>
+<h3>How the ladder was built, and the law behind it</h3>
 <table class="t"><tr><th>Year</th><th>Step</th></tr>
 <tr><td>1963</td><td>The first national law creates DOC</td></tr>
 <tr><td>1980</td><td>The first DOCGs: Brunello di Montalcino, Vino Nobile di Montepulciano, Barolo and Barbaresco</td></tr>
@@ -539,9 +542,6 @@ body:`
 <ul><li>A wine must usually have been a DOC for years before it can be promoted.</li>
 <li>Every DOCG wine is analyzed and tasted by a panel before bottling.</li>
 <li>Each bottle carries a numbered neck strip, the <b>fascetta</b>: pink for red wine, green for white.</li></ul>
-
-
-<h3>The law behind the ladder</h3>
 <p>The dates in the table mark four different ideas about what a wine law is for. The law of 1963 was a record: it wrote down existing practice in order to protect names from misuse, and in doing so it fixed in law the high yields and weak blends of the period. The DOCG, introduced in the same law and first applied in 1980, added enforcement. The law of 1992, named for the minister Giovanni Goria, was a response to the wines that had left the system. It created the IGT tier so that they could be labeled with a region and a vintage, allowed appellations to recognize subzones, villages and single vineyards, and set out the idea of a pyramid in which smaller areas carry stricter rules. The European reform of 2008 folded the Italian grades into the Union's two categories, protected designation of origin and protected geographical indication, and moved the final authority over the rules to Brussels, though the Italian terms remain on labels.</p>
 <p>The trend since then has been toward place. Barolo and Barbaresco mapped their vineyards. Chianti Classico defined village districts and restricted its top tier to native grapes. Soave, Etna, Vino Nobile, Bardolino, Abruzzo and Cirò have each introduced named subzones. The newest DOCGs follow the same logic: they are carved out of larger appellations to isolate a district with a claim to distinction, as Nizza was from Barbera d'Asti and Canelli from Asti. Italy is moving, a century after France, from appellations defined by recipe toward appellations defined by geography.</p>
 
@@ -570,21 +570,10 @@ body:`
 <tr><td>Verdicchio</td><td>Castelli di Jesi Riserva, Matelica Riserva</td></tr></table>
 
 
-<h3>Famous wines that are not DOCG</h3>
+<h3>Famous wines outside DOCG, and why they stay there</h3>
 <p>Fame and rank are different things. All of these are DOC: Bolgheri and Bolgheri Sassicaia, Valpolicella and Valpolicella Ripasso, Soave and Soave Classico, Prosecco (the large zone), every Lambrusco, Montepulciano d'Abruzzo, Langhe Nebbiolo, Barbera d'Alba, Trento sparkling, Vin Santo, and dry Primitivo di Manduria. Tignanello and the first Super Tuscans are IGT.</p>
-
-
-<h3>Why some of the best wines stay outside</h3>
 <p>The list of famous wines without the top grade has three explanations, and each says something about the system. Some zones prefer flexibility. Bolgheri's producers have never sought promotion, because the DOC already carries a higher price than most DOCGs and stricter rules would bring them nothing. Others are too large and too commercial for a tasting panel and numbered strips to be practical, as with Prosecco on the plain, which sells more than six hundred million bottles. And some wines are outside by design. The first Super Tuscans left their appellations because the rules forbade what their makers wanted to do, and many remain IGT although the rules have since changed, because the wine's name is now worth more than any grade. The same is true of several of the most admired producers of Piedmont, Friuli and Sicily, who declassify wines to keep their freedom over grapes, yields or methods.</p>
 <p>The practical lesson is to treat the grade as one piece of evidence among several. For a wine from a zone with a strong identity and strict rules, such as Barolo, Brunello or Taurasi, DOCG is a reliable sign. For a large zone, it says little. For the most ambitious estates, the absence of any grade may be a deliberate statement.</p>
-
-<h3>More name traps</h3>
-<ul><li><b>Cerasuolo d'Abruzzo</b> is a deep cherry-colored rosé from Montepulciano, and a DOC. <b>Cerasuolo di Vittoria</b> is a red DOCG from Sicily.</li>
-<li><b>Roero</b> DOCG covers Nebbiolo reds and the white <b>Roero Arneis</b>.</li>
-<li><b>Chianti</b> and <b>Chianti Classico</b> are two separate DOCGs with different rules.</li>
-<li><b>Amarone</b> and <b>Recioto</b> are DOCG; <b>Ripasso</b>, made on their skins, is DOC.</li>
-<li><b>Brachetto d'Acqui</b> is sweet, red and sparkling. <b>Gavi</b> is white, from Cortese.</li></ul>
-
 
 <h3>How to learn it</h3>
 <ol><li>First the twenty or so that appear on every wine list.</li>
@@ -664,24 +653,20 @@ body:`
 
 <p>The category was created by the national wine law of 2003, at the top of the legal pyramid, for single estates with a distinct climate and soil and a record of quality, and it lets such an estate write its own rules. The idea came from producers in Castilla-La Mancha who wished to separate themselves from the vast regional appellation around them, and most of the twenty-odd estates recognized are in that region and in Navarra, often growing French varieties. Few of the country's most admired producers have sought it, and the best vineyards of Rioja, Priorat and Bierzo are classified within their own appellations by a different route. A candidate should know the term, its position and its first holder, and should not assume that it marks the summit of quality.</p>
 
-<h3>The new Spain</h3>
+<h3>The new Spain, and why it happened</h3>
 <p>The most exciting movement is a return to old vines and native grapes: Gredos Garnacha (Comando G), Ribeira Sacra Mencía, Canary Islands volcanic wines (Envínate, Suertes del Marqués), Bierzo village and single-site wines (Raúl Pérez, Descendientes de J. Palacios), and Rioja's new village and Viñedo Singular labels.</p>
+<p>The movement has common causes. Its leaders were mostly trained abroad or in Rioja and Priorat, and went looking for what those regions no longer had: cheap land with very old vines. They found it in the places the twentieth century had emptied, where nobody had been able to afford to replant. They worked in ways that were both old and newly fashionable, farming without chemicals, picking earlier, fermenting with whole bunches and native yeast, and aging in large old casks, concrete or clay in place of new barrels. And they sold abroad, to importers and critics in search of freshness and a sense of place, before they were known at home. The results have changed the image of the country. They have also changed its law, because the classifications by village and vineyard adopted in Bierzo, Priorat and Rioja were written largely at the urging of these growers.</p>
 
-
-<h3>Why the new Spain happened</h3>
-<p>The movement described here has common causes. Its leaders were mostly trained abroad or in Rioja and Priorat, and went looking for what those regions no longer had: cheap land with very old vines. They found it in the places the twentieth century had emptied, where nobody had been able to afford to replant. They worked in ways that were both old and newly fashionable, farming without chemicals, picking earlier, fermenting with whole bunches and native yeast, and aging in large old casks, concrete or clay in place of new barrels. And they sold abroad, to importers and critics in search of freshness and a sense of place, before they were known at home. The results have changed the image of the country. They have also changed its law, because the classifications by village and vineyard adopted in Bierzo, Priorat and Rioja were written largely at the urging of these growers.</p>
-
-<h3>The islands in more detail</h3>
+<h3>The islands: volcanic vineyards</h3>
+<p>The Canary Islands lie off the coast of Morocco at the latitude of the Sahara, and make wine only because of altitude and the trade winds, which bring cool, humid air from the northeast and pile cloud against the northern slopes of the islands. Their wines were famous in Shakespeare's England under the name of Canary sack, a sweet Malvasía. Isolation has preserved two things. The islands never had phylloxera, so every vine is on its own roots and some vineyards are centuries old. And they kept grape varieties brought from Spain and Portugal in the fifteenth and sixteenth centuries that were later lost on the mainland; one of them, Listán Prieto, was taken to the Americas by the conquistadors and became the Mission grape of California and the País of Chile.</p>
+<p>The methods of cultivation are adaptations to an extreme setting. On <strong>Lanzarote</strong>, where eruptions in the 1730s buried the best farmland under meters of black ash, growers dig a funnel through the ash to the soil beneath and plant one vine at the bottom, with a low semicircular wall on the windward side. The ash, which is porous, absorbs moisture from the night air and releases it to the roots, in a place with almost no rain. A hectare holds only a few hundred vines. On <strong>Tenerife</strong>, in the Orotava valley, the vines are trained as long braided ropes of old wood, several meters in length, which can be lifted and moved aside to grow other crops beneath. The wines have a smoky, saline, slightly reductive character that tasters attribute to the volcanic soils.</p>
+<div class="glance"><h4>At a glance</h4>
 <ul><li><b>The Canaries</b> never had phylloxera, so vines are ungrafted and often very old.</li>
 <li><b>Lanzarote:</b> at La Geria each vine sits in its own pit dug through black volcanic ash, behind a low crescent wall that blocks the wind. The ash traps the dew. The grape is Malvasía Volcánica.</li>
 <li><b>Tenerife:</b> in the Valle de la Orotava vines are trained in the <b>cordón trenzado</b>, braided cordons many meters long. Vineyards climb the slopes of Mount Teide to about 1,700 meters.</li>
 <li><b>Grapes:</b> Listán Blanco is Palomino. Listán Negro gives pale, peppery, smoky reds. Negramoll is Madeira's Tinta Negra.</li>
 <li><b>Mallorca:</b> native reds Manto Negro and Callet, and the white Prensal.</li></ul>
-
-
-<h3>Volcanic islands</h3>
-<p>The Canary Islands lie off the coast of Morocco at the latitude of the Sahara, and make wine only because of altitude and the trade winds, which bring cool, humid air from the northeast and pile cloud against the northern slopes of the islands. Their wines were famous in Shakespeare's England under the name of Canary sack, a sweet Malvasía. Isolation has preserved two things. The islands never had phylloxera, so every vine is on its own roots and some vineyards are centuries old. And they kept grape varieties brought from Spain and Portugal in the fifteenth and sixteenth centuries that were later lost on the mainland; one of them, Listán Prieto, was taken to the Americas by the conquistadors and became the Mission grape of California and the País of Chile.</p>
-<p>The methods of cultivation are adaptations to an extreme setting. On <strong>Lanzarote</strong>, where eruptions in the 1730s buried the best farmland under meters of black ash, growers dig a funnel through the ash to the soil beneath and plant one vine at the bottom, with a low semicircular wall on the windward side. The ash, which is porous, absorbs moisture from the night air and releases it to the roots, in a place with almost no rain. A hectare holds only a few hundred vines. On <strong>Tenerife</strong>, in the Orotava valley, the vines are trained as long braided ropes of old wood, several meters in length, which can be lifted and moved aside to grow other crops beneath. The wines have a smoky, saline, slightly reductive character that tasters attribute to the volcanic soils.</p>
+</div>
 
 <h3>Four styles worth a closer look</h3>
 <ul><li><b>Sierra de Gredos.</b> Old bush-vine Garnacha on granite at 800 to 1,200 meters, west of Madrid. Pale, perfumed and fine-boned, nearer to Pinot Noir than to Châteauneuf. It straddles three appellations: Méntrida, Vinos de Madrid and Cebreros.</li>

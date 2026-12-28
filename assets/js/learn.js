@@ -132,7 +132,7 @@ function viewLesson(id) {
   ${region ? `<div class="atlas-strip" id="atlasstrip" hidden></div>` : ""}
   ${maps ? `<div class="lmaps" id="lmaps" hidden></div>` : ""}
   ${lessonToc(l)}
-  <div class="prose">${l.body.replace(/<table class="t">/g, '<div class="tw"><table class="t">').replace(/<\/table>/g, "</table></div>")}</div>
+  <div class="prose">${l.body.replace(/<table(?: class="t")?>/g, '<div class="tw"><table class="t">').replace(/<\/table>/g, "</table></div>")}</div>
   ${seminarBox(id)}
   ${relatedLessons(id)}
   ${lenses.map(([n, h, c]) => h ? `<div class="lens ${c}"><div class="eyebrow">${n}</div>${h}</div>` : "").join("")}

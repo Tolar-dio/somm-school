@@ -46,6 +46,10 @@ Each quiz row is `[difficulty 1-3, question, correct answer, [three distractors]
 
 Append new questions to the end of a lesson's quiz array: the "Review your misses" record is keyed by lesson id and position. Every lesson lives whole in one content file; nothing patches a lesson from another file.
 
+## Writing lessons
+
+One subject, one section. Explain first, then close with the bare facts in `<div class="glance"><h4>At a glance</h4>…</div>` if a reference list helps. Do not put a list in front of a second section that explains it, and do not add an "in more detail" section: extend the one that is there. Steps and definitions are the exception, since a reader needs them before the reasons.
+
 Independent and unaffiliated with the Court of Master Sommeliers, WSET, the Institute of Masters of Wine, the Society of Wine Educators or the Wine Scholar Guild. Exam formats follow their published guides; all lesson text and questions are original.
 
 ## Figures that go stale
