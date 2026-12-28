@@ -188,7 +188,7 @@
   },
   {
    "fact": "Douro demarcated",
-   "pattern": "[Ii]n (1\\d{3})[^.]{0,40}(?:Pombal|Douro became)",
+   "pattern": "[Ii]n (1\\d{3})[^.]{0,40}(?:Pombal|Douro became|demarcated the Douro)",
    "expect": [
     "1756"
    ]
