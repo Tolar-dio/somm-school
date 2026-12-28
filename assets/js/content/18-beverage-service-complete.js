@@ -1,8 +1,9 @@
 // ===== CURRICULUM PART 18: spirits law, beer/sake/cider, CMS 2025 service standards, program economics (sources: SWR 2009, TTB, EU Reg 2019/787, BNIC, IDAC, NOM-006/070, NTA, ATP, CMS-A May 2025, OIV, Liv-ex; Nov 2026) =====
 L.push({id:"b7", unit:"S2", title:"Deep Dive: The Legal Ladder of Spirits", mins:22,
 summary:"The legal definitions of spirits and what each rule is for: distillation strength, cask and climate, protected place and purity, proof and the label.",
-body:`
-<p>The legal definitions of spirits read as lists of numbers, strengths, ages, cask sizes and percentages, and are usually learned by rote. Each number records a decision about style, and most were written to protect a traditional product from cheaper imitation. This chapter sets out the definitions that advanced examinations require and explains what each rule is for, so that the figures can be reasoned out as well as remembered.</p>
+body:` 
+<p>Rules about drink are mostly written by people who've been cheated. Somebody sells a raw, cheap spirit under a respectable name, the respectable people complain, and a clause goes into the law about how strong, how old and in what kind of cask.</p>
+<p>On the page it's a wall of figures, and most candidates try to swallow them whole. Try asking of each one who it was meant to keep out. A maximum strength off the still keeps out the spirit with no taste of its raw material. A minimum age keeps out the one that was made last month. You'll still have to learn the numbers, but they'll have faces.</p>
 
 <h3>The one idea that explains style</h3>
 <p><b>The lower the distillation strength, the more congeners (and raw-material character) survive.</b> Legal ceilings form a ladder:</p>
@@ -90,8 +91,9 @@ quiz:[
 
 L.push({id:"b8", unit:"S2", title:"Deep Dive: Beer, Sake, Shochu and Cider by the Rules", mins:18,
 summary:"Trappist and protected beers, where beer faults come from, cask and draught, what the figures on a sake label mean, and shochu.",
-body:`
-<p>This chapter adds the technical and legal detail on beer, sake, cider and shochu that advanced examinations require: protected names and their rules, the faults a taster must recognize, the classification of sake and the figures on its label, and the ways beer is packaged and served. As elsewhere, the rules make more sense when their purposes are understood, and the sections below give the reasons with the facts.</p>
+body:` 
+<p>A Trappist beer has to be brewed inside the walls of a monastery, under the eye of the monks, and the money has to go to keeping up the abbey and doing good. It's a lovely rule. Not much of what follows is quite so lovely, but most of it was written in the same spirit, to stop somebody running off with a word.</p>
+<p>Sake has grades that depend on how much of each grain has been polished away. Shochu and cider have protected names of their own. And because a beer is so much easier to ruin than a wine, there's a section on what goes wrong with it and why, and how to serve one you won't have to apologize for.</p>
 
 <h3>Trappist beer: what the word means</h3>
 <p>As of 2026, only <b>eight</b> breweries carry the "Authentic Trappist Product" logo: Chimay, Orval, Rochefort, Westmalle and Westvleteren (Belgium), La Trappe (Netherlands), Tre Fontane (Italy) and Tynt Meadow (England). Achel (2021), Spencer (2022), Engelszell (2024) and Zundert (2025) dropped out. Mont des Cats is brewed at Chimay, so it lacks the logo.</p>
@@ -295,8 +297,9 @@ quiz:[
 
 L.push({id:"biz2", unit:"S1", title:"Deep Dive: Wine List Economics and the 2026 Market", mins:16,
 summary:"Pricing as psychology, why America has three tiers, the economics of the vineyard, how Bordeaux sells its wine, and the effects of trade policy.",
-body:`
-<p>This chapter applies the economics of the trade to the decisions a sommelier or buyer makes and to the essay questions set at Diploma level and above. It works through pricing with figures, follows a bottle through the American distribution system, and examines the forces now acting on the market. The numbers in it date quickly and should be checked before use; the reasoning behind them does not.</p>
+body:` 
+<p>Here's a bottle that left the winery at thirty dollars. By the time it reaches a restaurant list it's about a hundred and thirty-four, and nobody along the way has been especially greedy. How that happens, and what you as a buyer can do about it, is where we begin.</p>
+<p>From there it opens out into the larger weather: tariffs, falling consumption, what vineyards cost, what Bordeaux is up to. It's useful on the floor and it's what Diploma examiners like to ask about. The figures go stale quickly, so check one before you repeat it. The reasoning keeps better.</p>
 
 <h3>Pricing a list</h3>
 <ul><li><b>Bottle markup</b>: about 3x wholesale (about 33% cost) on a sliding scale: higher multiples on cheap wines, lower on expensive ones.</li>

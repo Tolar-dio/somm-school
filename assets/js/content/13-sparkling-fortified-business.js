@@ -1,8 +1,9 @@
 // ===== CURRICULUM PART 13: Sparkling & fortified (D4/D5 depth), business (D2), liqueurs =====
 L.push({id:"sp1", unit:"F3", title:"Deep Dive: Champagne and Traditional-Method Production", mins:22,
 summary:"Why a cold, chalky district at the limit of ripening became the model for sparkling wine: its ground, its borders and the riots that drew them, growers against houses, the reserve system, pressing rules, house style, and how the other traditional-method regions differ.",
-body:`
-<p>The last chapter explained how sparkling wine is made. This one is about the place that set the standard, and why it turned out the way it did. Champagne is a small, cold, chalky district at the edge of where grapes will ripen. Almost every rule it follows, from hand picking to blending across years to the peculiar bargain between its growers and its merchants, is a response to that position. The chapter ends by comparing the other regions that use the same method, and by showing how their differences follow from differences in climate and law.</p>
+body:` 
+<p>The rules of Champagne go on for a long time, and at first they look like fuss. Pick by hand. Press so much and no more. Wait so many months, and then, if you want the better word on the label, wait longer. Behind nearly every one of them is a small, cold, chalky district with not quite enough sun, and people who had learned to make allowances.</p>
+<p>There's a quarrel in there as well. The growers own most of the land and the houses sell most of the wine, an arrangement that led to riots in 1911 and has led to a great many meetings since. Get the cold, the chalk and the quarrel straight and the rulebook almost writes itself. At the end we'll go and see what happens when other people, with better weather and no such history, use the same method.</p>
 
 <h3>Where it is, and why that matters</h3>
 <p>Champagne lies about 150 kilometers east of Paris, at 49 degrees north, close to the northern limit for wine grapes. Two climates meet there. Ocean air from the west brings mild temperatures and steady rain all year. The continent to the east brings sharp winters and the risk of frost in spring. The growing season was historically cool, averaging about 57.7°F (14.3°C) from the 1950s through the 1980s. In a climate like that, grapes ripen slowly and only just. They reach modest sugar and keep very high acidity.</p>
@@ -195,8 +196,9 @@ quiz:[
 
 L.push({id:"fo1", unit:"R3", title:"Deep Dive: Sherry Production, Pagos and Bodegas", mins:20,
 summary:"Sherry stage by stage: pagos and albariza, pressing and classification, the yeast in numbers, running the scales, age certification, and the trade.",
-body:`
-<p>The previous chapter set out what Sherry is. This one follows the wine through each stage of its making in the detail an advanced examination expects: where the grapes grow and why the named vineyards differ, how a young wine is sorted, what the yeast is doing, how a solera is run in practice, and which houses a candidate should be able to discuss. The emphasis throughout is on decisions, because Sherry is made by a series of choices that the cellar master, the <em>capataz</em>, takes cask by cask.</p>
+body:` 
+<p>The capataz goes down the row with a piece of chalk. He draws a little wine from each cask, puts his nose in it, thinks, and makes a mark on the wood. With that mark he has decided whether the wine will live under a veil of yeast and grow up a pale Fino, or be given more spirit and left to the air to become Oloroso. Some of these casks will outlast him.</p>
+<p>You already know in outline what Sherry is. This is how it's done, cask by cask: where the grapes come from and why the old vineyard names are being used again, what that veil is doing all day, how a solera is run by people with wet boots and a schedule, and which houses you ought to be able to talk about.</p>
 
 <h3>The vineyards: what a pago is, and why it matters again</h3>
 <p>A <strong>pago</strong> is a named vineyard district, usually a low hill or a group of slopes with a common soil and exposure, divided among several owners. The region has several dozen, and their names were once as familiar to merchants as the crus of Burgundy; nineteenth-century accounts rank them and record the prices their musts fetched. Two variables separate them. The first is distance from the sea. The pagos toward Sanlúcar, such as Miraflores and Balbaína, receive more of the Atlantic wind and give lighter, more saline musts that suit Manzanilla and Fino. Those inland, such as Macharnudo and Carrascal, are warmer and higher and give fuller wines with more structure. The second is the type of albariza. Growers distinguish several, of which the purest and most layered, a brittle chalk that splits into plates and lets roots travel deep, is the most prized and gives the finest wine, while those with more clay or sand give more quantity and less finesse.</p>
@@ -297,8 +299,9 @@ quiz:[
 
 L.push({id:"fo2", unit:"F3", title:"Deep Dive: Vins Doux Naturels and the Fortified World", mins:16,
 summary:"Three questions that sort every fortified wine outside Port, Sherry and Madeira: when the spirit went in, whether air was let in, and for how long. Roussillon, Rutherglen, Marsala, Setúbal and the mistelles.",
-body:`
-<p>Port, Sherry and Madeira dominate any account of fortified wine, and they have chapters of their own in the Iberia unit. This chapter covers everything else: the sweet wines of southern France, the Muscats of northeast Victoria, Marsala, the fortified Muscats and raisin wines of the Mediterranean, and the fortified grape juices that every brandy region makes. They look like a miscellany. They are easier to learn as one subject, because three questions sort all of them: when was the spirit added, was the wine then kept from air or given to it, and how long did it wait.</p>
+body:` 
+<p>Port, Sherry and Madeira have lessons of their own, and have had most of the attention for three hundred years. This one is for the cousins. There's Rivesaltes, left out in the sun in glass jars until it tastes of walnuts and coffee. There's Rutherglen Muscat, the nearest thing in wine to Christmas pudding. There's Marsala, which deserves better than veal, and Pineau des Charentes, which people discover on holiday and can't find when they get home.</p>
+<p>At first it looks like a cupboard nobody has sorted. Three questions will sort it. When did the spirit go in? Was the wine then kept from the air, or given to it? And how long did it wait?</p>
 
 <h3>Why fortified wine exists</h3>
 <p>Fortification began as a solution to two practical problems, and both have gone away, which is why the category now has to be explained.</p>
@@ -458,8 +461,9 @@ quiz:[
 
 L.push({id:"biz1", unit:"S1", title:"Deep Dive: The Global Wine Business", mins:18,
 summary:"Why wine supply and demand rarely balance, the kinds of producer, why the route to market matters, what a bottle price contains, and how wine is sold and regulated.",
-body:`
-<p>Wine is an agricultural product, a manufactured good, a luxury and a commodity at once, and its economics differ from those of almost any other business. Production is fixed years in advance by what is planted and varies each year with the weather. Demand shifts slowly with habit and fashion. Tens of thousands of producers compete, most of them tiny, and the product reaches the drinker through a chain of intermediaries that in many countries is prescribed by law. This chapter describes how the trade is organized, how a price is built, and how wine is sold, as a foundation for the business questions in every examination syllabus.</p>
+body:` 
+<p>The old joke says that the way to make a small fortune in wine is to start with a large one, and it's repeated so often because the people telling it have seen the accounts. Wine is a farm: what you'll have to sell in five years was settled by what you've already planted, and by whether there's a frost in April. It's also a factory, a luxury, and, by the tankful, a commodity, sometimes all on one estate.</p>
+<p>Tens of thousands of people make it, most of them on a very small scale. Between them and the person with the glass stands a line of other people who must each be paid, and in the United States some of those are there by law. We'll look at who they all are, where the money goes, and why anybody does it. The last question isn't really answered by the figures.</p>
 
 <h3>The world in numbers (recent OIV estimates, rounded)</h3>
 <ul><li>World production has recently been around 225-260 million hectoliters a year; 2024 was among the smallest harvests in decades (about 225 mhl) after frost, drought and disease.</li>
@@ -549,8 +553,9 @@ quiz:[
 
 L.push({id:"b6", unit:"S2", title:"Deep Dive: Vermouth, Amari, Liqueurs and Absinthe", mins:16,
 summary:"Vermouth explained, the uses of bitterness, the monastic tradition, how liqueurs are made and classed, anise and absinthe.",
-body:`
-<p>The drinks in this chapter were nearly all medicines first. Wine and spirit were the best solvents available for extracting the active substances of plants, and for centuries apothecaries and monasteries steeped roots, barks, herbs, seeds and peels in alcohol and sweetened the result to make it palatable. When the medical claims faded the drinks remained, as apéritifs, digestifs and the ingredients on which the cocktail depends. This chapter explains how each family is made, why they taste as they do, and how to handle them.</p>
+body:` 
+<p>Nearly everything in this lesson was once prescribed. Wine and spirit are very good at drawing the strength out of a root or a bark or a strip of peel, and for centuries that was work for monks and apothecaries, who found that a little sugar helped the patient to come back.</p>
+<p>The medical claims have mostly been withdrawn. The drinks stayed, before dinner and after it, and behind the bar, where a Manhattan without vermouth is only cold whiskey. They're bitter, herbal, sticky, sometimes green, and a great many people think they dislike them, usually because the bottle they tried had been open since spring. We'll see how each family is made, why it tastes as it does, and how to look after it.</p>
 
 <h3>Aromatized wines</h3>
 <p>In EU law, an aromatized wine is wine (at least 75%) flavored with botanicals and usually fortified and sweetened, typically 14.5-22% alcohol.</p>

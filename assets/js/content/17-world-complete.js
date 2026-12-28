@@ -1,8 +1,9 @@
 // ===== CURRICULUM PART 17: Greece, Eastern Europe, North America completed (sources: Wines of Greece, EU specifications, TTB, OLCC, WSWC, VQA; Nov 2026) =====
 L.push({id:"r12d", unit:"R4", title:"Deep Dive: Greece, PDO by PDO", mins:20,
 summary:"Greek wine law and what its categories mean in practice, the appellations from Xinomavro country to the islands, and where the country is heading.",
-body:`
-<p>Greek wine is examined in more detail than its market share would suggest, because its appellations have unusually specific rules and its grapes are found nowhere else. This chapter goes through the law and the principal appellations from north to south and out to the islands. It helps to keep in mind the country's shape. Greece is a mountainous peninsula with a second peninsula, the Peloponnese, attached to its foot, and some two hundred inhabited islands, so that its vineyards occupy every kind of site from alpine plateau to sea-level sand, and the conditions that govern a wine are local.</p>
+body:` 
+<p>Imagine a range of mountains that has slid into the sea, with people growing vines on whatever is still showing. That's near enough to Greece: a rocky peninsula, another one hanging off the bottom of it, and some two hundred inhabited islands. One vineyard is on an alpine plateau and the next is in sand at the water's edge, and what you've learned about the first won't help you at all with the second.</p>
+<p>So the appellations are particular. Many have a grape of their own, with a name you can't spell yet, and examiners, who enjoy that sort of thing, ask about Greece rather more than its share of the shelves would justify. We'll go from north to south, and then take the boat.</p>
 
 <h3>How Greek wine is labeled</h3>
 <p>Greece's quality laws date from 1971-72. Today: <b>PDO</b> (formerly OPAP for dry wines and OPE for sweet) and <b>PGI</b> (formerly Topikos Oinos). <b>Retsina</b> is a "Traditional Appellation": a style (white or rosé flavored with Aleppo pine resin), not a place. Aging terms apply only to PDO wines:</p>
@@ -102,8 +103,9 @@ quiz:[
 
 L.push({id:"r12e", unit:"R4", title:"Deep Dive: Hungary, Switzerland, the Balkans and the Caucasus", mins:20,
 summary:"Hungary beyond Tokaj and the purpose of the Tokaj reforms, Switzerland, the former Yugoslavia, the Black Sea basin, Georgia's appellations and Armenia.",
-body:`
-<p>This chapter collects the detail an advanced candidate needs on the countries of central and eastern Europe and the eastern Mediterranean that the earlier survey could only outline. The material is uneven by nature. Hungary and Switzerland have long-established appellations with precise rules. The countries of the former Yugoslavia and the Soviet Union are still building theirs, and their regulations change from year to year. In each section the aim is to give the structure, the principal grapes and places, and the reasons behind the rules.</p>
+body:` 
+<p>Hungary and Switzerland have had their wine laws for a long time and know where they keep them. In much of the rest of this part of the world, down through the old Yugoslavia, round the Black Sea and up into the Caucasus, the ink is still wet. A rule you learn this year may have been improved by next.</p>
+<p>That makes for an uneven lesson, and a rather hopeful one. Take the settled countries for their detail and the others for their direction: which grapes, which hills, and what the people drawing the lines are trying to protect.</p>
 
 <h3>Hungary beyond Tokaj</h3>
 <p>Hungary was one of the great wine countries of Europe before the twentieth century and has the natural conditions to be one again. It occupies the floor of the Carpathian basin, ringed by mountains, with a continental climate of cold winters and hot summers, and its vineyards lie on the hills that rise from the plain, many of them volcanic. A range of extinct volcanoes runs across the north of the country, and their weathered basalt and tuff give white wines a firm, salty, smoky character that is the country's signature.</p>
@@ -193,8 +195,9 @@ quiz:[
 
 L.push({id:"r14b", unit:"R5", title:"Deep Dive: Oregon, Washington, the Rest of North America and Beyond", mins:22,
 summary:"Federal labeling and the three-tier system, Oregon's law and soils, Washington's appellations by heat and height, other states, Canada's two industries, and the newer frontiers.",
-body:`
-<p>This chapter supplies the regulatory and regional detail for North America outside California, and brings the notes on Latin America and Asia up to date. It contains more numbers than most, and the numbers change: the count of American appellations rises every year. What matters for an examination is to know the structure of each system, the handful of places and grapes that lead, and the direction of travel.</p>
+body:` 
+<p>The United States has an official wine appellation for practically every opinion about where wine comes from, and the number goes up each year. Don't try to learn the count. Learn how the machine works, which is that Washington, D.C., lays down a floor and the states are free to build on it; learn the handful of places and grapes that lead; and notice which way things are moving.</p>
+<p>After that there's Canada, which has two wine countries three time zones apart, and a round of news from Latin America and Asia. There are more figures here than in most lessons. They date quickly, and it's no disgrace to look one up.</p>
 
 <h3>US federal rules, and how the system works</h3>
 <p>Wine in the United States is regulated by a bureau of the Treasury, a legacy of the tax on alcohol, and its concern is truthful labeling, with no remit over quality. The label thresholds set a national floor, and states may be stricter, as Oregon and California are. The term <em>Estate Bottled</em> is one of the few with a firm definition: the winery and the vineyards must lie in the same viticultural area, the winery must own or control the vineyards, and the wine must be made and bottled on its premises without leaving them.</p>

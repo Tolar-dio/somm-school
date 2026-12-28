@@ -1,8 +1,9 @@
 // ===== CURRICULUM PART 12: Production science (Diploma D1 depth) =====
 L.push({id:"v1", unit:"F2", title:"Deep Dive: Vine Physiology, Ripeness and Vineyard Design", mins:22,
 summary:"How the vine makes sugar and where it sends it, how a berry is built in two opposite stages, what ripeness is, how rootstock parentage predicts behavior, clones, density, training and water, and how to read a vineyard description as a set of answers to a place.",
-body:`
-<p>The earlier chapters on the vine's year, on climate and on vineyard management described what happens in a vineyard and what a grower does about it. This chapter goes one level down. It explains how the vine works as a plant: how it makes sugar and where it sends it, what "ripe" means chemically, how the roots it is grafted onto change its behavior, and why vineyards in different places are laid out so differently. The aim is that when you read that a wine came from old bush vines on 110 Richter, dry-farmed at low density, you can say what each of those four facts did to the wine.</p>
+body:` 
+<p>Somebody pours you a glass and says, with some pride, that it's from old bush vines on 110 Richter, dry-farmed, at low density. You nod. The purpose of this lesson is that next time you'll know what you're nodding at.</p>
+<p>Underneath the romance a vine is a plant trying to get through the year. It makes sugar, and has to choose where to send it, and left to itself it would much sooner grow another yard of leaves than ripen your Cabernet. Nearly everything a grower does is an attempt to change its mind. So we go down a level here: how a vine earns its living, what "ripe" means to a chemist and why the chemist and the picker don't always agree, what those borrowed American roots are up to, and why one hillside is planted ten thousand vines to the hectare and another a fraction of that.</p>
 
 <h3>The sugar factory</h3>
 <p>A vine is a solar-powered sugar factory. In its leaves, light drives the reaction that combines carbon dioxide from the air with water from the soil to make sugar. Everything the plant builds, from wood to tannin to the sugar in the grape, starts as that sugar.</p>
@@ -145,8 +146,10 @@ quiz:[
 
 L.push({id:"v2", unit:"F3", title:"Deep Dive: Fermentation and Wine Chemistry", mins:24,
 summary:"What yeast do and need, how acidity and pH govern everything else, the forms of sulfur dioxide, the named molecules behind wine's smells and where each comes from, and how color and tannin leave the grape and survive.",
-body:`
-<p>The earlier chapters described winemaking as a series of choices. This one goes underneath them, to the chemistry that makes the choices matter. It covers five subjects: what yeast do and what they need, how acidity works, what sulfur dioxide is doing in the bottle, where the smells of wine come from at the level of named molecules, and how color and tannin get out of the grape and what happens to them afterward. It is the most technical chapter in the unit. The reward for learning it is that most of what a taster observes in the glass can be traced to a cause, and most of what a winemaker does can be predicted from first principles.</p>
+body:` 
+<p>This is the hard one. Put some coffee on.</p>
+<p>If chemistry was where you stopped enjoying school, it may help to know that a good deal of this was worked out by people trying to discover what had gone wrong in somebody's barrel. The questions are practical. What do yeast want, and what do they do when they don't get it? Why does a sour wine keep and a soft one spoil? What is that pinch of sulfur for? Where do the smells come from? How does red wine get its color, and why does it spend the next thirty years giving it back?</p>
+<p>Nearly everything you notice in a glass happened for a reason, and a surprising number of the reasons are here. You needn't fall in love with molecules. But learn the name of the one that smells of violets and you'll start running into it everywhere.</p>
 
 <h3>The reaction</h3>
 <p>Alcoholic fermentation is one chemical reaction, carried out by yeast in a dozen steps: <b>C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂ + heat</b>. One molecule of sugar becomes two of alcohol and two of carbon dioxide, and energy is released.</p>
@@ -342,8 +345,9 @@ quiz:[
 
 L.push({id:"v3", unit:"F3", title:"Deep Dive: Élevage, Stabilization and Bottling", mins:20,
 summary:"From the end of fermentation to the bottle: vessels, racking, fining and why it works, the three kinds of stability, filtration, adjusting sugar, acid and alcohol, and the oxygen that enters at bottling. What each step solves and what it costs.",
-body:`
-<p>When fermentation ends, a wine is cloudy, gassy, unstable and unfinished. The French word for what comes next is <i>élevage</i>, the raising of the wine, the same word used for bringing up a child. It covers everything between the end of fermentation and the bottle: the vessel the wine rests in, the moving and clarifying, the treatments that keep it clear and sound once it has left the cellar, any correction of its strength or acidity, and finally bottling. The chapter on oak, malolactic conversion and lees covered the first of these in depth. This chapter follows the wine the rest of the way, and asks of each step the same two questions: what problem does it solve, and what does it cost the wine?</p>
+body:` 
+<p>The French call it élevage, which is also what they call bringing up children, and the comparison holds up rather well. A new wine is cloudy, gassy, bad-tempered and not fit for company. Over the following months it has to be moved about, cleaned up, put right where it's gone wrong, and now and then simply left alone, and then one day it's sent out into the world, where it will embarrass you if you skimped.</p>
+<p>The difficulty is that every kindness costs something. Filter a wine and it will never throw a haze, and it may have a little less to say. So two questions run through this lesson: what does each step prevent, and what does it take away? The barrel itself has its own lesson, along with malolactic and lees. Here we follow the wine the rest of the way to the cork.</p>
 
 <h3>The vessel: oak in brief</h3>
 <p>The essentials from the earlier chapter, with the details an exam may ask for.</p>
@@ -506,11 +510,9 @@ quiz:[
 
 L.push({id:"v4", unit:"H", title:"Climate Change and the Future of Wine", mins:16,
 summary:"Why warmth changes wine, how vineyard, cellar and law are adapting, the appellation dilemma, sustainability in practice, and the falling market.",
-body:`
-<p>This is the single biggest topic in modern wine, and the most common theme of Master of Wine contemporary-issues essays. Expect to argue it with evidence.</p>
-
-
-<p>Wine is among the most climate-sensitive of all agricultural products. A grape variety makes fine wine within a narrow band of average temperature, perhaps two degrees wide for Pinot Noir, and the reputation of every classic region rests on a match between variety and climate established over centuries. A shift of one or two degrees moves that match. This chapter sets out what has happened, how growers, winemakers and regulators are responding, and what is at stake, and then surveys the other current questions that examination essays raise.</p>
+body:` 
+<p>Pinot Noir is happy across a band of average temperature perhaps two degrees wide. Other grapes are more easygoing, but not by a great deal, and so every classic wine region is a kind of bet, placed centuries ago, that the weather would stay roughly where it was.</p>
+<p>It hasn't. Nobody who farms vines needs persuading of that. What's open is everything that follows from it: who gains, who loses, what can be done with a pruning knife or a different rootstock or a change in the law, and whether a place that has to change its grapes is still the same place. If you're heading for the higher exams, this is the theme that Master of Wine essays come back to most, and you'll be expected to argue it from evidence. There are figures here, and a model answer. Read it first, though, as somebody who'd like there to go on being Burgundy.</p>
 
 <h3>What has already changed, and why warmth matters</h3>
 <ul><li><b>Earlier harvests</b>: in many classic regions, harvests now begin weeks earlier than in the mid-20th century. Champagne has started picking in August in recent years.</li>

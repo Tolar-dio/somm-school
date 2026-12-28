@@ -685,8 +685,9 @@ quiz:[
 
 L.push({id:"f5", unit:"F2", title:"Climate, Weather and Site", mins:14,
 summary:"Where the vine's requirements are met and how: temperature, the sea, altitude, slope, mountains, wind, rain and light, and why each shows up in the glass.",
-body:`
-<p>The previous chapter described a plant with fixed requirements: warmth above a threshold, a long enough season, water at the right times, and a winter rest. This chapter is about where on earth those requirements are met, and how. Climate is the long-term average of a place and decides which grapes can ripen there. Weather is what happens this year and decides the vintage. Between them they explain more of what is in a glass than any decision made in a cellar, and almost every fact you will learn about a wine region is a statement about one of the mechanisms described here.</p>
+body:` 
+<p>Ask a grower how things are going and you'll hear about last Tuesday. Ask what the place is like and you'll hear about his grandfather. The first is weather and the second is climate, and a good deal of confusion about wine comes from mixing them up. Climate is the long average, and it decides which grapes have any business being planted. Weather is what this particular year chose to do, and it decides whether you should have bought the vintage.</p>
+<p>Between them they account for more of what's in your glass than anything done in a cellar. Most facts about a wine region turn out to be one of the mechanisms below in local dress: a cold current, a rain shadow, a slope that catches the morning.</p>
 
 <h3>The two belts</h3>
 <p>Most of the world's vineyards lie between <b>30° and 50°</b> of latitude in each hemisphere. The limits are set by the vine's biology. Toward the poles the growing season becomes too short and too cool to ripen fruit, and winters become cold enough to kill the plant. Toward the equator there is no winter at all. Without a cold season the vine never goes fully dormant, flowers and fruits irregularly through the year, and is attacked without pause by fungal disease in the heat and humidity. A few regions do make wine in the tropics, in Brazil, India and Thailand, by forcing dormancy through pruning and withholding water, and by taking two crops a year, but they are working against the plant.</p>
@@ -790,8 +791,9 @@ quiz:[
 
 L.push({id:"f6", unit:"F2", title:"Vineyard Management, Hazards and Farming", mins:14,
 summary:"The decisions a grower makes once and the ones made every week, the hazards that undo them, and the competing philosophies of how to farm.",
-body:`
-<p>A grower makes two kinds of decision. The first kind is made once and lasts a generation: where to plant, which variety and rootstock, how far apart, and what shape to give the vine. The second kind is made every season and often every week: how many buds to leave, which leaves to pull, when to spray and with what, whether to water, when to pick. This chapter takes both in turn, then the hazards that can undo them, and ends with the competing philosophies of how a vineyard ought to be farmed. The thread running through all of it is the idea from the earlier chapter on the vine: a balanced plant, with enough leaf in the sun to ripen the fruit it carries and no more.</p>
+body:` 
+<p>A vineyard, planted well, outlives the person who planted it. So the first decisions are made once, by somebody guessing at the tastes of people not yet born: which variety, on which roots, how far apart the vines should stand and what shape they'll be made to hold.</p>
+<p>After that the decisions never stop. How many buds to leave in January, with frozen hands. Which leaves to pull. Whether that smudge on the underside is mildew. When to pick, which is the one that keeps growers awake. What they're after through all of it is balance, a vine with enough leaf in the sun to ripen the fruit it carries and no more. It sounds a modest ambition. Much of this lesson is about the things that get in its way, and the last part is about how bitterly good farmers disagree on what to do about them.</p>
 
 <h3>Density and layout</h3>
 <p>Burgundy, Champagne and much of Bordeaux plant about <b>10,000 vines per hectare</b>, a meter apart in each direction. Much of the New World plants 2,000 to 3,000, in rows wide enough for a standard tractor. The difference is one of the most visible in the wine world and one of the most argued over.</p>

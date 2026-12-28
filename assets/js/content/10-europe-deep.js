@@ -1,11 +1,9 @@
 // ===== CURRICULUM PART 10: Italy, Germany, Austria, Portugal deep dives =====
 L.push({id:"r6b", unit:"R2", title:"Deep Dive: Piedmont Commune by Commune", mins:24,
 summary:"Barolo's soils and communes, what an MGA is and is not, how Barbaresco differs, the other grapes of the Langhe, and the revival of Alto Piemonte.",
-body:`
-<p>Piedmont is Italy's Burgundy: a hillside patchwork where village and vineyard define the wine, small family estates dominate, and Nebbiolo, like Pinot Noir, transmits site with uncomfortable honesty.</p>
-
-
-<p>The comparison with Burgundy is exact in one respect and misleading in another. As in Burgundy, the land is divided among hundreds of small family estates, the wine is made from a single grape, and the name of the vineyard is the key to the wine. Unlike Burgundy, there is no official ranking. Italy has never classified the vineyards of Barolo into grades, and the hierarchy that every grower and merchant carries in his head is informal, built from a century of grape prices and tasting.</p>
+body:` 
+<p>In the summer of 1983 a young grower in La Morra took a chainsaw to his father's barrels. They were big old casks, and the family's Barolo had always been aged in them; Elio Altare had been to Burgundy and come home wanting small new French ones. His father cut him out of his will.</p>
+<p>People tell that story as though it were about barrels. It was about whether Barolo could be to Italy what Burgundy is to France, and in most ways it can. There's one grape, Nebbiolo, which is as merciless as Pinot Noir about where you plant it. There are hundreds of small family estates, and vineyard names you'll find yourself caring about more than is reasonable. In one way it can't, or hasn't. Nobody has ever officially ranked the vineyards. Every grower carries the order in his head, worked out over a century of grape prices and argument. He'll tell it to you after a glass or two, and the man next door will tell you something else.</p>
 
 <h3>Barolo: eleven communes on two soils</h3>
 <p>The zone takes in eleven communes. Five of them, <b>Barolo, La Morra, Castiglione Falletto, Monforte d'Alba</b> and <b>Serralunga d'Alba</b>, make about 87% of the wine. The other six are <b>Novello, Verduno, Grinzane Cavour, Diano d'Alba, Cherasco</b> and <b>Roddi</b>. The first thing to learn about any of them is which side of the zone's geological divide it lies on.</p>
@@ -98,8 +96,9 @@ quiz:[
 
 L.push({id:"r7c", unit:"R2", title:"Deep Dive: Tuscany and Central Italy", mins:22,
 summary:"Chianti Classico by altitude and rock, how Brunello grew and was tested, Vino Nobile's parishes, why the coast suits Bordeaux grapes, Vin Santo, and the Apennine regions.",
-body:`
-<p>The survey chapter explained Tuscany in outline. This one takes it district by district and then crosses the Apennines. The aim is to be able to say, for any Tuscan label, how high the vineyard is, what it stands on and what the rules require, since those three things decide how the wine tastes.</p>
+body:` 
+<p>Three questions will get you through almost any Tuscan label. How high is the vineyard? What is it standing on? And what did the rules oblige them to do? You can hear the answers in the glass: the thin, stony heights of Radda give a lean, high-voiced Sangiovese, and the warmer, lower ground toward the coast gives something with its feet up.</p>
+<p>So we'll go slowly, district by district, and then over the Apennines into the parts of central Italy where most visitors never get to, and where the lunch is every bit as good.</p>
 
 <h3>Chianti Classico: villages, figures and law</h3>
 <p>The zone is large and mostly not vineyard. It covers about 71,800 hectares in eight communes, four of them wholly inside it: Greve, Radda, Gaiole and Castellina. Some three fifths of it is forest, and vines occupy about 7,000 hectares, almost the same area as olives. It makes 35 to 38 million bottles a year. The landscape of woods broken by scattered vineyards is the result of altitude and stone. Much of the ground is too high, too steep or too rocky for anything but oak and chestnut, and the rules forbid planting above 700 meters.</p>
@@ -185,8 +184,9 @@ quiz:[
 
 L.push({id:"r7d", unit:"R2", title:"Deep Dive: Northeast Italy, the South and the Islands", mins:22,
 summary:"How drying reshaped Valpolicella, Friuli's two revolutions, Alto Adige's cooperatives and altitudes, Campania's three grapes, Etna and the rest of Sicily, and Sardinia.",
-body:`
-<p>This chapter fills in the two ends of Italy that the survey chapters covered quickly: the northeast, where the country's most technically accomplished wines are made, and the south and islands, where its oldest vineyards are. They are treated together because they have changed most in the last forty years, and in opposite directions. The northeast industrialized, and its problem now is to protect the hills from the reputation of the plains. The south was rediscovered, and its problem is to keep its old vines and old grapes while the world's attention lasts.</p>
+body:` 
+<p>The two ends of Italy have had opposite kinds of luck. In the northeast they got very good at it. Within about forty years there were clean cellars and cold steel tanks and white wines you could set your watch by, and then the plains began turning out so much of it that the hills which had made the name were in danger of drowning in their own success.</p>
+<p>The south had no such trouble, because nobody was looking. It kept old vines and old grapes partly through being left alone. Now that everyone wants to see them, the question is whether they'll survive the attention.</p>
 
 <h3>The Veneto: how a method reshaped a region</h3>
 <p>Valpolicella is a fan of parallel valleys running south from the Lessini mountains toward Verona. The western group, around Fumane, Marano and Negrar, is the Classico zone, sheltered by Lake Garda to the west, with vineyards on limestone and volcanic soils up to about 600 meters, traditionally on terraces held by dry stone walls and trained on a high pergola that keeps the bunches shaded and aired. The grapes are native and unusual. <strong>Corvina</strong> has thick skins that resist rot during months of drying and a marked sour-cherry flavor, but little tannin or color. Corvinone, long thought to be a clone of it, is a separate variety with larger berries. Rondinella adds color and dries well.</p>
@@ -273,8 +273,9 @@ quiz:[
 
 L.push({id:"r11b", unit:"R4", title:"Deep Dive: Germany's Great Sites", mins:22,
 summary:"Germany's great sites explained by river, slope and rock: the Mosel's slate, the Rheingau, Nahe, Rheinhessen, the Pfalz, Franken and Baden, plus Sekt and label reading.",
-body:`
-<p>German wine is read by vineyard more than that of any country except France. A label gives the village and then the site, joined into a single phrase, and a candidate is expected to know the leading sites of each region, the rock they stand on and the producers associated with them. This chapter goes through the regions in turn. For each it gives the physical reasons the famous sites are where they are, since those reasons are easier to remember than lists and allow an unknown site to be placed by reasoning.</p>
+body:` 
+<p>A German label is an address. The village comes first and then the vineyard, run together in one breath: Wehlener Sonnenuhr is the sundial at Wehlen, and there really is one, up among the vines. No country but France asks you to know so many of these.</p>
+<p>Happily, once you can read an address you can begin to guess at the house. Slate, or loess? Turned full south, or a little east? Down by the river, or up where the wind gets at it? The famous sites are famous for reasons you could work out for yourself from the opposite bank, and that's how we'll go through them. It's a better way to spend an evening than learning a roll of honor, and it helps when you're handed a name you've never seen.</p>
 
 <h3>The Mosel: how it works</h3>
 <p>The Mosel is the extreme case of German viticulture and the clearest illustration of its principles. The river has cut a winding trench some two hundred meters deep into a plateau of Devonian slate. Because it meanders, each bend presents a steep slope facing south or southwest on the outside of the curve and a flat, shaded bank opposite, and the great sites are the series of south-facing walls: the villages stand on one side and their vineyards rise on the other. A site's quality depends on its exposure, its steepness, its height above the river, which keeps it clear of frost and fog, and the depth and type of its slate.</p>
@@ -370,8 +371,9 @@ quiz:[
 
 L.push({id:"r12c", unit:"R4", title:"Deep Dive: Austria's DACs and Rieden", mins:16,
 summary:"Austria's move from ripeness to origin: the DAC idea, the Danube regions compared, Blaufränkisch and the lake, Styria, and the new vineyard classification.",
-body:`
-<p>Austria has reorganized its wine law more thoroughly than any other European country in this century. In twenty years it moved from a German-style system based on grape variety and must weight to a Romance-style system based on origin, region by region, and it has now begun an official classification of vineyards. This chapter sets out the result in detail. The system is easier to learn once its guiding idea is clear: each region is to be known for the one or two styles it does best, and the more precisely a wine's origin is stated, the stricter the rules it must meet.</p>
+body:` 
+<p>Frighten a country badly enough and it will rewrite everything. After the scandal of 1985 Austria tightened its wine law until it squeaked, and then, in the present century, went further and changed what the law was about. The old system was German in spirit: tell me the grape, and tell me how ripe. The new one asks what a place does better than anywhere else, and then holds it to that.</p>
+<p>The names and figures below take some learning. The idea behind them would fit on a cork. The more exactly you say where your wine comes from, the harder the rules you've agreed to.</p>
 
 <h3>How Austria labels quality: the idea of the DAC</h3>
 <p>Before 2003 an Austrian label was organized as a German one is, around the grape and the level of ripeness, and a region's name told the buyer little, since every region made every variety in every style. The DAC reverses the emphasis. A region's growers, merchants and cooperatives agree through a regional committee on the grapes and style that typify it, the ministry approves the rules, and only wines that conform may carry the region's name with the letters DAC. Everything else made there must be labeled with the name of the federal state, as wine of Lower Austria or Burgenland. The Weinviertel was first, in 2003, with a single wine, a light, peppery Grüner Veltliner. The Wachau, whose growers already had a successful private system, joined in 2020, and the last region followed in 2023.</p>
@@ -510,8 +512,9 @@ quiz:[
 
 L.push({id:"r10b", unit:"R3", title:"Deep Dive: Portugal's Regions, Port Shippers and Madeira Houses", mins:20,
 summary:"Portugal region by region, the benefício and vineyard grading that govern Port, and the houses, grapes and categories of Madeira.",
-body:`
-<p>This chapter takes the outline of Portugal given earlier and fills it in at the level of an advanced examination: the still-wine regions one by one, with their soils, grapes and leading producers; the unusual machinery by which the Port trade is regulated; and the houses and rarities of Madeira. Portugal rewards this kind of study because its regions are so unlike one another, and because the rules of its fortified wines, which look arbitrary when memorized as a list, make sense once their purposes are understood.</p>
+body:` 
+<p>Portugal is about the size of Indiana and can't agree with itself about anything. In the damp green northwest they used to grow vines up trees, to leave room for the cabbages. In the Douro they broke terraces out of solid schist. On Madeira they heat the wine, on purpose, and then keep it for a hundred years.</p>
+<p>The rules can look as if they'd been drawn up by somebody who enjoyed filling in forms, the Port trade's above all. Look at them again as you go. Most are there because at some point somebody was cheating, or because the hillside left no other way to do it, and once you know which, they're not hard to remember.</p>
 
 <h3>Portugal's still-wine regions</h3>
 <ul><li><b>Vinho Verde:</b> nine subregions; <b>Monção e Melgaço</b> for Alvarinho, <b>Lima</b> for Loureiro, <b>Amarante</b> and <b>Baião</b> inland for Avesso. Granite, rain, high trellises (historically vines on trees). Anselmo Mendes, Soalheiro.</li>

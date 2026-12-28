@@ -1,8 +1,9 @@
 // ===== CURRICULUM PART 16: Italy and Spain completed (sources: MASAF DOCG list Mar 2026, consorzi disciplinari, Consejos Reguladores; Nov 2026) =====
 L.push({id:"r7e", unit:"R2", title:"Deep Dive: Italy's Rulebook, Region by Region", mins:24,
 summary:"How to read an Italian production code, and the reasoning behind the rules of Franciacorta, Valtellina, Amarone, Lambrusco, the Pieve, the south and the islands.",
-body:`
-<p>The earlier chapters on Italy explained regions and grapes. This one is about rules, at the level of detail the highest examinations require, and about what the rules are for. Every figure in an Italian production code, a minimum percentage, a number of months, a yield, is the residue of an argument among the producers of a zone about what their wine should be. Read that way, the codes stop being lists to memorize and become a record of how each region understands itself.</p>
+body:` 
+<p>This lesson is mostly numbers, and there's no use pretending otherwise. But consider what a number in an Italian wine code is. So many months in cask; such a percentage of one grape. Somebody proposed it at a meeting. Somebody else, very possibly his cousin, was outraged. What went into the law is what was left when they had worn each other out.</p>
+<p>Read them that way and the codes are a kind of minutes, in which each corner of Italy has written down, after a long argument, what it believes its own wine to be. Some of them you'll be examined on. All of them are more fun if you try to guess who lost.</p>
 
 <h3>The count, dated</h3>
 <p>As of the ministry list of 27 March 2026, Italy has <b>79 DOCGs, 332 DOCs (411 DOPs) and 111 IGTs</b>. Piedmont has 19 DOCGs, Veneto 14, Tuscany 11; Valle d'Aosta, Liguria, Trentino-Alto Adige and Molise have none. The newest three: <b>Canelli</b> (#77, sparkling Moscato spun off from Asti), <b>Cirò Classico</b> (#78, 2025, Calabria's first) and <b>Casauria</b> (#79, November 2025, from Montepulciano d'Abruzzo). Many textbooks still say 76-78, so always date a count. History: the first DOC was Vernaccia di San Gimignano (1966); the first DOCGs, Brunello, Vino Nobile and Barolo, came in 1980.</p>
@@ -110,8 +111,9 @@ quiz:[
 
 L.push({id:"r8c", unit:"R3", title:"Deep Dive: Spain's New Pyramids", mins:22,
 summary:"How Rioja, Priorat, Bierzo and Cava rebuilt their rules around place, the disputes that forced each reform, and why Ribera del Duero has not followed.",
-body:`
-<p>Between 2007 and 2022 the leading regions of Spain rewrote their rules on the same principle. Each had classified wine by how long it was aged or not at all. Each added a ladder based on place, from region to village to single vineyard, with yields falling at every step. This chapter sets out those systems in detail and explains the disputes that produced them, because the disputes are what examiners ask about and what makes the rules intelligible.</p>
+body:` 
+<p>For most of the twentieth century a bottle of Rioja told you how long it had waited. If you wanted to know where exactly it came from, you'd be told it was a blend, and it usually was. Then, between 2007 and 2022, one Spanish region after another rewrote its rules to say something about place. The shape is much the same each time: region, then village, then single vineyard, with a smaller crop allowed at every step up.</p>
+<p>None of it went smoothly. Famous producers walked out, and new names had to be found for wines that already had perfectly good ones. The quarrels are the best way in. A rule is far easier to remember when you know who wanted it and who didn't.</p>
 
 <h3>Rioja after 2017</h3>
 <p>Rioja (a DOCa of about 66,500 ha, 12,704 growers and 719 wineries; 2026 is its centenary) reformed in 2017 to add place to its aging hierarchy:</p>

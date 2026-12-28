@@ -347,8 +347,9 @@ quiz:[
 
 L.push({id:"r5b", unit:"R1", title:"The Rest of France: Southwest, Corsica, Savoie and Beyond", mins:13,
 summary:"The rest of the map: the South West by river and by grape, Bergerac and Gascony, mistelles, the mountain survivals, the methods isolation preserved, and the new vineyards of the north.",
-body:`
-<p>A large part of French wine is grown outside the famous regions, and what those growers make fills more of a restaurant list every year. An earlier chapter treated the Jura, Savoie, Corsica and the four best-known appellations of the South West in detail. This one completes the map: the rest of the South West, the fortified and brandy country of the Atlantic coast, the small survivals of the east and center, and the new vineyards now being planted in places that had none for a century. It also draws out what these regions have in common, which is the more useful thing to carry away.</p>
+body:` 
+<p>Every country has an attic, and this is France's. Up here are grapes nobody else troubled to keep, brandy that isn't Cognac, a sparkling wine from the foothills of the Alps, and sweet fortified grape juice drunk mainly by the neighbors of the people who make it.</p>
+<p>You'll meet the Jura, Savoie, Corsica and the four best-known names of the South West at more length elsewhere. This is everything they leave out, along with some new vineyards going in where there had been none for a hundred years. Very little of it is famous. A good deal of it is delicious, it's seldom expensive, and wine lists have lately begun to notice.</p>
 
 <h3>The South West by river</h3>
 <p>The region is easiest to hold as four river systems. The <strong>Dordogne</strong> carries Bergerac and its satellites, a continuation of Bordeaux. The <strong>Garonne</strong> and its tributaries carry the high country proper: Buzet and the Côtes du Marmandais just beyond the Bordeaux boundary, Cahors on the Lot, Gaillac on the Tarn and Fronton near Toulouse. The <strong>Adour</strong>, flowing west through Gascony to Bayonne, carries Madiran, Saint-Mont and the white wine country of the Gers. And the streams of the <strong>Pyrenees</strong> carry Jurançon, Béarn and Irouléguy. The first two basins drained toward Bordeaux and were subject to its control. The second two reached the sea at Bayonne and traded with the Netherlands and northern Europe, which is one reason Jurançon was known abroad when Cahors was not.</p>
@@ -478,11 +479,9 @@ quiz:[
 
 L.push({id:"r7b", unit:"R2", title:"The Italian DOCG Map", mins:18,
 summary:"The DOCG list by region, what the grade guarantees and does not, how a wine is promoted, why the map is uneven, and why some of the best wines stay outside it.",
-body:`
-<p>A list of seventy-nine names is the least interesting way to meet Italian wine and the form in which examinations most often ask for it. This chapter gives the list and then does what a list cannot: it explains what the top grade of Italian wine law means, how a wine reaches it, why the map of DOCGs is so uneven, and why some of the country's best wines are not on it. A candidate who understands the reasons will remember the names with far less effort.</p>
-
-
-<p>Italy has around 79 DOCGs and the list changes. You don't need every obscure one to pass Certified or Level 3, but Advanced, Diploma and the Italian Wine Scholar expect most. Learn them by region, each with its grape.</p>
+body:` 
+<p>Seventy-nine names. There's no way round it: sooner or later somebody will ask you for them, and the table below is where they live. Learn them by region, each with its grape, and don't try to do it in an evening. Italy has around 79 DOCGs and the list changes, so check the count before you sit anything. Certified and Level 3 won't want every obscure one. Advanced, the Diploma and the Italian Wine Scholar expect most.</p>
+<p>Then keep reading, because the list on its own is misleading. It looks like a medal table, with the finest wines of Italy at the top. Several of the finest wines of Italy aren't on it at all, and some that are owe their place to persistence. Once you know how a wine gets on, and why others never tried, the names have something to hang from.</p>
 <table class="t"><tr><th>Region</th><th>Key DOCGs (grape)</th></tr>
 <tr><td>Piedmont</td><td>Barolo, Barbaresco, Roero, Gattinara, Ghemme (Nebbiolo); Barbera d'Asti, Nizza, Barbera del Monferrato Superiore (Barbera); Dogliani, Diano d'Alba, Ovada (Dolcetto); Gavi (Cortese); Asti and Moscato d'Asti (Moscato Bianco); Brachetto d'Acqui; Erbaluce di Caluso; Alta Langa (traditional-method sparkling); Ruchè di Castagnole Monferrato</td></tr>
 <tr><td>Lombardy</td><td>Franciacorta (traditional method); Oltrepò Pavese Metodo Classico; Valtellina Superiore and Sforzato di Valtellina (Nebbiolo/Chiavennasca); Moscato di Scanzo</td></tr>
@@ -500,7 +499,6 @@ body:`
 <tr><td>Calabria</td><td>Cirò Classico (among the newest)</td></tr>
 <tr><td>Sicily</td><td>Cerasuolo di Vittoria (Nero d'Avola + Frappato), the island's only DOCG</td></tr>
 <tr><td>Sardinia</td><td>Vermentino di Gallura</td></tr></table>
-
 
 <h3>What the grade guarantees</h3>
 <p>DOCG stands for <em>denominazione di origine controllata e garantita</em>, and the last word is the difference. A DOC controls where a wine comes from, which grapes it is made of, how much may be harvested and how long it must be aged. A DOCG adds a guarantee by the state. Every batch must be analyzed in a laboratory and tasted by an official panel before it is bottled, the wine must be bottled within the zone, and each bottle carries a numbered paper strip over the cork, issued by the government printing office in a quantity that matches the declared volume. The strip makes it possible to trace a bottle and impossible, in principle, to sell more wine than was made.</p>
@@ -615,11 +613,9 @@ quiz:[
 
 L.push({id:"r8b", unit:"R3", title:"Spain Beyond Rioja: The Full DO Map", mins:16,
 summary:"The rest of the Spanish map by cause: Galicia, the Duero, Aragon, Catalonia, the Levante, the islands and Andalusia, and why the new Spain happened.",
-body:`
-<p>Rioja and Ribera del Duero account for most of what the world knows of Spanish wine and a small part of what Spain grows. This chapter walks the rest of the map. The table that opens it gives the names. What follows gives the reasons: what each group of regions has in the way of climate and rock, which grapes history left there, and why so many places that were anonymous thirty years ago are now sought after.</p>
-
-
-<p>Spain has around 70 DOs plus Vinos de Pago. Learn them in seven groups.</p>
+body:` 
+<p>Most people's Spain is two wines wide: Rioja, and Ribera del Duero when they're feeling flush. That leaves nearly all of the map. There are around 70 DOs, plus the Vinos de Pago, and a fair number of them meant nothing outside their own province thirty years ago. Learn them in the seven groups below.</p>
+<p>Then come for the walk. It starts in the rain, on Galician granite, and takes in old Garnacha in Aragon, half-forgotten hills in Catalonia, the enormous plain in the middle and a couple of volcanic islands. The pleasure of it is how little any of these places has in common with the next.</p>
 <table class="t"><tr><th>Area</th><th>Key DOs</th><th>What to know</th></tr>
 <tr><td>Galicia (Atlantic)</td><td>Rías Baixas, Ribeiro, Ribeira Sacra, Valdeorras, Monterrei</td><td>Albariño, Treixadura, Godello, Mencía; rainy, green, granite and slate</td></tr>
 <tr><td>Castilla y León</td><td>Ribera del Duero, Toro, Rueda, Bierzo, Cigales, Arribes, Tierra de León</td><td>The Duero's high plateau; Tempranillo, Verdejo, Mencía, Prieto Picudo</td></tr>
@@ -629,7 +625,6 @@ body:`
 <tr><td>The Levante and Center</td><td>Valencia, Utiel-Requena, Alicante, Jumilla, Yecla, Bullas, La Mancha, Valdepeñas, Manchuela, Vinos de Madrid</td><td>Bobal in Utiel-Requena; Monastrell; Alicante's Fondillón (aged, naturally sweet Monastrell); Sierra de Gredos old-vine Garnacha</td></tr>
 <tr><td>Andalucía</td><td>Jerez-Xérès-Sherry, Manzanilla-Sanlúcar de Barrameda, Montilla-Moriles, Málaga, Sierras de Málaga, Condado de Huelva</td><td>Fortified and sweet traditions; Málaga's sweet Moscatel and PX</td></tr>
 <tr><td>Islands</td><td>Binissalem, Pla i Llevant (Mallorca); Tenerife DOs, Lanzarote, La Palma</td><td>Canary Islands: ungrafted vines in volcanic soils, Listán Negro and Listán Blanco; Lanzarote vines in black-ash pits behind stone walls</td></tr></table>
-
 
 <h3>Galicia: granite, slate and rain</h3>
 <p>Galicia faces the Atlantic on two sides and takes the full force of its weather. The landscape is the opposite of the popular picture of Spain: wooded, wet, cut by deep river valleys, with granite on the coast and slate inland. Five appellations follow the rivers from the sea toward the interior, and they form a gradient. <strong>Rías Baixas</strong>, on the coast, is the wettest and coolest, and makes Albariño with the sharpest acidity; its oldest district, Val do Salnés, a low granite plain open to the ocean, is the reference. <strong>Ribeiro</strong>, fifty kilometers up the Miño, is warmer and was the most famous wine region of northwestern Spain in the Middle Ages, shipping to England; its white is a blend based on Treixadura. <strong>Ribeira Sacra</strong> occupies the gorges of the Sil and the Miño, where terraces built by monks climb at angles that allow no machinery. Grapes are carried up by hand or lowered to boats on the river. <strong>Valdeorras</strong>, the furthest inland, on slate at four to seven hundred meters, has the grape that some consider Spain's finest white, Godello, which was down to a few hundred vines in the 1970s when a local project set out to save it.</p>

@@ -1,8 +1,9 @@
 // ===== CURRICULUM PART 11: New World deep dives =====
 L.push({id:"r13b", unit:"R5", title:"Deep Dive: California AVA by AVA", mins:22,
 summary:"California district by district: Napa's sub-appellations read by logic, Sonoma's cold and warm halves, the Central Coast in order, the interior, and the ripeness argument.",
-body:`
-<p>This chapter goes through California district by district at the level of detail an advanced examination expects. The earlier chapter gave the principle, that ocean air entering through gaps in the coastal ranges decides the climate of each valley. Here the principle is applied: for each district, where the cold air comes from, what the ground is made of, which grapes follow from those facts, and which producers established the reputation.</p>
+body:` 
+<p>Find the gap in the hills. That's the trick, and it works from Mendocino to Santa Barbara. The Pacific lies along the coast like an open refrigerator, and wherever the mountains have a break in them the cold comes through. Near the gap you'll want a coat and a glass of Pinot Noir. A few valleys inland, on the same morning, they're picking Zinfandel in shirtsleeves.</p>
+<p>This is a long lesson because California is a long state. But you're asking the same things of every district: where the cold gets in, what's underfoot, what that lets them grow, and who was stubborn enough to prove it.</p>
 
 <h3>The big picture</h3>
 <p>California makes roughly 80% of US wine. Its geography repeats one pattern: the cold Pacific (and its fog) cools anything near the coast or connected to it by gaps and valleys; inland, temperatures climb fast. Read any AVA by asking how much ocean air reaches it.</p>
@@ -99,8 +100,9 @@ quiz:[
 
 L.push({id:"r15b", unit:"R5", title:"Deep Dive: Australia Region by Region", mins:20,
 summary:"Australia state by state: the longer history, South Australia explained, Victoria's variety, altitude in New South Wales, the west, Tasmania, and how quality is signaled.",
-body:`
-<p>Australia has more than sixty wine regions spread across an area the size of western Europe, and they are less familiar to most students than those of France or Italy because the country sold its wine for so long by grape and brand. This chapter goes through them state by state. For each region the points to hold are its source of coolness, ocean, altitude or latitude, the one or two wines it does best, and a few producers. The system of geographical indications that names them is a map and no more, like the American one, with no rules on grapes or yields.</p>
+body:` 
+<p>Max Schubert made three vintages of Grange in secret. The board of Penfolds had tasted the wine, disliked it, and in 1957 ordered him to stop. He hid it in the cellars at Magill and carried on, doing without the new oak he wanted because somebody would have noticed the invoices. When the board changed its mind a few years later, he was able to tell them he had never stopped.</p>
+<p>It's a wonderful story, and it's about a man, a company and a brand, with no mention of where the grapes were grown. For a long time that was how Australia talked about wine. So people who could find their way round Burgundy in the dark are often surprised to learn that Australia has more than sixty wine regions, spread over an area the size of western Europe. The official map draws the lines and stops there, with no rules on grapes or yields. The way to make sense of it is to ask what keeps each place cool. It will be the ocean, or height, or sheer distance south, and the good ones always have an answer.</p>
 
 <h3>How Australian wine got here</h3>
 <p>Australia has no native vines. The first cuttings arrived with the first convict ships, and the humid coast around Sydney proved hostile, so that successful vineyards date from the 1820s and 1830s in the Hunter Valley. The decisive import was a collection of several hundred European varieties assembled in France and Spain in 1831 and distributed to growers in New South Wales, Victoria and South Australia. Many of the old vineyards of the Barossa and McLaren Vale descend from it. Because the material left Europe decades before phylloxera, and because South Australia kept the pest out, the state holds what may be the oldest surviving plantings of Shiraz, Grenache and Mourvèdre anywhere, older than those in the Rhône.</p>
@@ -200,8 +202,9 @@ quiz:[
 
 L.push({id:"r15c", unit:"R5", title:"Deep Dive: New Zealand North to South", mins:16,
 summary:"New Zealand north to south, Marlborough's subregions, Central Otago, the chemistry of Sauvignon Blanc in plain terms, and the risks of depending on one wine.",
-body:`
-<p>New Zealand has about 42,000 hectares of vines, less than Bordeaux alone, and an influence out of proportion to its size. Its regions run for sixteen hundred kilometers from the subtropical north to the alpine south, and each has a distinct climate and specialty. This chapter takes them in order, then examines the wine that made the country's name and the institutions that keep its standards. The geography can be reduced to a rule: the mountains make the weather, and the vineyards are found in their shelter, on the dry eastern side, on free-draining ground left by rivers.</p>
+body:` 
+<p>New Zealand has fewer vines than Bordeaux, about 42,000 hectares, and has changed what the whole world thinks Sauvignon Blanc tastes like. That's a preposterous amount of influence for a few valleys strung out over sixteen hundred kilometers, from the subtropical north to within sight of the snow.</p>
+<p>There's a rule for finding them. The weather comes in from the west and breaks on the mountains. Go round to the dry side, look for the stones an old river has left behind, and somebody will be growing grapes on them. The harder question, which we'll get to, is what you do next when one wine has made you famous.</p>
 
 <h3>The North Island</h3>
 <p>The north of the country is warm, humid and rainy, closer in climate to coastal New South Wales than to the rest of New Zealand, and the industry began there because the people were there. The families from Dalmatia who had come to dig kauri gum planted vineyards around Auckland from the early twentieth century, making fortified and table wine for a local market, and several of the country's largest companies descend from them. The clay soils and rain make viticulture difficult, and the area now has few vines, though one family's Chardonnay from the district ranks with the best anywhere, and Waiheke Island, in the gulf, drier and warmer, makes Bordeaux blends and Syrah.</p>
@@ -332,8 +335,9 @@ quiz:[
 
 L.push({id:"r16b", unit:"R5", title:"Deep Dive: Argentina and Chile in Detail", mins:18,
 summary:"Mendoza's zones and the Uco Valley's districts, Salta and Patagonia, Chile from the desert to the rainy south, and how each industry is structured.",
-body:`
-<p>This chapter gives the detailed geography of the two countries: the departments and districts of Mendoza and the outlying provinces of Argentina, and Chile's regions from the desert north to the rainy south. In both, the appellation systems are young and still developing, and the trend is toward smaller, more precisely defined areas. The reader should follow the argument on a map, since in each country the key to a wine's style is its position relative to the mountains.</p>
+body:` 
+<p>You'll want a map for this one, turned so that the mountains run up the middle. Everything here is measured from the Andes.</p>
+<p>In Mendoza the question is how far up you've gone. The hot plain in the east grows wine for everybody's kitchen table, and each step toward the snow buys a little more perfume, a little more acidity and a larger bill. In Chile it's how near you are to the water on one side or the rock on the other. Both countries are still drawing their boundaries, and drawing them smaller all the time, so some of the names below are younger than the person who'll be pouring you the wine.</p>
 
 <h3>Argentina: Mendoza in order, and beyond</h3>
 <p>The province's vineyards occupy a series of oases along the rivers that emerge from the Andes, and they can be learned from north to south and from low to high. The <strong>east</strong>, on the plain at six to seven hundred meters, is hot and fertile and produces the bulk of the country's everyday wine, much of it from the pink-skinned Criolla grapes and from Bonarda. The <strong>first zone</strong>, immediately south of the city along the Mendoza river, comprises Maipú and Luján de Cuyo, between about eight hundred and eleven hundred meters. It is the historic heart of fine wine, with the oldest Malbec vineyards, many planted in the early twentieth century, on deep alluvial soils of clay, silt and gravel. Luján's districts each have a character: those closest to the river have stonier soils and the oldest vines, and Agrelo, further south, has deeper clay and gives fuller, rounder wines. The appellation created there in 1989 for Malbec, with rules on vine age and aging, was the first of its kind on the continent and is used by few producers.</p>
@@ -417,8 +421,9 @@ quiz:[
 
 L.push({id:"r17b", unit:"R5", title:"Deep Dive: South Africa's Wine of Origin Map", mins:16,
 summary:"The Wine of Origin hierarchy and how to read it, Stellenbosch and its wards, the Swartland revolution, the cool south coast, and what to watch.",
-body:`
-<p>South Africa's appellation system is among the most thorough in the New World and among the least understood. It guarantees what a label says about where a wine comes from, which grape and which year, by a chain of official records from the vineyard to the bottle, and it divides the Cape into a nested hierarchy of areas drawn largely on soil and topography. This chapter explains the hierarchy, takes the regions in turn with the reasons for their styles, and describes the developments that distinguish the country today.</p>
+body:` 
+<p>There's a small paper seal on the neck of a certified South African bottle, with a number on it, and hardly anyone gives it a glance. It deserves one. Behind that number is a trail of records running all the way back to the vineyard: which place, which grape, which year.</p>
+<p>The same law sorts the Cape into regions, districts and wards, and the wards, the smallest of them, were drawn largely by looking at soil and slope. Few countries outside Europe have gone about it so carefully. What the law can't tell you is who was allowed to own any of it, and for how long. That part of the story isn't finished.</p>
 
 <h3>The long story</h3>
 <p>The Cape was settled by the Dutch East India Company in 1652 as a supply station for ships sailing between Europe and Asia, and vines were planted to provide wine against scurvy. The sweet wine of Constantia, made from Muscat grapes left to shrivel on the vine, became one of the most sought-after wines in Europe during the eighteenth and early nineteenth centuries, ordered by kings and mentioned by novelists. British rule after 1806 brought preferential tariffs and a boom in exports; their removal in 1861 and the arrival of phylloxera in 1886 ended it. Replanting on high-yielding vines led to a chronic surplus, and it was to manage that surplus that the growers' cooperative was founded in 1918 and given legal powers in 1924.</p>

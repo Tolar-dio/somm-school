@@ -632,8 +632,9 @@ quiz:[
 // ---------- S2 BEYOND WINE ----------
 L.push({id:"b1", unit:"S2", title:"Spirits", mins:20,
 summary:"What distillation does, pot against column, what a cask contributes, and the spirit categories as one system of raw material, still and age.",
-body:`
-<p>A sommelier is responsible for the whole beverage list, and spirits appear in every examination from the introductory level upward. All spirits share one process, distillation, applied to different raw materials and followed by different treatments, and nearly every difference between a vodka and a Cognac can be traced to three choices: what was fermented, how it was distilled, and whether and how it was aged. This chapter explains those choices so that the categories can be understood as variations on a single theme.</p>
+body:` 
+<p>Every spirit begins as something you wouldn't much want to drink: a thin sour beer, a sharp little wine, a vat of cane juice going off in the heat. Then somebody warms it, and because alcohol boils before water does, the interesting part leaves first and has only to be caught.</p>
+<p>There are three choices in the matter. What did you ferment? How did you distill it? And did you leave it in wood, and for how long? Nearly every difference between a vodka and a Cognac comes back to one of those. You'll be asked about spirits in every examination from the introductory level upward, and also by a table of six on a Friday night, who are less patient.</p>
 
 <h3>What distillation does</h3>
 <p>Alcohol boils at about 173°F (78°C), below water, so heating a fermented liquid and condensing the vapor concentrates alcohol. <b>Pot stills</b> work in batches, keep more flavor, and usually need two runs (Cognac, single malt Scotch). <b>Column (continuous) stills</b> produce higher-proof, lighter spirit efficiently (vodka, most rum, grain whisky, Armagnac's single-column alambic armagnacais is a lower-proof exception). The distiller separates <b>heads</b> (volatile, harsh), <b>heart</b> (keep), and <b>tails</b> (oily). Oak aging adds color, vanilla and spice, and slowly oxidizes the spirit.</p>
@@ -778,8 +779,9 @@ quiz:[
 
 L.push({id:"b2", unit:"S2", title:"Beer, Sake and Cider", mins:16,
 summary:"Beer from its four ingredients, the ale and lager division, why sake is unlike anything else, and cider as a wine of apples.",
-body:`
-<p>Beer, sake and cider are fermented drinks like wine, and a sommelier is expected to know them with the same seriousness. Each starts from a different raw material, grain, rice and apples, and the differences in how they are made follow from the chemistry of those materials. Grain and rice contain starch, which must be turned into sugar before yeast can ferment it, and the two cultures solved that problem in different ways. Apples, like grapes, contain sugar already. This chapter explains each drink from its raw material forward.</p>
+body:` 
+<p>Grapes are obliging. Crush some and walk away, and they'll more or less turn into wine by themselves. Grain and rice won't. They lock their sugar up as starch, and somebody has to find the key. In Europe they found it by letting barley sprout; in Japan they found it in a mold. Apples, like grapes, come ready to go.</p>
+<p>That accounts for a good deal of the difference between beer, sake and cider. The rest is mostly a matter of respect. In too many restaurants the wine has a cellar, a list and a person in a jacket, and the beer has a fridge. You might be the one to do something about that.</p>
 
 <h3>Beer</h3>
 <p>Four ingredients: malted grain, water, hops and yeast. The Bavarian <b>Reinheitsgebot</b> (1516) limited beer to barley, hops and water (yeast wasn't understood yet). Malt gives sugar and color; hops give bitterness (measured in <b>IBU</b>), aroma and preservation.</p>
@@ -911,11 +913,9 @@ quiz:[
 
 L.push({id:"b3", unit:"S2", title:"Cocktails, Apéritifs and Digestifs", mins:12,
 summary:"How a cocktail is built, why the apéritif is dry and bitter, the logic of the digestif, serving guests who are not drinking, and the end of the meal.",
-body:`
-<p>A sommelier on the floor gets cocktail and spirits questions every night. CMS Certified includes cocktail, apéritif and digestif knowledge; you should know classic specs and what each drink tastes like.</p>
-
-
-<p>The drinks served before and after a meal have physiological purposes that explain their character. An apéritif is meant to wake the appetite, and so is dry, often bitter or acidic, light and cold. A digestif is meant to close the meal and, by tradition, to settle the stomach, and so is strong, often sweet or bitter, and sipped slowly. Cocktails range across both. This chapter gives the reasoning behind each category and the practical knowledge needed to serve them.</p>
+body:` 
+<p>The first drink of the evening has one job, which is to make you hungry. So it's cold, light and dry, and often a little bitter. The last one is there to tell you, kindly, that the evening is over. So it's strong, and small, and sweet or bitter, and you sit over it.</p>
+<p>In between comes the cocktail, which can be either or neither, and which guests will ask you about every night of your working life. The Court's Certified exam expects you to know the classic specs and what each drink tastes like. Your guests will expect you to know which one they'd enjoy, and that's harder.</p>
 
 <h3>Classic specs (one common version each)</h3>
 <table class="t"><tr><th>Cocktail</th><th>Build</th><th>Method</th></tr>

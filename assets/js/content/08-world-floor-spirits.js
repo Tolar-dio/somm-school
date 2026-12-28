@@ -1,11 +1,9 @@
 // ===== CURRICULUM PART 8: Wider world, floor craft, spirits in depth, capstone =====
 L.push({id:"r12b", unit:"R4", title:"Eastern Europe and the Eastern Mediterranean", mins:16,
 summary:"From the Caucasus to the Levant: the oldest wine country, what skin contact does to white wine, the Adriatic and the Danube, and how to sell these wines.",
-body:`
-<p>This is where wine began, and where some of the most exciting comebacks are happening after decades of Soviet-era bulk production, war and isolation.</p>
-
-
-<p>The region runs from the Alps to the Caucasus and from the Black Sea to the Levant, and its countries have little in common except their history. Nearly all were once major producers; nearly all lost their place through conquest, ideology or war; and nearly all are now recovering with native grapes and old methods that the rest of the world finds new. For a sommelier the area is a source of distinctive wines at fair prices and of some of the best stories in the trade.</p>
+body:` 
+<p>In 1976 the civil war cost Château Musar, in Lebanon, its whole vintage. In 1984 it very nearly did so again. The grapes had to be got from the Bekaa Valley to the winery through the fighting, a drive of an hour and a half in peacetime. That year it took up to five days, and part of the way was by sea. Serge Hochar made the wine. War, he used to point out, does not kill yeasts.</p>
+<p>It's a remark worth carrying with you through this part of the world. The vine was first tamed not far from here, and people in Georgia have been making wine for about eight thousand years. Since then the countries between the Alps and the Caucasus, and down into the Levant, have been conquered, converted, collectivized and shelled, and most of them lost their place in the wine trade through no fault of the wine. What's coming back is often made from grapes you won't have met, sometimes in clay jars buried up to the neck, and it tends to cost less than it should.</p>
 
 <h3>The Caucasus: the oldest wine country</h3>
 <p>The wild grapevine was domesticated somewhere between the Black Sea and the Caspian, and the earliest chemical traces of wine yet found come from Neolithic jars in Georgia, about eight thousand years old. The country has made wine continuously since, and its culture is bound up with it: the vine appears in its church architecture and its national symbols, and wine is made in most rural households.</p>
@@ -136,8 +134,9 @@ quiz:[
 
 L.push({id:"r18", unit:"R5", title:"England and the Emerging Wine World", mins:14,
 summary:"Why England makes sparkling wine, the return of hybrids, Latin America's other producers, Asia in detail, and how to reason about a wine you have never met.",
-body:`
-<p>The map of wine is being redrawn at its margins. Regions once too cold are ripening grapes, countries with no reputation are making wine that wins international tastings, and old producers long ignored by the trade are finding buyers. This chapter covers the most important of these: England, the smaller countries of Latin America, Asia, and the American states beyond the Pacific coast. None requires the detailed knowledge of the classic regions. Each offers a case study in how wine adapts to an unusual place, and all are increasingly likely to appear on a wine list or in an examination.</p>
+body:` 
+<p>English wine used to be a joke, and like most jokes about England it was really about the rain. The rain is still there. What has changed is a degree or so of warmth, and that turned out to be all it needed: the south coast now ripens Chardonnay and Pinot to more or less the point where somebody in Champagne would be pleased to have them.</p>
+<p>Things like that are going on all round the edge of the map, in Uruguay and Mexico, in the high valleys of China, in American states that gave up on wine at Prohibition and have thought better of it. Nobody will expect you to know these places as you know the Côte d'Or. They're worth your time for another reason. Here you can watch a wine country being made up as it goes along, with all the wrong turns left in.</p>
 
 <h3>England: why it makes sparkling wine</h3>
 <p>England lies between fifty and fifty-two degrees north, beyond the old northern limit of commercial viticulture. Its summers are cool and often wet, and until recently grapes ripened fully in only a few years in ten. Those are poor conditions for still wine and close to ideal for sparkling, which needs grapes picked at low sugar and very high acidity with ripe flavor, the result of a long, slow season. Average temperatures in the growing season in southeast England have risen by about a degree since the 1980s, enough to bring the three Champagne grapes to that point in most years.</p>
@@ -384,8 +383,9 @@ quiz:[
 
 L.push({id:"s7", unit:"S1", title:"Running a Wine Program", mins:15,
 summary:"Designing a list for a particular room, why the glass program carries the business, the supply chain, the cellar as a system, training and the law.",
-body:`
-<p>A wine director is a buyer, a merchant, a teacher, a stock controller and a salesperson, and in most restaurants spends more hours on those tasks than on opening bottles for guests. This chapter describes how a wine program is designed and run. Its theme is that every decision, what to list, how to price, what to pour by the glass, how to train, should follow from a clear idea of what the restaurant is and who its guests are.</p>
+body:` 
+<p>Most of the job is cardboard. Boxes arrive, boxes are counted, boxes go down the stairs. People picture a wine director opening something marvelous for a grateful guest, and that does happen, and it's wonderful, and it's over in a few minutes. The rest of the week is buying, pricing, teaching, counting and being pleasant to suppliers.</p>
+<p>The people who are good at it tend to have one clear idea in their heads, which is what this restaurant is and who comes to it. What to list, what to pour by the glass, what to charge and what to tell the new waiter all follow from that. When a list feels muddled, it's usually because nobody asked.</p>
 
 <h3>Designing the list as a statement of purpose</h3>
 <ul><li><b>Fit the restaurant:</b> cuisine, price point, guests, storage space.</li>
@@ -528,8 +528,9 @@ quiz:[
 
 L.push({id:"b4", unit:"S2", title:"Whisk(e)y in Depth", mins:18,
 summary:"Whisky from grain to cask, what the Scotch categories mean, how far region explains style, why bourbon tastes as it does, and the other traditions.",
-body:`
-<p>Whisky is spirit distilled from grain and aged in wood, and its many kinds are variations on four decisions: which grain, which still, which cask, and how long. National laws fix those decisions differently, and the result is a family of spirits that ranges from the smoky malts of a Scottish island to the sweet, vanilla-rich whiskey of Kentucky. This chapter explains the stages of production and then shows how each country's rules produce its style. The spelling follows custom: whisky in Scotland, Canada and Japan, whiskey in Ireland and the United States.</p>
+body:` 
+<p>Take some grain, get it to ferment, boil off the good part and shut it up in a barrel. The rest of what there is to know about whisky is detail, and people have fallen out for life over the detail.</p>
+<p>Four decisions make the difference: which grain, which still, which cask, and how long. Every country has settled them in its own way and written the answers into law, which is how one basic recipe gives you both an Islay malt that smells of a bonfire on a beach and a Kentucky bourbon that smells of vanilla and warm caramel. (It's whisky in Scotland, Canada and Japan, and whiskey in Ireland and the United States. Whichever you write, somebody will correct you.)</p>
 
 <h3>Production: from grain to spirit</h3>
 <p>The process begins with turning starch into sugar. <strong>Malting</strong> does this for barley: the grain is steeped in water, allowed to germinate for several days so that it develops enzymes, and then dried in a kiln to stop growth. If the kiln is fired with <strong>peat</strong>, partly decayed vegetation cut from bogs, the smoke deposits phenolic compounds on the malt that survive into the whisky as the smoky, medicinal, tarry character associated with certain Scotch. The degree of peating is the distiller's choice and is measured in parts per million of phenols in the malt. Other grains, maize, rye and wheat, are not usually malted; they are cooked to release their starch and converted with a portion of malted barley or added enzymes.</p>
@@ -667,8 +668,9 @@ quiz:[
 
 L.push({id:"b5", unit:"S2", title:"Brandy, Agave, Rum and Gin in Depth", mins:18,
 summary:"Why Cognac is made as it is, Armagnac by contrast, what sets agave spirits apart, rum's three traditions, and gin and vodka.",
-body:`
-<p>This chapter takes the principal spirits other than whisky one at a time: the brandies of France, the agave spirits of Mexico, rum, gin and vodka. Each is the product of a particular place and raw material, and each has rules that fix its character. The aim is to explain why each tastes as it does, by following the choices made at each stage, and to give the vocabulary needed to read a label and advise a guest.</p>
+body:` 
+<p>The wine that goes into Cognac is so thin and sour that its only future is the still. An agave takes years to get ready and is harvested exactly once. Rum began as something to do with what was left over from making sugar, and gin is neutral spirit that has been introduced to a juniper bush.</p>
+<p>You can see there isn't a single story here. We'll take them one at a time, brandy first, then agave, rum, gin and vodka, and ask the same things of each: where it comes from, what goes into it, what the rules insist on, and how all that ends up as something you can taste. By the end you should be able to read a back label with some confidence, and to know when it's telling you nothing.</p>
 
 <h3>Cognac</h3>
 <p>White wine (mostly Ugni Blanc) is double distilled in copper alembic charentais stills; distillation must finish by March 31 after the harvest. Aging in French oak (Limousin, Tronçais) is tracked by official age "comptes." Crus: Grande Champagne, Petite Champagne, Borderies (nutty, violet), Fins Bois, Bons Bois, Bois Ordinaires. Grades: VS (2 years), VSOP (4), XO (10). Big houses: Hennessy, Rémy Martin (all Fine Champagne), Martell (Borderies-rich), Courvoisier; growers like Jean Fillioux and Pierre Ferrand.</p>
@@ -941,8 +943,9 @@ quiz:[
 
 L.push({id:"c4", unit:"C1", title:"Blind Tasting Sparkling, Sweet and Fortified", mins:15,
 summary:"Identifying sparkling, sweet and fortified wines from how they were made: alcohol first, what bubbles and yeast reveal, and the two axes of fortified wine.",
-body:`
-<p>Sparkling, sweet and fortified wines are identified blind by a different logic from still dry wines. Their character is determined mainly by how they were made, and each method leaves physical evidence in the glass: a level of alcohol, a level of sugar, a kind of bubble, an oxidative or a fresh aroma. A taster who knows what each process does to a wine can work backward from that evidence to the method and from the method to a short list of wines. This chapter sets out the reasoning for each category.</p>
+body:` 
+<p>Candidates dread these, and they've got it the wrong way round. A dry red can keep its secrets. A Port can't, and neither can a Sauternes or a Champagne, because each was made by doing something drastic to a wine, and drastic things leave marks.</p>
+<p>The alcohol is up. The sugar is still there. The bubbles are of a kind that comes only from a second fermentation in that very bottle. There's a smell of walnuts, which means air, and years of it. So work like a detective in a good cheap novel: from the mark to the deed, and from the deed to the short list of people who are known to do that sort of thing.</p>
 
 <h3>Why the structure tells the truth</h3>
 <p>In sweet wines, <b>acid level</b> separates Tokaji and German wines (very high) from Sauternes (moderate). In fortified wines, <b>alcohol warmth with sweetness</b> separates Port from unfortified sweet wines; <b>acidity</b> separates Madeira from everything.</p>
