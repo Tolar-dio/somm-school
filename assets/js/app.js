@@ -1,23 +1,23 @@
 // ===== Router, actions, boot =====
-const NAV = [["progress", "Progress"], ["curriculum", "Curriculum"], ["lab", "Tasting Lab"], ["night", "Tasting Night"], ["floor", "Service Floor"], ["drills", "Drills"], ["cards", "Flashcards"], ["exams", "Exam Hall"], ["apps", "Appellations"], ["library", "Library"]];
+const NAV = [["progress", "Progress"], ["curriculum", "Curriculum"], ["seminars", "Seminars"], ["lab", "Tasting Lab"], ["night", "Tasting Night"], ["floor", "Service Floor"], ["drills", "Drills"], ["cards", "Flashcards"], ["exams", "Exam Hall"], ["apps", "Appellations"], ["library", "Library"]];
 let EX = null, postHooks = [];
 function postRender() { const hs = postHooks; postHooks = []; hs.forEach(f => f()); }
 function route() {
   const h = decodeURIComponent((location.hash || "#progress").slice(1));
   const base = h.startsWith("host/") ? "host" : h.startsWith("apps") ? "apps" : h.split("-")[0];
-  const cur = base === "lesson" ? "curriculum" : base === "exam" ? "exams" : NAV.some(n => n[0] === base) ? base : "progress";
+  const cur = base === "lesson" ? "curriculum" : base === "seminar" ? "seminars" : base === "exam" ? "exams" : NAV.some(n => n[0] === base) ? base : "progress";
   document.querySelectorAll(".nav a").forEach(a => { const on = a.dataset.v === cur; a.classList.toggle("on", on); if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
   const nav = $(".nav"), act = $(".nav a.on"); if (nav && act && nav.scrollWidth > nav.clientWidth) nav.scrollLeft = act.offsetLeft - nav.offsetLeft - (nav.clientWidth - act.offsetWidth) / 2;
   // A finished paper is cleared when you walk away; an unfinished one keeps its clock running and follows you as a bar.
   if (EX && EX.done && base !== "exam") { stopTimer(); EX = null; }
   window.onscroll = null;
   const m = $("#main");
-  const views = { lesson: () => viewLesson(h.slice(7)), curriculum: viewCurriculum, lab: viewLab, night: viewNight, floor: viewFloor, drills: viewDrills, cards: viewCards, exams: viewExams, library: viewLibrary, apps: viewApps, host: () => viewHost((location.hash || "").slice(6)) };
+  const views = { lesson: () => viewLesson(h.slice(7)), seminars: viewSeminars, seminar: () => viewSeminar(h.slice(8)), curriculum: viewCurriculum, lab: viewLab, night: viewNight, floor: viewFloor, drills: viewDrills, cards: viewCards, exams: viewExams, library: viewLibrary, apps: viewApps, host: () => viewHost((location.hash || "").slice(6)) };
   const running = EX && !EX.done && base !== "exam" && base !== "host";
   m.innerHTML = (running ? `<div class="exbar"><span><b>Paper in progress:</b> ${esc(EX.name)}</span>${EX.endAt ? `<span class="timer" id="timer">--:--</span>` : ""}<span class="row" style="gap:6px"><a class="btn sm pri" href="#exam">Return to the paper</a><button class="btn sm" data-act="exabandon">Abandon</button></span></div>` : "")
     + (base === "exam" && EX ? viewExam() : (views[base] || viewProgress)()) + (base === "host" ? "" : colophon());
   document.body.classList.toggle("hosting", base === "host");
-  const lt = base === "lesson" && LBY[h.slice(7)] ? LBY[h.slice(7)].title : base === "exam" && EX ? EX.name : (NAV.find(n => n[0] === cur) || [])[1];
+  const lt = base === "lesson" && LBY[h.slice(7)] ? LBY[h.slice(7)].title : base === "seminar" && SBY[h.slice(8)] ? SBY[h.slice(8)].q : base === "exam" && EX ? EX.name : (NAV.find(n => n[0] === cur) || [])[1];
   document.title = (lt ? lt + " · " : "") + "Vitis Mundi Academy";
   if (EX && !EX.done && EX.endAt) { if (!TIMER) startTimer(); else tick(); }
   postRender();
@@ -45,6 +45,13 @@ const ACT = {
   lqpick(el) { const [q, o] = el.dataset.arg.split(":").map(Number); LQ.items[q].pick = o; $("#lq").innerHTML = renderLQ(); },
   lqcheck() { LQ.checked = true; LQ.items.forEach((x, i) => markQ(LQ.id + "-" + i, x.opts[x.pick] === x.q[2])); const sc = Math.round(100 * LQ.items.filter(x => x.opts[x.pick] === x.q[2]).length / LQ.items.length); S.quiz[LQ.id] = Math.max(S.quiz[LQ.id] ?? 0, sc); if (sc >= PASS_LESSON && !S.done[LQ.id]) { S.done[LQ.id] = today(); addXP(50); toast("Lesson passed · +50 XP"); } else { touchDay(); save(); } $("#lq").innerHTML = renderLQ(); },
   lqretry() { LQ.items.forEach(x => { x.pick = null; x.opts = shuffle(x.opts); }); LQ.checked = false; $("#lq").innerHTML = renderLQ(); },
+  sqpick(el) {
+    const [q, o] = el.dataset.arg.split(":").map(Number), it = SQ.items[q]; if (it.pick !== null) return; it.pick = o; markQ(`sem-${SQ.id}-${q}`, it.opts[o] === it.q[1]);
+    if (SQ.items.every(x => x.pick !== null) && !semState(SQ.id).done) { S.sem[SQ.id] = Object.assign({}, semState(SQ.id), { done: today() }); addXP(30); toast("Seminar completed · +30 XP"); } else { touchDay(); save(); }
+    $("#sq").innerHTML = renderSQ();
+  },
+  sqagain() { SQ.items.forEach(x => { x.pick = null; x.opts = shuffle(x.opts); }); $("#sq").innerHTML = renderSQ(); },
+  tocgo(el) { const h = document.querySelectorAll(".prose h3")[+el.dataset.arg]; if (!h) return; el.closest("details").open = false; h.scrollIntoView({ block: "start" }); },
   plan() { const date = $("#pldate").value; if (!date || date < today()) { toast("Pick an exam date in the future"); return; } S.plan = { cred: $("#plcred").value, date, ses: +$("#plses").value }; save(); rerender(); },
   planreset() { S.plan = null; save(); rerender(); },
   labtab(el) { LAB.tab = el.dataset.arg; route(); },
@@ -114,7 +121,7 @@ const ACT = {
   lsclear() { const i = $("[data-lsearch]"); if (i) { i.value = ""; $("#lsr").innerHTML = ""; i.focus(); } },
   reset() { if (!ACT.reset.armed) { ACT.reset.armed = true; toast("Tap again within 4 seconds to erase all progress"); setTimeout(() => ACT.reset.armed = false, 4000); return; } ACT.reset.armed = false; S = FRESH(); save(); toast("Progress erased"); go("progress"); },
   ppick(el) { const [q, o] = el.dataset.arg.split(":").map(Number); EX.prac.pair[q].pick = o; rerender(); },
-  samark() { let got = 0, max = 0; EX.sa.forEach(x => x.marks.forEach(p => p.forEach(m => { max++; if (m) got++; }))); record(Math.round(100 * got / max)); route(); window.scrollTo(0, 0); },
+  samark() { let got = 0, max = 0; EX.sa.forEach(x => x.marks.forEach(p => p.forEach(m => { max++; if (m) got++; }))); const pc = Math.round(100 * got / max); if (EX.sem) { const st = semState(EX.sem); S.sem[EX.sem] = Object.assign({}, st, { paper: Math.max(st.paper ?? 0, pc) }); } record(pc); route(); window.scrollTo(0, 0); },
   erub(el) { const [i, n] = el.dataset.arg.split(":").map(Number); EX.essay.scores[i] = n; rerender(); },
   esmark() { record(Math.round(100 * EX.essay.scores.reduce((a, b) => a + b, 0) / (RUBRIC.length * 4))); route(); window.scrollTo(0, 0); },
   // settings

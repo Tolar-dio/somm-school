@@ -110,6 +110,11 @@ function lessonSearch(q) {
 }
 
 // ---------- lesson ----------
+// Chapters run to several thousand words, so each opens with its own table of contents.
+function lessonToc(l) {
+  const hs = [...l.body.matchAll(/<h3[^>]*>([\s\S]*?)<\/h3>/g)].map(m => m[1].replace(/<[^>]+>/g, "")); if (hs.length < 5) return "";
+  return `<details class="toc"><summary>In this lesson <span>${hs.length} sections</span></summary><ol>${hs.map((h, i) => `<li><button type="button" data-act="tocgo" data-arg="${i}">${h}</button></li>`).join("")}</ol></details>`;
+}
 let LQ = null;
 function viewLesson(id) {
   const l = LBY[id]; if (!l) return `<div class="wrap"><h1>Lesson not found</h1><a class="btn" href="#curriculum">Back to the path</a></div>`;
@@ -126,7 +131,9 @@ function viewLesson(id) {
   <h1>${esc(l.title)}</h1><p class="lede">${esc(l.summary)}</p><div class="rule" style="margin:8px 0 30px"></div>
   ${region ? `<div class="atlas-strip" id="atlasstrip" hidden></div>` : ""}
   ${maps ? `<div class="lmaps" id="lmaps" hidden></div>` : ""}
+  ${lessonToc(l)}
   <div class="prose">${l.body.replace(/<table class="t">/g, '<div class="tw"><table class="t">').replace(/<\/table>/g, "</table></div>")}</div>
+  ${seminarBox(id)}
   ${relatedLessons(id)}
   ${lenses.map(([n, h, c]) => h ? `<div class="lens ${c}"><div class="eyebrow">${n}</div>${h}</div>` : "").join("")}
   ${l.terms && l.terms.length ? `<h2>Key terms</h2><div class="tw"><table class="t">${l.terms.map(t => `<tr><td style="width:34%"><b>${esc(t[0])}</b></td><td>${esc(t[1])}</td></tr>`).join("")}</table></div>` : ""}
