@@ -577,10 +577,10 @@
   },
   {
    "lesson": "r17b",
-   "text": "there were 86,525 hectares of wine grapes",
-   "checked": "2026-11-13",
-   "months": 36,
-   "source": "SAWIS status of wine-grape vines, 31 Dec 2025"
+   "text": "At the end of 2025 there were <strong>86,525 hectares</strong> of wine grapes",
+   "checked": "2026-12-29",
+   "months": 14,
+   "source": "https://www.sawis.co.za/info/download/Book_2025_Final.pdf"
   },
   {
    "lesson": "r15c",
@@ -598,17 +598,17 @@
   },
   {
    "lesson": "r16b",
-   "text": "The country had 196,220 hectares of vines in 2025",
-   "checked": "2026-11-13",
-   "months": 36,
+   "text": "The country had <strong>196,220 hectares</strong> of vines in 2025",
+   "checked": "2026-12-29",
+   "months": 14,
    "source": "INV principales datos vitivinicolas"
   },
   {
    "lesson": "r16b",
-   "text": "about 117,000 hectares of wine grapes in 2024",
-   "checked": "2026-11-13",
-   "months": 36,
-   "source": "SAG Catastro Viticola 2024"
+   "text": "At the end of 2025 it had <strong>110,768</strong>",
+   "checked": "2026-12-29",
+   "months": 14,
+   "source": "https://www.sag.cl/sites/default/files/Informe%20ejecutivo%20Catastro%202025%20VVBA.pdf"
   },
   {
    "lesson": "r18",
@@ -889,6 +889,48 @@
    "checked": "2026-12-29",
    "months": 9,
    "source": "https://www.nzwine.com/en/media/nzw-annual-report/"
+  },
+  {
+   "lesson": "r16b",
+   "text": "At the last count, in November 2026, <strong>Gualtallary</strong> was still not on the register",
+   "checked": "2026-12-29",
+   "months": 9,
+   "source": "https://www.winewithseth.com/winewiki/uco-valley/"
+  },
+  {
+   "lesson": "r16b",
+   "text": "In 2026 it came back to 949 million",
+   "checked": "2026-12-29",
+   "months": 12,
+   "source": "https://sag.cl/sites/default/files/Informe%20Cosecha%202026.pdf"
+  },
+  {
+   "lesson": "r16b",
+   "text": "The harvest of 2026 was 18.6 million quintals",
+   "checked": "2026-12-29",
+   "months": 12,
+   "source": "https://www.sitioandino.com.ar/economia/vendimia-2026-la-cosecha-argentina-cayo-un-65-y-mendoza-retrocedio-un-11-n5732581"
+  },
+  {
+   "lesson": "r16",
+   "text": "Chile has under 111,000 hectares now",
+   "checked": "2026-12-29",
+   "months": 14,
+   "source": "SAG Catastro Viticola 2025"
+  },
+  {
+   "lesson": "r17b",
+   "text": "South Africa has <strong>5,417 hectares</strong> of old vines",
+   "checked": "2026-12-29",
+   "months": 14,
+   "source": "https://www.oldvineproject.co.za/aboutus/vineyards"
+  },
+  {
+   "lesson": "r17b",
+   "text": "The harvest of 2026 was put at 1.37 million tonnes",
+   "checked": "2026-12-29",
+   "months": 12,
+   "source": "https://sawine.co.za/2026-south-african-wine-harvest-positions-industry-for-global-value-growth/"
   }
  ]
 }
