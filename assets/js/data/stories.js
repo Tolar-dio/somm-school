@@ -36,7 +36,7 @@ const STORY_SHELVES = [
     ["r4b", "One river, two rocks", "Two bottles from the same bank of the same river, the same grape, and your friend will swear they're different.", "France"],
     ["r7c", "How high, on what, and who said so", "Three questions that open nearly every bottle in Tuscany, and then over the mountains to where the lunch is just as good.", "Italy"],
     ["r1c", "The Bordeaux nobody shows you", "Woods, Romanesque churches, growers who drive their own tractors, and Merlot at a fraction of the famous price.", "France"],
-    ["f13", "Can you taste the rock?", "Everyone says so. Geologists have spent thirty years checking.", "Everywhere"]
+    ["f13", "Can you taste the rock?", "In 2016 a Welsh geologist told fifty-eight wine experts that they couldn't. The growers were right all the same, and it took three fields at Saint-Émilion to show how.", "Everywhere"]
   ]],
   ["You're invited", "Pull up a chair.", [
     ["r12b", "Nine toasts at a Georgian table", "You don't sip. You wait for the tamada to stand up and say what you're drinking to.", "Georgia and the East"],
@@ -72,8 +72,8 @@ const STORY_SHELVES = [
     ["f10", "Rot, frost and brandy", "Start with a hundred kilos of grapes. See how many bottles are left once somebody's made it sweet.", "Everywhere"],
     ["fo1", "The man with the chalk", "He sniffs, thinks, and marks the cask. With that he's decided how the wine will live.", "Spain"],
     ["fo2", "The sweet cousins nobody visits", "Left out in the sun in glass jars till it tastes of walnuts. The nearest thing in wine to Christmas pudding.", "Everywhere"],
-    ["f12", "The argument in the wine bar", "Natural wine: living thing made by farmers, or cloudy bottle that smells of stables? A fair hearing.", "Everywhere"],
-    ["f14", "How long is a rosé?", "A few hours, usually. It's all in how soon you take the skins away.", "Everywhere"]
+    ["f12", "The argument in the wine bar", "It began with a chemist who trained his nose with the perfumers of Grasse. Then came the bars, the mouse, and the quarrel. A fair hearing for both sides.", "Everywhere"],
+    ["f14", "How long is a rosé?", "No time at all, two hours, eight, twenty. You can make every pink wine in the world with a watch.", "Everywhere"]
   ]],
   ["The grapes", "Meet them one at a time.", [
     ["g1", "The white grapes, and their relations", "Every Riesling vine alive is a cutting of a cutting of one seedling by the Rhine.", "Everywhere"],
