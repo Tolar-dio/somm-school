@@ -233,7 +233,7 @@ body:`
 <tr><td>Fetească Neagră</td><td>Medium body, dried plum, spice</td><td>Merlot</td></tr>
 <tr><td>Plavac Mali</td><td>Dried fig, high alcohol, tannin</td><td>Zinfandel, which is juicier</td></tr>
 <tr><td>Areni</td><td>Pale, red cherry, pepper</td><td>Pinot Noir</td></tr></table>
-<p>A good many of the rules here will have changed by the time you sit an exam, and it's possible that one or two of the frontiers will have as well. Hang on to the grapes. They were there first.</p>
+<p>A good many of the rules here will have changed in a few years, and it's possible that one or two of the frontiers will have as well. Hang on to the grapes. They were there first.</p>
 `,
 floor:`<p>Tokaji Aszú, Georgian amber wine and Cretan Vidiano are great story bottles. Know that "6 puttonyos" now simply means at least 150 g/L sugar.</p>`,
 analyst:`<p>Diploma topics: Tokaj's regulatory evolution as a quality strategy; the Teran case as an example of GI law versus grape names; Georgia's qvevri heritage in global marketing.</p>`,

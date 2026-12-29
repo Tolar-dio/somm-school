@@ -74,3 +74,7 @@ Fifty region lessons open with a small map: the regions the lesson covers, numbe
 ## Facts stated in more than one lesson
 
 An overview and its deep dives often state the same rule. `tools/shared_facts.json` lists 38 such facts with the agreed value, and `python3 tools/check_consistency.py` reports any lesson or quiz row that says something else (`-v` shows where each fact lives). Run it after editing a number; add a fact to the list when you find one repeated.
+
+## The reading side
+
+New visitors land on `#read`: the same lessons as stories, with nothing to pass. Titles, hooks and shelves are in `assets/js/data/stories.js`; the pages are built by `assets/js/read.js`, which folds tables, recaps and field notes and leaves out quizzes, terms and track notes. `S.mode` is `"read"`, `"study"` or null (null means study only if there is saved progress). A new lesson appears here only once it has a line in `stories.js`. Keep exam talk out of the bodies of listed lessons: put it in `floor` and `analyst`.

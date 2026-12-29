@@ -158,7 +158,7 @@ body:`
 </div>
 <ul><li><b>English Wine</b> and <b>Welsh Wine</b> are the PDOs; <b>English Regional Wine</b> is the PGI.</li>
 <li><b>Sussex</b> sparkling must be made by the traditional method and spend at least 15 months in bottle, 12 of them on the lees.</li>
-<li><b>"British wine"</b> is not English wine. It is made in Britain from imported grape concentrate and sits at the bottom of the market. Expect the distinction in an exam.</li></ul>
+<li><b>"British wine"</b> is not English wine. It is made in Britain from imported grape concentrate and sits at the bottom of the market. It's a distinction worth keeping.</li></ul>
 <p>By the 2025 count England and Wales had 4,841 hectares. In 2005 it was 793. Kent has 1,239 of them, West Sussex 671 and Essex 469. A third is Chardonnay and nearly as much is Pinot Noir, and altogether there are ninety-nine varieties, which gives some idea how much is still being tried.</p>
 <div class="fine"><p>By the numbers from the 2025 report: 1,104 vineyards and about 240 wineries, Chardonnay 33 percent and Pinot Noir 30, 9.1 million bottles sold in 2024. <b>Kent</b> is chalk along the North Downs and greensand below. <b>Sussex</b> has chalk on the South Downs, and the warmer greensand at their foot, which is where Nyetimber began. <b>Hampshire</b> is nearly all chalk, higher and cooler. <b>Essex</b> is London clay and the least rain. <b>Cornwall's</b> Camel Valley is on slate, and its Darnibole vineyard has had a PDO since 2017.</p></div>
 

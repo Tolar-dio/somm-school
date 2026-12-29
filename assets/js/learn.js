@@ -25,7 +25,7 @@ function viewProgress() {
       <div class="display">Train like a <em>sommelier.</em></div>
       <p class="lede" style="margin-top:18px">A complete sommelier program modeled on the Court of Master Sommeliers and WSET: ${L.length} lessons, ${QS.length} exam questions, ${WINES.length} classic wine profiles, timed mock exams at the real pass marks, and a tasting-night planner for your study group.</p>
       ${trackPicker()}
-      <div class="row">${nl ? `<a class="btn pri" href="#lesson-${nl}">Begin: ${esc(LBY[nl].title)}</a>` : ""}<a class="btn" href="#night">Plan a tasting night</a></div>
+      <div class="row">${nl ? `<a class="btn pri" href="#lesson-${nl}">Begin: ${esc(LBY[nl].title)}</a>` : ""}<a class="btn" href="#read">Just read the stories</a></div>
     </div>
   </section>`}
   <div class="stats"><div><div class="stat">${streak()}<small>Day streak</small></div></div><div><div class="stat">${S.xp.toLocaleString()}<small>Experience</small></div></div><div><div class="stat">${Object.keys(S.done).length}<small>Lessons passed</small></div></div><div><div class="stat">${due}<small>Cards due</small></div></div></div>

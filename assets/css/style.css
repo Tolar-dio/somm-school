@@ -398,3 +398,29 @@ div.ledrow{padding:11px 10px}
 /* Field notes: sub-areas, sizes and rules set small beside the story */
 .prose .fine{margin:18px 0 30px;padding:2px 0 2px 16px;border-left:2px solid var(--line2);font-size:14.5px;line-height:1.62;color:var(--ink2)}
 .prose .fine p{font-size:inherit;line-height:inherit;margin:0 0 10px}.prose .fine p:last-child{margin-bottom:0}
+
+/* ---------- the reading side ---------- */
+.readhome .hero{margin-bottom:34px}
+.studydoor{margin:18px 0 0;font-size:15px;color:var(--muted)}
+.studydoor button,.linkish{all:unset;cursor:pointer;color:var(--gold2);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;padding:10px 0}
+.studydoor button:focus-visible,.linkish:focus-visible{outline:1.5px solid var(--gold);outline-offset:3px}
+.tonight{display:block;margin:0 0 34px;padding:22px 24px 20px;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-top:2px solid var(--garnet);box-shadow:var(--shadow)}
+.tonight .eyebrow{display:block;margin-bottom:6px}
+.tonight b{display:block;font-family:var(--f-display);font-weight:500;font-size:clamp(27px,3.6vw,38px);line-height:1.1;letter-spacing:-.5px;text-wrap:balance}
+.story .sh,.tonight .sh{display:block;margin-top:8px;color:var(--ink2);font-size:16px;line-height:1.5;text-wrap:pretty}
+.tonight .sh{font-size:18px;max-width:60ch}
+.story .sm,.tonight .sm{display:block;margin-top:9px;color:var(--muted);font-size:13.5px}
+.shelf h2{margin:46px 0 4px}.shelf>p{margin:0 0 10px}
+.stories{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));column-gap:34px}
+.story{display:block;padding:17px 0 18px;border-top:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.story b{display:block;font-family:var(--f-display);font-weight:500;font-size:23px;line-height:1.2;letter-spacing:-.25px;text-wrap:balance}
+.story:hover b,.tonight:hover b{color:var(--garnet)}
+.storypage .prose{font-size:18px;line-height:1.75}
+.aside{margin:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.aside+.aside{margin-top:-19px}
+.aside>summary{cursor:pointer;list-style:none;padding:11px 26px 11px 0;min-height:44px;position:relative;font-family:var(--f-display);font-style:italic;font-size:17px;line-height:1.35;color:var(--gold2)}
+.aside>summary::-webkit-details-marker{display:none}
+.aside>summary::after{content:"+";position:absolute;right:4px;top:9px;font-style:normal;font-size:20px;color:var(--gold)}
+.aside[open]>summary::after{content:"\2212"}
+.prose .aside .fine{margin:0 0 16px;font-size:15.5px}.aside .glance{margin:0 0 16px;border:0;padding:4px 0 0;background:none}.aside .tw{margin-top:0}
+.studyfoot{margin:34px 0 0;padding-top:16px;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}

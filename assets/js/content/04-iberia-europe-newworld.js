@@ -156,7 +156,7 @@ body:`
 <p>Albariño has peach and citrus and salt; it has more flesh than Sauvignon Blanc and less perfume than Viognier. Verdejo could fool you into saying Sauvignon, until the fennel and the bitter almond. Godello could pass for Chardonnay. Old-fashioned white Rioja, aged for years in oak, isn't like anything else at all, nutty and sharp and a bit wild, and people who meet it for the first time usually guess Sherry, or very old white Burgundy.</p>
 <p>And Cava falls between Champagne and Prosecco. It has some of the bread and toast, from its time on the lees, but the fruit is warmer, the acid is lower, and there's that earthiness. The long-aged ones can get past almost anybody.</p>
 
-<h3>For the exam</h3>
+<h3>The facts, briefly</h3>
 <table class="t"><tr><th>Year</th><th>Event</th></tr>
 <tr><td>About 1100 BC</td><td>Phoenicians found Cádiz and plant vines</td></tr>
 <tr><td>1850s</td><td>Marqués de Murrieta and Marqués de Riscal bring Bordeaux methods to Rioja</td></tr>

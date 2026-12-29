@@ -11,6 +11,7 @@ const UNIT_CC = {
 const LESSON_CC = { sp1: ["fr", "es", "it", "gb", "de", "us", "au", "nz", "za"], fo2: ["fr", "pt", "es", "it", "au", "za", "hu", "gr", "cy"] };
 const ATLAS_MAX_CHIPS = 8;
 let atlasLoad = null;
+const onLesson = id => location.hash === "#lesson-" + id || location.hash === "#story-" + id;
 
 function atlasScope(l) { return LESSON_CC[l.id] || UNIT_CC[l.unit] || null; }
 function loadAtlas() {
@@ -63,7 +64,7 @@ function annotateLesson(id) {
   const l = LBY[id], ccs = l && atlasScope(l), prose = document.querySelector(".read .prose"), strip = document.getElementById("atlasstrip");
   if (!ccs || !prose) return;
   loadAtlas().then(() => {
-    if (location.hash !== "#lesson-" + id || prose.dataset.atlas) return;  // the reader has moved on, or already done
+    if (!onLesson(id) || prose.dataset.atlas) return;  // the reader has moved on, or already done
     prose.dataset.atlas = "1";
     const m = atlasMatcher(ccs); if (!m) return;
     const places = linkPlaces(prose, m);
@@ -86,7 +87,7 @@ function showLessonMaps(id) {
   const keys = LESSON_MAPS[id], box = document.getElementById("lmaps");
   if (!keys || !box) return;
   Promise.all(keys.map(loadMap)).then(() => {
-    if (location.hash !== "#lesson-" + id) return;
+    if (!onLesson(id)) return;
     box.innerHTML = keys.map(k => { const m = MAPDATA[k];
       return `<figure class="lmap">${m.svg}<figcaption><span class="eyebrow">${esc(m.t)}</span><ol>${m.legend.map(([n, rid]) =>
         `<li><a href="${ATLAS_URL}${rid}" target="_blank" rel="noopener">${esc(n)}</a></li>`).join("")}</ol></figcaption></figure>`; }).join("");

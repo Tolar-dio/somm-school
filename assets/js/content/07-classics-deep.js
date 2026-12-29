@@ -405,7 +405,7 @@ body:`
 <p>None of that was quaint. Each was an answer to something, cold or damp or a bad flowering, that people had to deal with before there were pumps and refrigerators. As it gets harder to farm, they're looking interesting again.</p>
 
 <h3>Why some places stay small</h3>
-<p>Mostly for one of three reasons, and if an examiner asks, one of these will do. Somebody shut them out, as Bordeaux did with its <b>police des vins</b> until 1776. Or phylloxera came, and there was no money to plant again, and they put in hybrids or beets. Cahors had both, and then the frost of 1956 on top, and had to wait for its appellation until 1971. Or people just left, after the wars, for places with wages, and those who stayed sold to a cooperative that sold in bulk.</p>
+<p>Mostly for one of three reasons. Somebody shut them out, as Bordeaux did with its <b>police des vins</b> until 1776. Or phylloxera came, and there was no money to plant again, and they put in hybrids or beets. Cahors had both, and then the frost of 1956 on top, and had to wait for its appellation until 1971. Or people just left, after the wars, for places with wages, and those who stayed sold to a cooperative that sold in bulk.</p>
 <p>And when they come back, it's nearly always the same way. First there's one obstinate person who shows what the old grape can do. Then the neighbors get together and write some rules. Then there's a stroke of luck, like Argentina. (Cahors is the firmer wine, by the way, and earthier, with more tannin than anything from Mendoza.) If you're buying, get there during the first stage.</p>
 
 <h3>The edges, going and coming</h3>

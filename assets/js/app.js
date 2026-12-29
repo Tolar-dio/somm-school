@@ -3,21 +3,21 @@ const NAV = [["progress", "Progress"], ["curriculum", "Curriculum"], ["seminars"
 let EX = null, postHooks = [];
 function postRender() { const hs = postHooks; postHooks = []; hs.forEach(f => f()); }
 function route() {
-  const h = decodeURIComponent((location.hash || "#progress").slice(1));
+  const h = decodeURIComponent((location.hash || "").slice(1)) || homeView();
   const base = h.startsWith("host/") ? "host" : h.startsWith("apps") ? "apps" : h.split("-")[0];
-  const cur = base === "lesson" ? "curriculum" : base === "seminar" ? "seminars" : base === "exam" ? "exams" : NAV.some(n => n[0] === base) ? base : "progress";
+  const cur = base === "story" || (!studying() && base === "lesson") ? "read" : base === "lesson" ? "curriculum" : base === "seminar" ? "seminars" : base === "exam" ? "exams" : NAV.some(n => n[0] === base) || base === "read" ? base : homeView();
   document.querySelectorAll(".nav a").forEach(a => { const on = a.dataset.v === cur; a.classList.toggle("on", on); if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
   const nav = $(".nav"), act = $(".nav a.on"); if (nav && act && nav.scrollWidth > nav.clientWidth) nav.scrollLeft = act.offsetLeft - nav.offsetLeft - (nav.clientWidth - act.offsetWidth) / 2;
   // A finished paper is cleared when you walk away; an unfinished one keeps its clock running and follows you as a bar.
   if (EX && EX.done && base !== "exam") { stopTimer(); EX = null; }
   window.onscroll = null;
   const m = $("#main");
-  const views = { lesson: () => viewLesson(h.slice(7)), seminars: viewSeminars, seminar: () => viewSeminar(h.slice(8)), curriculum: viewCurriculum, lab: viewLab, night: viewNight, floor: viewFloor, drills: viewDrills, cards: viewCards, exams: viewExams, library: viewLibrary, apps: viewApps, host: () => viewHost((location.hash || "").slice(6)) };
+  const views = { read: viewRead, story: () => viewStory(h.slice(6)), progress: viewProgress, lesson: () => viewLesson(h.slice(7)), seminars: viewSeminars, seminar: () => viewSeminar(h.slice(8)), curriculum: viewCurriculum, lab: viewLab, night: viewNight, floor: viewFloor, drills: viewDrills, cards: viewCards, exams: viewExams, library: viewLibrary, apps: viewApps, host: () => viewHost((location.hash || "").slice(6)) };
   const running = EX && !EX.done && base !== "exam" && base !== "host";
   m.innerHTML = (running ? `<div class="exbar"><span><b>Paper in progress:</b> ${esc(EX.name)}</span>${EX.endAt ? `<span class="timer" id="timer">--:--</span>` : ""}<span class="row" style="gap:6px"><a class="btn sm pri" href="#exam">Return to the paper</a><button class="btn sm" data-act="exabandon">Abandon</button></span></div>` : "")
-    + (base === "exam" && EX ? viewExam() : (views[base] || viewProgress)()) + (base === "host" ? "" : colophon());
+    + (base === "exam" && EX ? viewExam() : (views[base] || views[homeView()])()) + (base === "host" ? "" : colophon());
   document.body.classList.toggle("hosting", base === "host");
-  const lt = base === "lesson" && LBY[h.slice(7)] ? LBY[h.slice(7)].title : base === "seminar" && SBY[h.slice(8)] ? SBY[h.slice(8)].q : base === "exam" && EX ? EX.name : (NAV.find(n => n[0] === cur) || [])[1];
+  const lt = base === "story" && STBY[h.slice(6)] ? STBY[h.slice(6)].title : base === "lesson" && LBY[h.slice(7)] ? LBY[h.slice(7)].title : base === "seminar" && SBY[h.slice(8)] ? SBY[h.slice(8)].q : base === "exam" && EX ? EX.name : (navItems().concat(NAV).find(n => n[0] === cur) || [])[1];
   document.title = (lt ? lt + " · " : "") + "Vitis Mundi Academy";
   if (EX && !EX.done && EX.endAt) { if (!TIMER) startTimer(); else tick(); }
   postRender();
@@ -28,7 +28,7 @@ window.addEventListener("hashchange", () => { route(); if (!(location.hash || ""
 
 // True only while the student is looking at the paper: Lab and Floor drills must never write into a paper left running.
 const onExam = () => !!EX && (location.hash || "").startsWith("#exam");
-function colophon() { const dark = document.documentElement.dataset.theme === "dark"; return `<footer class="colophon"><div class="row" style="gap:8px"><button class="btn sm" data-act="theme">${dark ? "Switch to paper" : "Switch to night study"}</button><button class="btn sm" data-act="backup">Back up progress</button><button class="btn sm" data-act="restore">Restore</button><button class="btn sm ghost" data-act="reset">Erase progress</button></div><p>Progress lives in this browser. Back it up to move devices. The Floor track models the Court of Master Sommeliers; the Analyst track models WSET and the Master of Wine. Independent and unaffiliated.</p></footer>`; }
+function colophon() { const dark = document.documentElement.dataset.theme === "dark"; if (!studying()) return `<footer class="colophon"><div class="row" style="gap:8px"><button class="btn sm" data-act="theme">${dark ? "Day" : "Night"} mode</button><button class="btn sm" data-act="mode" data-arg="study">The study side</button></div><p>What you've read is remembered in this browser and nowhere else.</p></footer>`; return `<footer class="colophon"><div class="row" style="gap:8px"><button class="btn sm" data-act="theme">${dark ? "Switch to paper" : "Switch to night study"}</button><button class="btn sm" data-act="backup">Back up progress</button><button class="btn sm" data-act="restore">Restore</button><button class="btn sm ghost" data-act="reset">Erase progress</button></div><p>Progress lives in this browser. Back it up to move devices. The Floor track models the Court of Master Sommeliers; the Analyst track models WSET and the Master of Wine. Independent and unaffiliated.</p></footer>`; }
 function seqTarget(el) { if (onExam() && EX.prac) { const box = el.closest("[data-seqi]"); return EX.prac.seqs[+box.dataset.seqi]; } return FL.seq; }
 let LABT = null;
 function fmt(ms) { return `${String(Math.floor(ms / 6e4)).padStart(2, "0")}:${String(Math.floor(ms % 6e4 / 1000)).padStart(2, "0")}`; }
@@ -41,6 +41,10 @@ function smsLink() {
 }
 
 const ACT = {
+  mode(el) { S.mode = el.dataset.arg; save(); rail(); go(S.mode === "study" ? "progress" : "read"); window.scrollTo(0, 0); },
+  readby(el) { READBY = el.dataset.arg; rerender(); },
+  resume(el) { RESUME = el.dataset.arg; go("story-" + el.dataset.arg); },
+  surprise() { const rd = readOf(), pool = STORIES.filter(s => !rd[s.id]), s = pick(pool.length ? pool : STORIES); go("story-" + s.id); },
   track(el) { S.track = el.dataset.arg; save(); rerender(); },
   lqpick(el) { const [q, o] = el.dataset.arg.split(":").map(Number); LQ.items[q].pick = o; $("#lq").innerHTML = renderLQ(); },
   lqcheck() { LQ.checked = true; LQ.items.forEach((x, i) => markQ(LQ.id + "-" + i, x.opts[x.pick] === x.q[2])); const sc = Math.round(100 * LQ.items.filter(x => x.opts[x.pick] === x.q[2]).length / LQ.items.length); S.quiz[LQ.id] = Math.max(S.quiz[LQ.id] ?? 0, sc); if (sc >= PASS_LESSON && !S.done[LQ.id]) { S.done[LQ.id] = today(); addXP(50); toast("Lesson passed · +50 XP"); } else { touchDay(); save(); } $("#lq").innerHTML = renderLQ(); },
@@ -119,7 +123,7 @@ const ACT = {
   exkeep() { EX.confirm = false; const i = EX.items.findIndex(x => x.pick === null); if (i >= 0) EX.idx = i; rerender(); },
   exabandon() { stopTimer(); EX = null; toast("Paper abandoned. Nothing was recorded."); rerender(); },
   lsclear() { const i = $("[data-lsearch]"); if (i) { i.value = ""; $("#lsr").innerHTML = ""; i.focus(); } },
-  reset() { if (!ACT.reset.armed) { ACT.reset.armed = true; toast("Tap again within 4 seconds to erase all progress"); setTimeout(() => ACT.reset.armed = false, 4000); return; } ACT.reset.armed = false; S = FRESH(); save(); toast("Progress erased"); go("progress"); },
+  reset() { if (!ACT.reset.armed) { ACT.reset.armed = true; toast("Tap again within 4 seconds to erase all progress"); setTimeout(() => ACT.reset.armed = false, 4000); return; } ACT.reset.armed = false; S = FRESH(); save(); toast("Progress erased"); rail(); go(homeView()); },
   ppick(el) { const [q, o] = el.dataset.arg.split(":").map(Number); EX.prac.pair[q].pick = o; rerender(); },
   samark() { let got = 0, max = 0; EX.sa.forEach(x => x.marks.forEach(p => p.forEach(m => { max++; if (m) got++; }))); const pc = Math.round(100 * got / max); if (EX.sem) { const st = semState(EX.sem); S.sem[EX.sem] = Object.assign({}, st, { paper: Math.max(st.paper ?? 0, pc) }); } record(pc); route(); window.scrollTo(0, 0); },
   erub(el) { const [i, n] = el.dataset.arg.split(":").map(Number); EX.essay.scores[i] = n; rerender(); },
@@ -177,10 +181,10 @@ document.addEventListener("click", e => {
 });
 function rail() {
   const theme = document.documentElement.dataset.theme === "dark" ? "dark" : "light";
-  $("#rail").innerHTML = `<a class="toatlas" href="${atlasHome()}" aria-label="Back to the atlas"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg><span><i>Back to the </i>Atlas</span></a><a class="brand" href="#progress">${MARK}<span><b>Vitis Mundi<br>Academy</b><i>a school for sommeliers</i></span></a>
-  <input type="file" id="restorefile" accept="application/json" hidden><nav class="nav" aria-label="Academy sections">${NAV.map(([k, n], i) => `<a href="#${k}" data-v="${k}"><span class="k">${String(i + 1).padStart(2, "0")}</span>${n}</a>`).join("")}</nav>
-  <div class="railfoot"><button data-act="theme">${theme === "dark" ? "Switch to paper" : "Switch to night study"}</button><div class="row" style="gap:6px"><button data-act="backup">Back up progress</button><button data-act="restore">Restore</button><button data-act="reset" title="Erase all progress in this browser">Erase</button></div>
-  <div>Progress lives in this browser. Back it up to move devices.</div><div>Floor track models the Court of Master Sommeliers; Analyst track models WSET and the MW. Independent and unaffiliated.</div></div>`;
+  $("#rail").innerHTML = `<a class="toatlas" href="${atlasHome()}" aria-label="Back to the atlas"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg><span><i>Back to the </i>Atlas</span></a><a class="brand" href="#${homeView()}">${MARK}<span><b>Vitis Mundi<br>Academy</b><i>${studying() ? "a school for sommeliers" : "stories, and a school"}</i></span></a>
+  <input type="file" id="restorefile" accept="application/json" hidden><nav class="nav" aria-label="Academy sections">${navItems().map(([k, n], i) => `<a href="#${k}" data-v="${k}"><span class="k">${String(i + 1).padStart(2, "0")}</span>${n}</a>`).join("")}${studying() ? "" : `<a href="#progress" data-act="mode" data-arg="study" data-v="study"><span class="k">→</span>Study</a>`}</nav>
+  ${studying() ? `<div class="railfoot"><button data-act="theme">${theme === "dark" ? "Switch to paper" : "Switch to night study"}</button><div class="row" style="gap:6px"><button data-act="backup">Back up progress</button><button data-act="restore">Restore</button><button data-act="reset" title="Erase all progress in this browser">Erase</button></div>
+  <div>Progress lives in this browser. Back it up to move devices.</div><div>Floor track models the Court of Master Sommeliers; Analyst track models WSET and the MW. Independent and unaffiliated.</div></div>` : `<div class="railfoot"><button data-act="theme">${theme === "dark" ? "Day" : "Night"} mode</button><div>What you've read is remembered in this browser and nowhere else.</div></div>`}`;
   route();
 }
 try { const th = localStorage.getItem("tv-theme"); if (th) { document.documentElement.dataset.theme = th; const mc = document.querySelector('meta[name="theme-color"]'); if (mc && th === "dark") mc.content = "#12151D"; } } catch (e) {}
