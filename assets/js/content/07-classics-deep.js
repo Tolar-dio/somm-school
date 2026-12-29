@@ -461,116 +461,86 @@ quiz:[
 L.push({id:"r7b", unit:"R2", title:"The Italian DOCG Map", mins:18,
 summary:"The DOCG list by region, what the grade guarantees and does not, how a wine is promoted, why the map is uneven, and why some of the best wines stay outside it.",
 body:` 
-<p>Seventy-nine names. There's no way round it: sooner or later somebody will ask you for them, and the table below is where they live. Learn them by region, each with its grape, and don't try to do it in an evening. Italy has around 79 DOCGs and the list changes, so check the count before you sit anything. Certified and Level 3 won't want every obscure one. Advanced, the Diploma and the Italian Wine Scholar expect most.</p>
-<p>Then keep reading, because the list on its own is misleading. It looks like a medal table, with the finest wines of Italy at the top. Several of the finest wines of Italy aren't on it at all, and some that are owe their place to persistence. Once you know how a wine gets on, and why others never tried, the names have something to hang from.</p>
-<table class="t"><tr><th>Region</th><th>Key DOCGs (grape)</th></tr>
-<tr><td>Piedmont</td><td>Barolo, Barbaresco, Roero, Gattinara, Ghemme (Nebbiolo); Barbera d'Asti, Nizza, Barbera del Monferrato Superiore (Barbera); Dogliani, Diano d'Alba, Ovada (Dolcetto); Gavi (Cortese); Asti and Moscato d'Asti (Moscato Bianco); Brachetto d'Acqui; Erbaluce di Caluso; Alta Langa (traditional-method sparkling); Ruchè di Castagnole Monferrato</td></tr>
-<tr><td>Lombardy</td><td>Franciacorta (traditional method); Oltrepò Pavese Metodo Classico; Valtellina Superiore and Sforzato di Valtellina (Nebbiolo/Chiavennasca); Moscato di Scanzo</td></tr>
-<tr><td>Veneto</td><td>Amarone and Recioto della Valpolicella (Corvina); Soave Superiore and Recioto di Soave (Garganega); Conegliano Valdobbiadene Prosecco and Asolo Prosecco (Glera); Bardolino Superiore; Piave Malanotte (Raboso); Lison (Friulano, shared with Friuli)</td></tr>
-<tr><td>Friuli-Venezia Giulia</td><td>Ramandolo (Verduzzo, sweet); Colli Orientali del Friuli Picolit (sweet); Rosazzo (white blend)</td></tr>
-<tr><td>Emilia-Romagna</td><td>Albana di Romagna (Italy's first white DOCG, 1987); Colli Bolognesi Pignoletto</td></tr>
-<tr><td>Tuscany</td><td>Brunello di Montalcino, Chianti, Chianti Classico, Vino Nobile di Montepulciano, Carmignano, Morellino di Scansano, Montecucco Sangiovese (Sangiovese); Vernaccia di San Gimignano (white); Elba Aleatico Passito; Suvereto. Note: <b>Bolgheri is a DOC, not DOCG</b>.</td></tr>
-<tr><td>Marche</td><td>Castelli di Jesi Verdicchio Riserva and Verdicchio di Matelica Riserva; Conero (Montepulciano); Offida; Vernaccia di Serrapetrona (sparkling red)</td></tr>
-<tr><td>Umbria</td><td>Montefalco Sagrantino; Torgiano Rosso Riserva</td></tr>
-<tr><td>Lazio</td><td>Cesanese del Piglio; Frascati Superiore; Cannellino di Frascati (sweet)</td></tr>
-<tr><td>Abruzzo</td><td>Montepulciano d'Abruzzo Colline Teramane; Tullum</td></tr>
-<tr><td>Campania</td><td>Taurasi and Aglianico del Taburno (Aglianico); Fiano di Avellino; Greco di Tufo</td></tr>
-<tr><td>Basilicata</td><td>Aglianico del Vulture Superiore</td></tr>
-<tr><td>Puglia</td><td>Primitivo di Manduria Dolce Naturale (the dry Primitivo di Manduria is DOC); Castel del Monte Nero di Troia Riserva, Rosso Riserva, Bombino Nero</td></tr>
-<tr><td>Calabria</td><td>Cirò Classico (among the newest)</td></tr>
-<tr><td>Sicily</td><td>Cerasuolo di Vittoria (Nero d'Avola + Frappato), the island's only DOCG</td></tr>
-<tr><td>Sardinia</td><td>Vermentino di Gallura</td></tr></table>
+<p>Seventy-nine names. There's no way round it: sooner or later somebody will ask you for them, and the table below is where they live. All of them are in it, with the grape. Don't try to do it in an evening. Certified and Level 3 won't want the obscure ones. Advanced, the Diploma and the Italian Wine Scholar expect most.</p>
+<p>It looks like a medal table, and it isn't one. Several of the finest wines in Italy aren't on it at all, and some that are owe their place to persistence. After the table there's how a wine gets on, and why others never tried, so that the names have something to hang from.</p>
 
-<h3>What the grade guarantees</h3>
-<p>DOCG stands for <em>denominazione di origine controllata e garantita</em>, and the last word is the difference. A DOC controls where a wine comes from, which grapes it is made of, how much may be harvested and how long it must be aged. A DOCG adds a guarantee by the state. Every batch must be analyzed in a laboratory and tasted by an official panel before it is bottled, the wine must be bottled within the zone, and each bottle carries a numbered paper strip over the cork, issued by the government printing office in a quantity that matches the declared volume. The strip makes it possible to trace a bottle and impossible, in principle, to sell more wine than was made.</p>
-<p>What the grade does not guarantee is that the wine is among the best in Italy. It certifies that rules were followed, and the rules are written by the producers of each zone and vary greatly in ambition. Some DOCGs set yields low and aging long. Others permit yields that no serious grower would use. The tasting panels reject wine that is faulty and seldom wine that is merely dull. For this reason the grade is best read as a statement about a zone's history and political organization as much as about its quality.</p>
+<h3>All seventy-nine</h3>
+<table class="t"><tr><th>Region</th><th>DOCGs (grape)</th></tr>
+<tr><td>Piedmont, 19</td><td><b>Nebbiolo:</b> Barolo, Barbaresco, Gattinara, Ghemme, Roero (with a white, Roero Arneis), Terre Alfieri (also Arneis). <b>Barbera:</b> Barbera d'Asti, Nizza, Barbera del Monferrato Superiore. <b>Dolcetto:</b> Dogliani, Dolcetto di Diano d'Alba, Dolcetto di Ovada Superiore. <b>Moscato Bianco:</b> Asti (with Moscato d'Asti), Canelli. <b>The rest:</b> Gavi (Cortese), Erbaluce di Caluso, Brachetto d'Acqui, Ruchè di Castagnole Monferrato, Alta Langa (traditional-method sparkling, Pinot Nero and Chardonnay)</td></tr>
+<tr><td>Lombardy, 5</td><td>Franciacorta and Oltrepò Pavese Metodo Classico (traditional-method sparkling); Valtellina Superiore and Sforzato di Valtellina (Nebbiolo, called Chiavennasca); Moscato di Scanzo (sweet red)</td></tr>
+<tr><td>Veneto, 14</td><td><b>Corvina:</b> Amarone della Valpolicella, Recioto della Valpolicella, Bardolino Superiore. <b>Garganega:</b> Soave Superiore, Recioto di Soave, Recioto di Gambellara. <b>Glera:</b> Conegliano Valdobbiadene Prosecco, Asolo Prosecco. <b>Raboso:</b> Piave Malanotte, Bagnoli Friularo. <b>The rest:</b> Colli Euganei Fior d'Arancio (Moscato Giallo), Colli di Conegliano (blends, dry and sweet), Montello (Bordeaux blend), Lison (Friulano, shared with Friuli)</td></tr>
+<tr><td>Friuli-Venezia Giulia, 3</td><td>Ramandolo (Verduzzo, sweet); Colli Orientali del Friuli Picolit (sweet); Rosazzo (white blend led by Friulano). Lison crosses the border and is counted with the Veneto</td></tr>
+<tr><td>Emilia-Romagna, 2</td><td>Romagna Albana (Italy's first white DOCG, 1987); Colli Bolognesi Pignoletto</td></tr>
+<tr><td>Tuscany, 11</td><td><b>Sangiovese:</b> Brunello di Montalcino, Vino Nobile di Montepulciano, Chianti, Chianti Classico, Carmignano (with Cabernet), Morellino di Scansano, Montecucco Sangiovese. <b>The rest:</b> Vernaccia di San Gimignano (white), Suvereto and Val di Cornia Rosso (the coast, Bordeaux grapes and Sangiovese), Elba Aleatico Passito (sweet red). <b>Bolgheri is a DOC, not DOCG.</b></td></tr>
+<tr><td>Marche, 5</td><td>Castelli di Jesi Verdicchio Riserva; Verdicchio di Matelica Riserva; Conero (Montepulciano); Offida (Pecorino, Passerina, and a Montepulciano red); Vernaccia di Serrapetrona (sparkling red)</td></tr>
+<tr><td>Umbria, 2</td><td>Montefalco Sagrantino; Torgiano Rosso Riserva (Sangiovese)</td></tr>
+<tr><td>Lazio, 3</td><td>Cesanese del Piglio; Frascati Superiore; Cannellino di Frascati (sweet)</td></tr>
+<tr><td>Abruzzo, 3</td><td>Colline Teramane Montepulciano d'Abruzzo; Tullum, or Terre Tollesi; Casauria (Montepulciano, November 2025, the newest)</td></tr>
+<tr><td>Campania, 4</td><td>Taurasi and Aglianico del Taburno (Aglianico); Fiano di Avellino; Greco di Tufo</td></tr>
+<tr><td>Basilicata, 1</td><td>Aglianico del Vulture Superiore</td></tr>
+<tr><td>Puglia, 4</td><td>Primitivo di Manduria Dolce Naturale (sweet; the dry one is DOC); Castel del Monte Nero di Troia Riserva; Castel del Monte Rosso Riserva; Castel del Monte Bombino Nero (rosé)</td></tr>
+<tr><td>Calabria, 1</td><td>Cirò Classico (Gaglioppo, 2025)</td></tr>
+<tr><td>Sicily, 1</td><td>Cerasuolo di Vittoria (Nero d'Avola and Frappato)</td></tr>
+<tr><td>Sardinia, 1</td><td>Vermentino di Gallura</td></tr>
+<tr><td>None</td><td>Valle d'Aosta, Liguria, Trentino-Alto Adige, Molise</td></tr></table>
 
-<h3>How a wine is promoted</h3>
-<p>The law sets a path. A wine must have been a DOC for at least seven years, and its producers must show that it has acquired a particular reputation and commercial value, in Italy and abroad. The application is made by the consortium of producers, examined by the region and by a national committee in Rome, and confirmed by ministerial decree and by registration with the European Union. In practice the decisive factors are the unity of the producers and the support of the regional government, since a divided zone cannot agree on the stricter rules that promotion requires.</p>
-<p>The first four, in 1980, were the obvious ones: Brunello, Vino Nobile, Barolo and Barbaresco, wines with a long record and a clear identity. Chianti followed in 1984, and with it the first controversy, because the grade was given to the whole of the enlarged Chianti and so to a great deal of ordinary wine. The first white, Albana di Romagna in 1987, was more controversial still: a wine of modest reputation, promoted, it was widely said, because its region had the political weight to obtain it. Since then the list has grown steadily, from about a dozen in 1990 to more than seventy today.</p>
+<h3>What the pink strip is for</h3>
+<p>The last letter stands for <em>garantita</em>. A DOC says where the wine comes from, what it's made of, how much you may pick and how long you must keep it. With a DOCG the state comes and looks. Every batch is analyzed and then tasted by a panel before it can be bottled, and round the neck of each bottle goes a numbered paper strip, the <b>fascetta</b>, pink for reds and green for whites, printed by the government like banknotes, and handed out by the count. You can't sell more wine than you made.</p>
+<p>It doesn't say that the wine's any good. The panel sends back what's faulty, and very seldom what's dull. And the rules it's judged by are written by the growers of the place, some of whom were hard on themselves and some of whom weren't.</p>
 
-<h3>Why the map is uneven</h3>
-<p>Piedmont has nineteen DOCGs, the Veneto fourteen and Tuscany eleven, while four regions have none. The imbalance reflects how each region chose to use the system. Piedmont is a region of many small, distinct hill zones, each with its own grape and its own consortium, and it has no IGT category at all: every wine must be a DOC or a DOCG, so promotion is the only way up. The Veneto and Tuscany have large, well-organized consortia and wines with international markets. At the other extreme, Trentino-Alto Adige has no DOCG because it has never wanted one. Its producers use a single provincial DOC with the grape variety on the label, in the German manner, and consider that their reputation rests on the cooperative or estate name. Liguria, Valle d'Aosta and Molise are simply too small.</p>
-<p>A second pattern is the DOCG created for one tier of an existing wine. Soave, Bardolino, Valtellina and Aglianico del Vulture each kept a large DOC for the bulk of production and obtained a DOCG for a Superiore or Riserva version with lower yields and longer aging. The device lets a zone hold the top grade without imposing strict rules on everyone, and it explains why a famous name may be DOC on one label and DOCG on another. Verdicchio, Primitivo di Manduria and Castel del Monte did the same.</p>
-
-<h3>Patterns that make it stick</h3>
-<ul><li>Piedmont, Veneto and Tuscany hold the most DOCGs; Piedmont leads.</li>
-<li>Several DOCGs exist only for <b>Superiore</b> or <b>Riserva</b> versions of a DOC (Verdicchio Riserva, Aglianico del Vulture Superiore, Soave Superiore).</li>
-<li>Sweet-wine DOCGs cluster in the northeast (Recioto, Ramandolo, Picolit).</li>
-<li>Trentino-Alto Adige, Valle d'Aosta, Liguria and Molise have no DOCG.</li></ul>
-
-
-<h3>Watch for name traps</h3>
-<p>Montepulciano d'Abruzzo (grape) vs Vino Nobile di Montepulciano (town, Sangiovese). Vernaccia di San Gimignano (white) vs Vernaccia di Serrapetrona (sparkling red). Moscato d'Asti (frizzante, about 5%) vs Asti (spumante, higher pressure, about 7-9.5%).</p>
-
-
-<p>The name traps are not accidents. Italian wines are named in three different ways, and the confusion arises where the systems collide. Some are named for a place alone, as Barolo and Chianti are. Some are named for a grape and a place, as Barbera d'Asti and Montepulciano d'Abruzzo are. And a few are named for a style or a legend, as Vino Nobile and Cerasuolo are. Montepulciano is both a Tuscan town and an unrelated grape of the Adriatic. Vernaccia is a name given in the Middle Ages to several unrelated local grapes, from a Latin word meaning native, which is why a Tuscan white, a sparkling red of the Marche and a Sardinian wine aged under yeast share it. Cerasuolo means cherry-colored and was applied independently to a rosé in Abruzzo and a red in Sicily. Knowing how the name was formed is usually enough to resolve it. A few others must simply be learned:</p>
-<ul><li><b>Cerasuolo d'Abruzzo</b> is a deep cherry-colored rosé from Montepulciano, and a DOC. <b>Cerasuolo di Vittoria</b> is a red DOCG from Sicily.</li>
-<li><b>Roero</b> DOCG covers Nebbiolo reds and the white <b>Roero Arneis</b>.</li>
-<li><b>Chianti</b> and <b>Chianti Classico</b> are two separate DOCGs with different rules.</li>
-<li><b>Amarone</b> and <b>Recioto</b> are DOCG; <b>Ripasso</b>, made on their skins, is DOC.</li>
-<li><b>Brachetto d'Acqui</b> is sweet, red and sparkling. <b>Gavi</b> is white, from Cortese.</li></ul>
-
-<h3>How the ladder was built, and the law behind it</h3>
+<h3>How you get on the list</h3>
+<p>You must have been a DOC for at least seven years, and be able to show that you've got a name for yourself. The consortium applies; the region looks at it, and then a committee in Rome, and then Brussels. What it takes in practice is for all the growers in a place to agree on something, and that's why some very good places have never managed it.</p>
+<p>The first, in 1980, were the ones nobody could quarrel with, Brunello, Vino Nobile, Barolo and Barbaresco. Then in 1984 Chianti got it, the whole of it, down to the last flask. And in 1987 the first white wine to be so honored in the land of Soave, Verdicchio and Fiano was the Albana of Romagna. People laughed out loud. It was said that the region had friends in Rome.</p>
 <table class="t"><tr><th>Year</th><th>Step</th></tr>
-<tr><td>1963</td><td>The first national law creates DOC</td></tr>
-<tr><td>1980</td><td>The first DOCGs: Brunello di Montalcino, Vino Nobile di Montepulciano, Barolo and Barbaresco</td></tr>
-<tr><td>1984</td><td>Chianti follows</td></tr>
-<tr><td>1992</td><td>The Goria law adds IGT below DOC and lets labels name a single vineyard (vigna)</td></tr>
-<tr><td>2008</td><td>EU reform: DOCG and DOC both count as PDO; IGT counts as PGI</td></tr></table>
-<ul><li>A wine must usually have been a DOC for years before it can be promoted.</li>
-<li>Every DOCG wine is analyzed and tasted by a panel before bottling.</li>
-<li>Each bottle carries a numbered neck strip, the <b>fascetta</b>: pink for red wine, green for white.</li></ul>
-<p>The dates in the table mark four different ideas about what a wine law is for. The law of 1963 was a record: it wrote down existing practice in order to protect names from misuse, and in doing so it fixed in law the high yields and weak blends of the period. The DOCG, introduced in the same law and first applied in 1980, added enforcement. The law of 1992, named for the minister Giovanni Goria, was a response to the wines that had left the system. It created the IGT tier so that they could be labeled with a region and a vintage, allowed appellations to recognize subzones, villages and single vineyards, and set out the idea of a pyramid in which smaller areas carry stricter rules. The European reform of 2008 folded the Italian grades into the Union's two categories, protected designation of origin and protected geographical indication, and moved the final authority over the rules to Brussels, though the Italian terms remain on labels.</p>
-<p>The trend since then has been toward place. Barolo and Barbaresco mapped their vineyards. Chianti Classico defined village districts and restricted its top tier to native grapes. Soave, Etna, Vino Nobile, Bardolino, Abruzzo and Cirò have each introduced named subzones. The newest DOCGs follow the same logic: they are carved out of larger appellations to isolate a district with a claim to distinction, as Nizza was from Barbera d'Asti and Canelli from Asti. Italy is moving, a century after France, from appellations defined by recipe toward appellations defined by geography.</p>
+<tr><td>1963</td><td>The first national wine law creates DOC, and DOCG on paper</td></tr>
+<tr><td>1980</td><td>The first DOCGs: Brunello di Montalcino, Vino Nobile di Montepulciano, Barolo, Barbaresco</td></tr>
+<tr><td>1984</td><td>Chianti</td></tr>
+<tr><td>1987</td><td>Albana di Romagna, the first white</td></tr>
+<tr><td>1992</td><td>The Goria law puts IGT underneath DOC, to bring the Super Tuscans back indoors, and lets a label name a single vineyard (vigna)</td></tr>
+<tr><td>2008</td><td>European reform: DOCG and DOC both count as PDO, and IGT as PGI</td></tr></table>
 
-<h3>Label words inside a DOCG</h3>
+<h3>Why Piedmont has nineteen and the Alto Adige none</h3>
+<p>Piedmont is all separate hills, each with its own grape and its own idea of itself. It has no IGT either, so there's nowhere to go but up. The Alto Adige has never asked. They put the grape on the label, as the Austrians do, and the name of the cellar, and they reckon that's enough. Liguria, the Valle d'Aosta and Molise are just small. The south has some of the best vineyards in the country and just a dozen names between six regions, and that tells you more about consortia than about wine.</p>
+<p>And there's a trick you'll want to know, because it explains half the oddities. A place with a big name and a lot of ordinary wine keeps the DOC for that, and gets a DOCG for the top slice. So it's <b>Soave</b> DOC and Soave <em>Superiore</em> DOCG, and the same with Bardolino, Valtellina, Vulture, Castel del Monte, and Verdicchio with its Riservas. Primitivo di Manduria did it with the sweet one.</p>
+
+<h3>The ones that aren't there</h3>
+<p>All these are only DOC: <b>Bolgheri</b> and Bolgheri Sassicaia, Etna, Valpolicella and <b>Ripasso</b>, plain Soave, the big Prosecco, every Lambrusco, Montepulciano d'Abruzzo, Langhe Nebbiolo, Barbera d'Alba, Trento, and dry Primitivo di Manduria. Tignanello is an IGT.</p>
+<p>Some of them couldn't be bothered. A bottle of Bolgheri costs more than most DOCGs already, and what would a strip of paper do for it? Some are too big; you can't taste six hundred million bottles of Prosecco. And some walked out on principle years ago, and the principle has been conceded, and they've stayed out. Etna is the one that's changed its mind. It asked in 2023, and it's waiting.</p>
+
+<h3>Names that trip people up</h3>
+<p>Italian wines are called after a place, like Barolo, or a grape and a place, like Barbera d'Asti, or something that somebody once said about them, like Vino Nobile. When two of those systems run into each other, you get this:</p>
+<ul><li><b>Montepulciano</b> is a town in Tuscany that grows Sangiovese. It's also a grape on the other coast that has nothing to do with it.</li>
+<li><b>Vernaccia</b> just meant the local one. So there's a white at San Gimignano, a sparkling red at Serrapetrona in the Marche, and a wine like sherry at Oristano in Sardinia, and none of them is related.</li>
+<li><b>Cerasuolo</b> means cherry-colored. <b>Cerasuolo d'Abruzzo</b> is a dark rosé, and a DOC. <b>Cerasuolo di Vittoria</b> is a red, and a DOCG.</li>
+<li><b>Chianti</b> and <b>Chianti Classico</b> are two DOCGs with two sets of rules and two consortia that don't get on.</li>
+<li><b>Amarone</b> and <b>Recioto</b> are DOCG, and <b>Ripasso</b>, made on their skins, is DOC.</li>
+<li><b>Moscato d'Asti</b> has a prickle and about 5 percent. <b>Asti</b> is properly sparkling, at 7 to 9.5.</li>
+<li><b>Brachetto d'Acqui</b> is sweet, red and sparkling. <b>Friularo</b> isn't from Friuli.</li></ul>
+
+<h3>The small print</h3>
 <table class="t"><tr><th>Word</th><th>Meaning</th></tr>
-<tr><td>Classico</td><td>The historic heart of the zone</td></tr>
-<tr><td>Superiore</td><td>Higher minimum alcohol, usually lower yields</td></tr>
-<tr><td>Riserva</td><td>Longer minimum aging</td></tr>
+<tr><td>Classico</td><td>The historic heart of the zone. Never a style, except that <em>metodo classico</em> on a sparkling wine means it fermented in the bottle</td></tr>
+<tr><td>Superiore</td><td>A little more alcohol and a lower yield. Sometimes it's simply part of the DOCG's name</td></tr>
+<tr><td>Riserva</td><td>Kept longer: sixty-two months in Barolo, twenty-four in Chianti Classico, a good deal less for some whites</td></tr>
 <tr><td>Vigna</td><td>A single named vineyard</td></tr>
 <tr><td>MGA, UGA</td><td>An officially named area inside the zone, as in Barolo and Chianti Classico</td></tr>
 <tr><td>Passito</td><td>Made from dried grapes</td></tr></table>
 
-
-<p>These words have legal definitions that differ from one appellation to another, which is a common source of error. <em>Riserva</em> in Barolo means sixty-two months of aging; in Chianti Classico, twenty-four; in a white wine it may mean one year. <em>Superiore</em> usually means half a degree or a degree more alcohol and a lower yield, but in some zones it is the name of the DOCG itself. <em>Classico</em> always refers to a delimited historic area and never to a style or a method, with one exception worth knowing: <em>metodo classico</em> on a sparkling wine means bottle fermentation and has nothing to do with geography.</p>
-
 <h3>From the grape's side</h3>
+<p>When you think you've got them, cover the right-hand column.</p>
 <table class="t"><tr><th>Grape</th><th>Its DOCGs</th></tr>
-<tr><td>Nebbiolo</td><td>Barolo, Barbaresco, Roero, Gattinara, Ghemme, Valtellina Superiore, Sforzato</td></tr>
-<tr><td>Sangiovese</td><td>Brunello, Chianti, Chianti Classico, Vino Nobile, Carmignano, Morellino, Montecucco</td></tr>
+<tr><td>Nebbiolo</td><td>Barolo, Barbaresco, Roero, Gattinara, Ghemme, Terre Alfieri, Valtellina Superiore, Sforzato</td></tr>
+<tr><td>Sangiovese</td><td>Brunello, Chianti, Chianti Classico, Vino Nobile, Carmignano, Morellino, Montecucco, Torgiano Rosso Riserva</td></tr>
 <tr><td>Aglianico</td><td>Taurasi, Aglianico del Taburno, Aglianico del Vulture Superiore</td></tr>
+<tr><td>Montepulciano</td><td>Colline Teramane, Casauria, Tullum Rosso, Conero, Offida Rosso</td></tr>
 <tr><td>Barbera</td><td>Barbera d'Asti, Nizza, Barbera del Monferrato Superiore</td></tr>
 <tr><td>Dolcetto</td><td>Dogliani, Diano d'Alba, Ovada</td></tr>
-<tr><td>Montepulciano</td><td>Colline Teramane, Conero, Offida Rosso</td></tr>
+<tr><td>Garganega</td><td>Soave Superiore, Recioto di Soave, Recioto di Gambellara</td></tr>
 <tr><td>Glera</td><td>Conegliano Valdobbiadene, Asolo</td></tr>
-<tr><td>Garganega</td><td>Soave Superiore, Recioto di Soave</td></tr>
-<tr><td>Verdicchio</td><td>Castelli di Jesi Riserva, Matelica Riserva</td></tr></table>
-
-
-<h3>Famous wines outside DOCG, and why they stay there</h3>
-<p>Fame and rank are different things. All of these are DOC: Bolgheri and Bolgheri Sassicaia, Valpolicella and Valpolicella Ripasso, Soave and Soave Classico, Prosecco (the large zone), every Lambrusco, Montepulciano d'Abruzzo, Langhe Nebbiolo, Barbera d'Alba, Trento sparkling, Vin Santo, and dry Primitivo di Manduria. Tignanello and the first Super Tuscans are IGT.</p>
-<p>The list of famous wines without the top grade has three explanations, and each says something about the system. Some zones prefer flexibility. Bolgheri's producers have never sought promotion, because the DOC already carries a higher price than most DOCGs and stricter rules would bring them nothing. Others are too large and too commercial for a tasting panel and numbered strips to be practical, as with Prosecco on the plain, which sells more than six hundred million bottles. And some wines are outside by design. The first Super Tuscans left their appellations because the rules forbade what their makers wanted to do, and many remain IGT although the rules have since changed, because the wine's name is now worth more than any grade. The same is true of several of the most admired producers of Piedmont, Friuli and Sicily, who declassify wines to keep their freedom over grapes, yields or methods.</p>
-<p>The practical lesson is to treat the grade as one piece of evidence among several. For a wine from a zone with a strong identity and strict rules, such as Barolo, Brunello or Taurasi, DOCG is a reliable sign. For a large zone, it says little. For the most ambitious estates, the absence of any grade may be a deliberate statement.</p>
-
-<h3>How to learn it</h3>
-<ol><li>First the twenty or so that appear on every wine list.</li>
-<li>Then one region at a time, north to south, saying the grape aloud with each name.</li>
-<li>Then test yourself from the grape's side, using the table above.</li></ol>
-
-<h3>A regional walk through the list</h3>
-<p>Said aloud from north to south, the list tells the story of the country. <strong>Piedmont's</strong> names are a catalogue of its hills: five for Nebbiolo, three each for Barbera and Dolcetto, two for Moscato, and single ones for local curiosities such as the aromatic red Ruchè and the white Erbaluce, which is made dry, sparkling and as a sweet passito. Alta Langa, for bottle-fermented sparkling wine from high vineyards, is the newest idea among them. <strong>Lombardy's</strong> four are two sparkling wines and two forms of mountain Nebbiolo. The <strong>Veneto's</strong> are built on its three methods: drying, in Amarone and the two Reciotos; the tank, in the two Proseccos; and hillside whites.</p>
-<p><strong>Tuscany's</strong> are nearly all Sangiovese, which makes the exceptions easy to remember: a white from San Gimignano, a sweet red from the island of Elba, and the Bordeaux blends of Suvereto on the coast. The <strong>center</strong> offers one great white grape in two zones, one very tannic red, and Montepulciano under several names. The <strong>south</strong> is Aglianico three times over, the two whites of Irpinia, and a scatter of single names: one for Basilicata, one for Calabria, one for Sicily, one for Sardinia. The thinness of the list in the south, compared with the quality of what is grown there, is the clearest sign that the grade measures organization more than merit, and that the map will continue to change.</p>
-
-<h3>The DOCGs most often examined</h3>
-<p>Of the seventy-odd DOCGs, perhaps two dozen account for most examination questions and most wine-list entries, and they are worth knowing with their grape, their region and one fact each. In <strong>Piedmont</strong>: Barolo and Barbaresco, both Nebbiolo, the first with longer minimum aging; Roero, Nebbiolo and Arneis on sandy soils north of the Tanaro; Gattinara and Ghemme, Nebbiolo in the far north, often blended with local grapes; Gavi, from Cortese; Asti and Moscato d'Asti, sweet sparkling and semi-sparkling Muscat; and Barbera d'Asti and Nizza for Barbera. In <strong>Lombardy</strong>: Franciacorta, bottle-fermented sparkling wine from the Champagne grapes and Pinot Blanc; and Valtellina Superiore and Sforzato, Nebbiolo on Alpine terraces, the latter from dried grapes. In the <strong>Veneto</strong>: Amarone and Recioto della Valpolicella, from dried grapes; Soave Superiore and Recioto di Soave; and Conegliano Valdobbiadene Prosecco Superiore, with its hillside cru of Cartizze.</p>
-<p>In <strong>Tuscany</strong>: Chianti and Chianti Classico, Sangiovese; Brunello di Montalcino and Vino Nobile di Montepulciano, both Sangiovese with long aging; Carmignano, historically blended with Cabernet; Morellino di Scansano in the Maremma; and Vernaccia di San Gimignano, the region's only white DOCG. In <strong>Umbria</strong>: Montefalco Sagrantino, one of the most tannic wines in the world. In the <strong>Marche</strong>: the Riserva wines of Verdicchio and Conero. In <strong>Abruzzo</strong>: Montepulciano d'Abruzzo Colline Teramane. In <strong>Campania</strong>: Taurasi, Aglianico; and Fiano di Avellino and Greco di Tufo, the two great whites of the south. In <strong>Basilicata</strong>: Aglianico del Vulture Superiore, on volcanic soil. In <strong>Sicily</strong>: Cerasuolo di Vittoria, a blend of Nero d'Avola and Frappato, the island's only DOCG. In <strong>Sardinia</strong>: Vermentino di Gallura.</p>
-<p>A candidate who can place these on a map, name the grape and say whether the wine is still, sparkling, sweet or dried-grape has most of what is asked.</p>
-
-<h3>Using the map on the floor</h3>
-<p>For a sommelier, the DOCG label is a starting point and never a conclusion. Its practical value lies in three things. It guarantees origin and grape, so a guest who asks for Sangiovese can be offered any of the Tuscan DOCGs with confidence. It fixes minimum aging, so a sommelier can tell a guest that a Brunello or a Barolo has already spent years in the cellar before release and how much more it may need. And it signals the wines that the market expects to find, so a list without Barolo, Brunello, Chianti Classico or Amarone will surprise many guests.</p>
-<p>Its limits are equally practical. Quality within a DOCG varies more than between some DOCGs and their neighboring DOCs, and the producer remains the best guide. Some of Italy's finest wines carry the humbler IGT or DOC, and some of its most ordinary carry the DOCG. And several DOCGs are little known outside their regions; a list that includes Ruchè di Castagnole Monferrato, Erbaluce di Caluso or Cesanese del Piglio should be accompanied by a sommelier ready to describe them, since guests will not know what to expect. The art lies in using the familiar names to win trust and the obscure ones to give the list character.</p>
+<tr><td>Raboso</td><td>Piave Malanotte, Bagnoli Friularo</td></tr>
+<tr><td>Verdicchio</td><td>Castelli di Jesi Riserva, Matelica Riserva</td></tr>
+<tr><td>Sweet ones</td><td>Asti, Canelli, Brachetto d'Acqui, Moscato di Scanzo, the three Reciotos, Ramandolo, Picolit, Cannellino, Elba Aleatico, Primitivo Dolce Naturale</td></tr></table>
+<p>Do the twenty or so that are on every list first. Then go down the country a region at a time, and say them aloud, with the grape. They're good names to say.</p>
 `,
 floor:`<p>DOCG matching items are classic Certified/Advanced fodder: "Which grape is used for Taurasi?" "Which DOCG is the only one in Sicily?" Drill them in the Matching room.</p>`,
 analyst:`<p>The Italian Wine Scholar Unit 1 covers the north and Unit 2 the center and south; both test DOCGs, grapes and styles at this depth.</p>`,

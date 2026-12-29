@@ -68,7 +68,7 @@ const BANK = [
 ["r10b",1,"Which Port style is aged longest in cask, developing nutty colour?","Tawny with an indication of age",["Ruby Reserve","Vintage Port","Late Bottled Vintage"],"Oxidative cask ageing turns the colour tawny."],
 ["r5c",1,"Châteauneuf-du-Pape is located in:","the southern Rhône",["the northern Rhône","Provence","Beaujolais"],"Near Avignon; Grenache-led blends."],
 ["r8b",1,"A label reads \"Rías Baixas\". The wine is most likely:","a dry white from Albariño",["a red from Tempranillo","a sweet fortified wine","a sparkling rosé"],"Galician coastal DO for Albariño."],
-["r7c",2,"Montalbano, Colline Pisane and Colli Aretini are subzones of:","Chianti DOCG",["Chianti Classico DOCG","Vino Nobile di Montepulciano DOCG","Morellino di Scansano DOCG"],"Chianti has seven subzones including Rùfina and Colli Senesi; Chianti Classico is separate."],
+["r7c",2,"Montalbano, Colline Pisane and Colli Aretini are subzones of:","Chianti DOCG",["Chianti Classico DOCG","Vino Nobile di Montepulciano DOCG","Morellino di Scansano DOCG"],"Chianti has eight subzones including Rùfina and Colli Senesi; Chianti Classico is separate."],
 ["r5c",2,"The lead grape of Gigondas is:","Grenache",["Syrah","Mourvèdre","Carignan"],"Gigondas reds are Grenache-dominant."],
 ["s5",2,"A bottle costs you $24. Your target bottle cost is 25%. What is the list price?","$96",["$30","$72","$120"],"Price = cost ÷ cost% = 24 ÷ 0.25."],
 ["s5",2,"A bottle costs $20, yields 5 glasses, and your pour-cost target is 25%. What is the glass price?","$16",["$4","$20","$10"],"Cost per glass $4 ÷ 0.25 = $16."],
