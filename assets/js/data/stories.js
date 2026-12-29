@@ -15,6 +15,7 @@ const STORY_SHELVES = [
     ["r7d", "The man who gave up being clever", "Josko Gravner had the best cellar in Friuli. He flew to California in 1987 to see the future, and came home low.", "Italy"]
   ]],
   ["Disasters", "And what somebody planted afterward.", [
+    ["r8", "The old vines nobody could afford to replace", "Spain has more vineyard than any country on earth, and has torn out nearly half of it since 1980. What was left is why people are excited.", "Spain"],
     ["r4d", "The night a mountain fell on Savoie", "November 1248. For generations nobody went near the rubble. Then somebody tried a vine in it.", "France"],
     ["r13", "The six ends of California", "An insect, an act of Congress, the same insect again, smoke. Each time somebody walked out and planted something better.", "United States"],
     ["r2c", "Skiing on a Grand Cru", "By the winter of 1956 there was so little left of Chablis that people say they skied down the best of it.", "France"],
@@ -34,11 +35,10 @@ const STORY_SHELVES = [
     ["r14", "Three men who were told they were wrong", "A geologist with a flood nobody believed in, a boy with three thousand cuttings, and a Ukrainian washing dishes.", "United States"],
     ["r4b", "One river, two rocks", "Two bottles from the same bank of the same river, the same grape, and your friend will swear they're different.", "France"],
     ["r7c", "How high, on what, and who said so", "Three questions that open nearly every bottle in Tuscany, and then over the mountains to where the lunch is just as good.", "Italy"],
-    ["r1c", "The Bordeaux nobody shows you", "Woods, Romanesque churches, a dog in the yard, and a grower who drives his own tractor.", "France"],
+    ["r1c", "The Bordeaux nobody shows you", "Woods, Romanesque churches, growers who drive their own tractors, and Merlot at a fraction of the famous price.", "France"],
     ["f13", "Can you taste the rock?", "Everyone says so. Geologists have spent thirty years checking.", "Everywhere"]
   ]],
   ["You're invited", "Pull up a chair.", [
-    ["r8", "Sunday lunch in Haro", "You were told two o'clock. At a quarter past three you sit down, and Fermín and his niece start arguing.", "Spain"],
     ["r12b", "Nine toasts at a Georgian table", "You don't sip. You wait for the tamada to stand up and say what you're drinking to.", "Georgia and the East"],
     ["r12c", "Awkward questions about Austria", "The ones people ask at a table of eight, with a short answer for the table and a long one for you.", "Austria, Hungary, Greece"],
     ["r15b", "The very quiet, very white room", "A day at an Australian wine show, tasting blind, class by class. Only the stewards know what anything is.", "Australia and New Zealand"],
