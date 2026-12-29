@@ -178,7 +178,7 @@
   },
   {
    "lesson": "r14b",
-   "text": "280 established AVAs</b> (154 in California) as of August 2026",
+   "text": "281 established AVAs</b> (154 in California) as of August 2026",
    "checked": "2026-12-28",
    "months": 12,
    "source": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas"
@@ -192,17 +192,17 @@
   },
   {
    "lesson": "r14b",
-   "text": "About 985 wineries",
-   "checked": "",
+   "text": "There are 985 wineries",
+   "checked": "2026-12-28",
    "months": 12,
-   "source": ""
+   "source": "https://www.washingtonwine.org/fast-facts/"
   },
   {
    "lesson": "r13b",
-   "text": "seventeen nested sub-AVAs",
-   "checked": "",
+   "text": "That's all seventeen",
+   "checked": "2026-12-28",
    "months": 24,
-   "source": ""
+   "source": "https://en.wikipedia.org/wiki/Calistoga_AVA"
   },
   {
    "lesson": "r7e",
@@ -367,8 +367,8 @@
   },
   {
    "lesson": "h2",
-   "text": "There are now 280, more than half of them in California",
-   "checked": "2026-11-13",
+   "text": "There are now 281, more than half of them in California",
+   "checked": "2026-12-28",
    "months": 12,
    "source": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/established-avas"
   },
@@ -826,6 +826,41 @@
    "checked": "2026-12-28",
    "months": 12,
    "source": "https://atlatszo.ro/en/english/flavescence-doree-hungarys-austria-romania/"
+  },
+  {
+   "lesson": "r13b",
+   "text": "something like 2.3 million tons",
+   "checked": "2026-12-28",
+   "months": 5,
+   "source": "https://www.meininger.de/en/insights/changing-playbook-grape-growers"
+  },
+  {
+   "lesson": "r13b",
+   "text": "it left 439,000",
+   "checked": "2026-12-28",
+   "months": 10,
+   "source": "https://www.vinetur.com/en/20261020109351/california-lost-8-of-its-wine-grape-vineyard-acreage-in-a-year-report-finds.html"
+  },
+  {
+   "lesson": "r13b",
+   "text": "this December somebody proposed another",
+   "checked": "2026-12-28",
+   "months": 9,
+   "source": "https://www.federalregister.gov/documents/2026/12/16/2026-25563/proposed-establishment-of-the-pocket-peak-viticultural-area"
+  },
+  {
+   "lesson": "r14b",
+   "text": "you can't get any of this at the moment",
+   "checked": "2026-12-28",
+   "months": 2,
+   "source": "https://www.dripcapital.com/resources/blog/us-import-ban-canadian-goods"
+  },
+  {
+   "lesson": "r14b",
+   "text": "there are about thirty-five thousand now",
+   "checked": "2026-12-28",
+   "months": 12,
+   "source": "https://www.washingtonwine.org/fast-facts/"
   }
  ]
 }
