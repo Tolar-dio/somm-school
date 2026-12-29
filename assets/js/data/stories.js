@@ -77,7 +77,7 @@ const STORY_SHELVES = [
   ]],
   ["The grapes", "Meet them one at a time.", [
     ["g1", "The white grapes, from loudest to quietest", "One you could name across a room, one that was found in a rosebush, one that lived for a century under the wrong name, and one you've drunk without knowing.", "Everywhere"],
-    ["g2", "The red grapes, skin first", "The juice of nearly every red grape is clear. Everything else is skin.", "Everywhere"],
+    ["g2", "The red grapes: dye, leather and time", "A dyer's color and a tanner's grip, and what they do to each other in the dark.", "Everywhere"],
     ["g3", "The ones that never left home", "Thirty grapes run the world. These are some of the others.", "Everywhere"],
     ["g4", "One vine, six names", "Aliases, love affairs, foundlings, and how a red grape can turn white.", "Everywhere"]
   ]],
