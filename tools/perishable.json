@@ -584,10 +584,10 @@
   },
   {
    "lesson": "r15c",
-   "text": "the producing area was 42,520 hectares",
-   "checked": "2026-11-13",
-   "months": 36,
-   "source": "NZ Winegrowers vineyard register 2025"
+   "text": "Now there are 43,322 hectares, and 30,206 of them are Sauvignon Blanc",
+   "checked": "2026-12-29",
+   "months": 12,
+   "source": "https://www.nzwine.com/media/5fzng52v/vineyard-report-2026-final.pdf"
   },
   {
    "lesson": "r15",
@@ -861,6 +861,34 @@
    "checked": "2026-12-28",
    "months": 12,
    "source": "https://www.washingtonwine.org/fast-facts/"
+  },
+  {
+   "lesson": "r15b",
+   "text": "The national crush was 1.27 million tonnes, the smallest since 2000",
+   "checked": "2026-12-29",
+   "months": 9,
+   "source": "https://wineaustralia.com/getmedia/416ecb9f-3c52-46b3-b069-fd12cc18d84e/MI_VintageReport2026_summary_F.pdf"
+  },
+  {
+   "lesson": "r15b",
+   "text": "most of the lower valley's inside it now",
+   "checked": "2026-12-29",
+   "months": 18,
+   "source": "https://www.thedrinksbusiness.com/2026/05/phoenix-rising-how-yarra-valley-found-its-feet-amidst-phylloxera/"
+  },
+  {
+   "lesson": "r15c",
+   "text": "In 2026 <strong>Marlborough</strong> had 31,603 hectares in production, 73 percent",
+   "checked": "2026-12-29",
+   "months": 12,
+   "source": "https://www.nzwine.com/media/5fzng52v/vineyard-report-2026-final.pdf"
+  },
+  {
+   "lesson": "r15c",
+   "text": "the harvest was 440,000, fifteen percent down",
+   "checked": "2026-12-29",
+   "months": 9,
+   "source": "https://www.nzwine.com/en/media/nzw-annual-report/"
   }
  ]
 }
