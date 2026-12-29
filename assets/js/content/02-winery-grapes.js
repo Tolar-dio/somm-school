@@ -523,7 +523,7 @@ body:`
 
 <h3>They'll outlive you</h3>
 <p>Sugar keeps things. A dry white's mostly had enough by the time it's ten. A Sauternes at ten is a child. They go from gold to amber to something like strong tea, and the fruit turns to caramel and dried orange, and, strangely, they seem to get less sweet. It's all still there. It just stops being the main thing about them. It's a wine for people who don't mind waiting, or for a baby who's just been born.</p>
-<p>And don't be shy with the glass. <strong>Two or three ounces</strong>, in a proper wineglass and not a thimble, and have it with something salty. Blue cheese is best. Then think about the crates. It's a hundred kilos, five or six people with scissors, a month of fog, and it came to twenty bottles, and you're having some of one of them on a Tuesday.</p>
+<p>And don't be shy with the glass. <strong>Two or three ounces</strong>, in a proper wineglass and not a thimble, and have it with something salty. Blue cheese is best. Then think about the crates. It's a hundred kilos, five or six people with scissors, a month of fog, and it came to twenty bottles, and you're having a glass out of one of them.</p>
 <div class="fine"><p><b>Pouring it.</b></p><ul><li><b>Pour:</b> 2 to 3 oz, in a small white-wine glass, not a thimble.</li>
 <li><b>Temperature:</b> sweet whites and Fino well chilled; Tawny lightly chilled; Vintage Port at cool room temperature.</li>
 <li><b>Once opened:</b> Fino and Manzanilla last days, because the flor that protected them is gone; Vintage Port a day or two; LBV and Tawny some weeks; Madeira months. The more oxygen a wine has already met, the less a little more can harm it.</li>
