@@ -147,7 +147,7 @@ APXF["es-islas-canarias"] = ci({
   src: ["Pliego de condiciones DOP Islas Canarias (Ministry of Agriculture copy)", "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/islas_canarias_2021_07_27.pdf"],
   amended: "Version published by the Ministry in July 2021",
   facts: [["Zone", "All the Canary Islands"], ["Grapes", "Canary natives (Listán Blanco, Malvasía Volcánica, Listán Negro and others) plus Tempranillo and other listed grapes"], ["Minimum alcohol", "White and rosé 10%; red 11.5%; sparkling 10%; liqueur 15% (17.5% total); overripe 15% (17% total)"], ["Red", "At least 85% red grapes"], ["Yields", "15,000 kg/ha (111 hl/ha); at most 74 l per 100 kg"]],
-  place: "Volcanic, light, permeable, slightly acidic soils across all the islands, cooled by the humid north-east trade winds; phylloxera-free, ungrafted vines.",
+  place: "Volcanic, light, permeable, slightly acidic soils across all the islands, cooled by the humid north-east trade winds; ungrafted vines. Phylloxera was first found in 2025, on Tenerife only.",
   rules: "It overlaps the island DOs, so a wine can carry either name; many leading Tenerife producers use it for cross-island blends.",
   history: "Created in 2011 to give a quality umbrella to the whole archipelago.",
   glass: "Varies by island: smoky Listán, aromatic Malvasía.",

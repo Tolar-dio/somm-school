@@ -19,7 +19,7 @@ WINES.push(
 );
 Object.assign(BUY, {
 champ:["Non-vintage Brut Champagne","Pol Roger, Billecart-Salmon, Bollinger, Pierre Péters","$45-80"],
-cava:["Cava Reserva or Gran Reserva","Gramona, Recaredo (Corpinnat), Raventós i Blanc, Juvé & Camps","$18-40"],
+cava:["Cava Reserva or Gran Reserva","Gramona, Recaredo, Juvé & Camps (all now Corpinnat), Raventós i Blanc","$18-40"],
 prosec:["Conegliano Valdobbiadene Prosecco Superiore (Extra Dry)","Nino Franco, Bisol, Adami","$18-30"],
 asti:["Moscato d'Asti","Vietti Cascinetta, Saracco, Paolo Saracco","$15-25"],
 saut:["Sauternes or Barsac (half bottle is fine)","Château Doisy-Daëne, Château Coutet, Château Suduiraut","$25-70"],

@@ -234,10 +234,10 @@
   },
   {
    "lesson": "r8c",
-   "text": "19 wineries in 2025",
-   "checked": "",
-   "months": 12,
-   "source": ""
+   "text": "24 wineries by October 2026",
+   "checked": "2026-12-28",
+   "months": 6,
+   "source": "https://www.elespanol.com/invertia/empresas/distribucion/20261012/corpinnat-pesca-nueva-bodega-do-cava-rompe-tregua-espumoso/1003744414441_0.html"
   },
   {
    "lesson": "r1c",
@@ -707,6 +707,20 @@
    "checked": "2026-12-28",
    "months": 12,
    "source": ""
+  },
+  {
+   "lesson": "r8b",
+   "text": "The other islands had no cases as of late 2026",
+   "checked": "2026-12-28",
+   "months": 6,
+   "source": "https://www.eldiario.es/canariasahora/eldiario-agricola/agricultura/canarias-prospecciones-filoxera-cuatro-positivos-tenerife-2026_1_13389446.html"
+  },
+  {
+   "lesson": "r8c",
+   "text": "Nothing had been approved by the end of 2026",
+   "checked": "2026-12-28",
+   "months": 6,
+   "source": "https://www.riberadelduero.es/"
   }
  ]
 }

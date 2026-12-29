@@ -35,5 +35,5 @@ APXF["es-cava"] = pe({
   history: "Josep Raventós made the first Catalan traditional-method wine in 1872. The name 'Cava' (cellar) replaced 'champaña' after a 1970s agreement with France; the DO was created in 1986 when Spain joined the EEC. Departures by leading producers (Raventós i Blanc in 2012, the Corpinnat group in 2019) pushed the DO to add zones and the organic Guarda Superior tier.",
   glass: "Citrus, green apple, almond, light toast; Gran Reserva and Paraje Calificado add brioche, dried fruit and nuttiness with fine, persistent mousse.",
   exam: "Traditional method; 9 months minimum, Reserva 18, Gran Reserva 30, Paraje Calificado 36; Macabeo, Xarel·lo, Parellada; four zones.",
-  producers: ["Codorníu", "Freixenet", "Juvé & Camps", "Agustí Torelló Mata", "Alta Alella", "Pere Ventura", "Bodegas Bilbaínas", "Vilarnau"]
+  producers: ["Codorníu", "Freixenet", "Juvé & Camps (now Corpinnat)", "Agustí Torelló Mata", "Alta Alella", "Pere Ventura", "Bodegas Bilbaínas", "Vilarnau"]
 });
