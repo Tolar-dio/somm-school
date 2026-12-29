@@ -90,7 +90,7 @@ body:`
 <tr><td>Lemnos, Rhodes, Kefalonia</td><td>Muscat of Lemnos (Muscat of Alexandria); Rhodes (white Athiri, red Mandilaria); Kefalonia's Robola and Mavrodaphne.</td></tr></table>
 
 <h3>Ρ, rho: Ρετσίνα, Retsina</h3>
-<p>White wine, or pink, with bits of resin from the <b>Aleppo pine</b> put into the vat while it ferments and taken out afterward. It isn't an appellation, because it's a recipe and not a place, and the law calls it a <strong>Traditional Appellation</strong>. It's generally <b>Savatiano</b>, from round Athens, the most planted grape in Greece. It was bad for so long that people think it's supposed to be. There are now careful growers who use good old vines and very little resin, and the wine smells of pine and thyme and lemon. With fried fish, or anything that has a lot of garlic in it, nothing else does as well.</p>
+<p>White wine, or pink, with bits of resin from the <b>Aleppo pine</b> put into the vat while it ferments and taken out afterward. It isn't an appellation, because it's a recipe and not a place, and the law calls it a <strong>Traditional Appellation</strong>. It's generally <b>Savatiano</b>, from round Athens, the most planted grape in Greece. It was bad for so long that people think it's supposed to be. There are now careful growers who use good old vines and very little resin, and the wine smells of pine and thyme and lemon. With fried fish, or anything that has a lot of garlic in it, it does very well.</p>
 <p><strong>Ραψάνη, Rapsani</strong>, is under the same letter. The vines go up the side of Mount Olympus. It's three red grapes in about equal parts, <b>Xinomavro</b>, <b>Krassato</b> and <b>Stavroto</b>, so if the gods drink red that's presumably what they have.</p>
 
 <h3>Σ, sigma: Σάμος, Samos</h3>

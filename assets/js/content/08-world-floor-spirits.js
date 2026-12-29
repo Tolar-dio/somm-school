@@ -97,7 +97,7 @@ body:`
 <tr><td>Fino Sherry or Jura whites</td><td>Georgian amber wine</td></tr>
 <tr><td>Fendant with fondue</td><td>Any Vaud Chasselas</td></tr></table>
 <p>The other is to tell them something true, and short. That it was made in a jar in the ground. That it came through the lines in a truck. You've about fifteen seconds before the bread arrives. Leave them wanting to ask.</p>
-<p>Taste before you buy, always. These places are uneven, one grower to the next and one year to the next, and a good importer who specializes is worth more than any book. But it's strong stuff for not very much money. There's nothing like amber wine with a walnut sauce, and nothing better than Saperavi with lamb off the fire.</p>
+<p>Taste before you buy, always. These places are uneven, one grower to the next and one year to the next, and a good importer who specializes is worth more than any book. But it's strong stuff for not very much money. Try amber wine with a walnut sauce, and Saperavi with lamb off the fire.</p>
 <p>Then the tamada looks round to see that no one's glass is empty. The last toast is for a safe road home.</p>
 `,
 floor:`<p>Georgian amber wine and Lebanese reds are excellent "story" bottles. Keep one or two for adventurous guests; they pair beautifully with Middle Eastern and grilled food.</p>`,
