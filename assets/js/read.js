@@ -44,7 +44,7 @@ function storyBody(l) {
   const fold = (el, label) => { const d = document.createElement("details"); d.className = "aside"; const s = document.createElement("summary"); s.textContent = label; el.replaceWith(d); d.append(s, el); };
   R.querySelectorAll(".glance").forEach(e => { const h = e.querySelector("h4"); if (h) h.remove(); fold(e, "The bare facts"); });
   R.querySelectorAll(".fine").forEach(e => { const b = e.querySelector("b,strong"); fold(e, "A side road" + (b ? ": " + b.textContent.trim().replace(/[.:]$/, "").replace(/^(The|A|An) (?=[a-z])/, m => m.toLowerCase()) : "")); });
-  R.querySelectorAll("table").forEach(e => { if (e.closest("details")) return; e.className = "t"; const th = [...e.querySelectorAll("tr:first-child th")].map(x => x.textContent.trim()).filter(Boolean); fold(e, "A table: " + (th.length ? th.join(", ").toLowerCase() : "the details")); });
+  R.querySelectorAll("table").forEach(e => { e.className = "t"; if (e.closest("details")) return; const th = [...e.querySelectorAll("tr:first-child th")].map(x => x.textContent.trim()).filter(Boolean); fold(e, "A table: " + (th.length ? th.join(", ").toLowerCase() : "the details")); });
   return t.innerHTML.replace(/<table class="t">/g, '<div class="tw"><table class="t">').replace(/<\/table>/g, "</table></div>");
 }
 function nextStories(s) {

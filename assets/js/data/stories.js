@@ -62,12 +62,12 @@ const STORY_SHELVES = [
     ["r17b", "The other date on the bottle", "Some South African labels tell you the year the vines went in. It turns out to be the history of the country.", "South Africa and Canada"]
   ]],
   ["How on earth do they do that", "The making of it, when you're curious.", [
-    ["f4", "A year in the life of a vine", "Wine is made once a year, by a plant, following rules of its own.", "Everywhere"],
+    ["f4", "The vine has no interest in wine", "It wants a tree to climb and a bird to eat its fruit. A year in the vineyard is somebody standing in the way of that.", "Everywhere"],
     ["f5", "Last Tuesday and your grandfather", "Ask a grower about the weather and then about the climate. You'll get two different people.", "Everywhere"],
     ["f6", "Guessing for people not yet born", "Plant a vineyard well and it outlives you. So who are you planting it for?", "Everywhere"],
     ["f7", "One bunch of grapes, three colors", "White, red and pink are three answers to the same question.", "Everywhere"],
-    ["f8", "What a barrel does all winter", "Forests, fire, a little air, and why some Chardonnay tastes of butter.", "Everywhere"],
-    ["f9", "How the bubbles got in", "It's yeast in a closed room, with nowhere to go.", "Everywhere"],
+    ["f8", "The life of an oak", "From an acorn in about 1820 to a flowerpot outside a restaurant. There's some wine in the middle.", "Everywhere"],
+    ["f9", "A list of things that went wrong", "It fizzed. It exploded. It was full of mud. Put the troubles in order and you've got Champagne.", "Everywhere"],
     ["sp1", "Why Champagne is so fussy", "Behind nearly every rule is a small, cold, chalky place without quite enough sun.", "France"],
     ["f10", "Rot, frost and brandy", "Every sweet wine exists because something stopped the yeast. Here are the culprits.", "Everywhere"],
     ["fo1", "The man with the chalk", "He sniffs, thinks, and marks the cask. With that he's decided how the wine will live.", "Spain"],
