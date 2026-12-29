@@ -640,8 +640,8 @@
   },
   {
    "lesson": "v4",
-   "text": "about 227 million hectoliters",
-   "checked": "2026-11-13",
+   "text": "then about 227 million in 2025",
+   "checked": "2026-12-29",
    "months": 12,
    "source": "https://www.oiv.int/sites/default/files/documents/OIV-State_of_the_World_Wine_Sector_in_2025.pdf"
   },
@@ -994,6 +994,27 @@
    "checked": "2026-12-29",
    "months": 12,
    "source": "https://spanishwinelover.com/the-race-to-save-campo-de-borja-s-old-vine-garnacha"
+  },
+  {
+   "lesson": "v4",
+   "text": "about 225 million is the first guess for 2026",
+   "checked": "2026-12-29",
+   "months": 5,
+   "source": "https://www.oiv.int/press/oiv-releases-2026-world-wine-production-first-estimates"
+  },
+  {
+   "lesson": "v4",
+   "text": "below 420 grams by the end of 2026",
+   "checked": "2026-12-29",
+   "months": 1,
+   "source": "https://swroundtable.org/"
+  },
+  {
+   "lesson": "v4",
+   "text": "about three quarters of a normal crop",
+   "checked": "2026-12-29",
+   "months": 6,
+   "source": "https://www.wine-searcher.com/vintage-2026-burgundy"
   }
  ]
 }

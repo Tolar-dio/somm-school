@@ -138,7 +138,7 @@ body:`
 <h3>Sémillon, five years and over</h3>
 <p>This class catches everybody once. You smell toast, honey, a bit of beeswax, and you write "oak." There isn't any. It's from the <strong>Hunter Valley</strong>, north of Sydney, where it's subtropical and has no business growing wine at all. They're saved by a bank of cloud that comes in off the sea in the afternoons, and by picking at ten or eleven percent, before the storms. In its first year it tastes of almost nothing. <b>Tyrrell's Vat 1</b> and <b>Mount Pleasant Lovedale</b> are held back for five years or so before they're sold, because nobody would believe it otherwise.</p>
 <ul><li><b>Hunter Valley</b>: Australia's oldest region in continuous production; Sémillon (Tyrrell's Vat 1, Mount Pleasant Lovedale) and medium-bodied, earthy Shiraz.</li>
-<li><b>Orange</b> (high, cool, volcanic), <b>Mudgee</b>, <b>Canberra District</b> (Clonakilla's Shiraz-Viognier), <b>Hilltops</b>, <b>Tumbarumba</b> (sparkling base).</li>
+<li><b>Orange</b> (high, cool, volcanic), <b>Mudgee</b>, <b>Canberra District</b> (Clonakilla's Shiraz-Viognier), <b>Hilltops</b>, <b>Tumbarumba</b> (Chardonnay, much of it for the big companies' best bottles).</li>
 <li><b>Riverina</b>: bulk, but also De Bortoli <b>Noble One</b> botrytis Sémillon.</li>
 <li><b>Queensland</b>: Granite Belt, high-altitude.</li></ul>
 

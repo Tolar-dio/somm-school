@@ -3,7 +3,7 @@
 const STORY_SHELVES = [
   ["The long view", "Where it all came from.", [
     ["h1", "Eight thousand years of looking for something to put it in", "A jar with a dancing man on it, a cave full of graves, a bottle nobody meant to invent. The whole history of wine, told by what it was kept in.", "Everywhere"],
-    ["v4", "The bet every vineyard made", "Each great region is a wager, placed centuries ago, that the weather would stay about where it was. It hasn't.", "Everywhere"]
+    ["v4", "The summer they beat 1556", "Beaune has written down the date of its harvest since 1354. One year stood out for four and a half centuries, and in August 2026 it fell.", "Everywhere"]
   ]],
   ["Quarrels", "Families, neighbors, governments. Wine is mostly people disagreeing.", [
     ["r5c", "The mayor who banned flying saucers", "In 1954 no spacecraft of any nationality was to land in Châteauneuf-du-Pape. The decree still stands. They've always been particular about who gets on the hill.", "France"],
