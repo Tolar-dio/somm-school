@@ -79,7 +79,7 @@ const STORY_SHELVES = [
     ["g1", "The white grapes, from loudest to quietest", "One you could name across a room, one that was found in a rosebush, one that lived for a century under the wrong name, and one you've drunk without knowing.", "Everywhere"],
     ["g2", "The red grapes: dye, leather and time", "A dyer's color and a tanner's grip, and what they do to each other in the dark.", "Everywhere"],
     ["g3", "The ones that never left home", "An ad in the paper, two sermons, an illegal vineyard, and a grape that was down to its last vine.", "Everywhere"],
-    ["g4", "One vine, six names", "Aliases, love affairs, foundlings, and how a red grape can turn white.", "Everywhere"]
+    ["g4", "One vine, six names", "Wrong labels, a missing mother in Brittany, a breeder who was mistaken, and how a red grape turns white.", "Everywhere"]
   ]],
   ["Other bottles", "It isn't all grapes.", [
     ["b1", "Catching what boils first", "Every spirit begins as something you wouldn't want to drink.", "Everywhere"],
