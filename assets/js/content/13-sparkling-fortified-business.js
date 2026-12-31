@@ -1,135 +1,59 @@
 // ===== CURRICULUM PART 13: Sparkling & fortified (D4/D5 depth), business (D2), liqueurs =====
-L.push({id:"sp1", unit:"F3", title:"Deep Dive: Champagne and Traditional-Method Production", mins:22,
-summary:"Why a cold, chalky district at the limit of ripening became the model for sparkling wine: its ground, its borders and the riots that drew them, growers against houses, the reserve system, pressing rules, house style, and how the other traditional-method regions differ.",
+L.push({id:"sp1", unit:"F3", title:"Deep Dive: Champagne and Traditional-Method Production", mins:17,
+summary:"The rules of Champagne one at a time, from who may use the name to how much you may squeeze, with the reason behind each: the cold, the ground, or somebody who once cheated.",
 body:` 
-<p>The rules of Champagne go on for a long time, and at first they look like fuss. Pick by hand. Press so much and no more. Wait so many months, and then, if you want the better word on the label, wait longer. Behind nearly every one of them is a small, cold, chalky district with not quite enough sun, and people who had learned to make allowances.</p>
-<p>There's a quarrel in there as well. The growers own most of the land and the houses sell most of the wine, an arrangement that led to riots in 1911 and has led to a great many meetings since. Get the cold, the chalk and the quarrel straight and the rulebook almost writes itself. At the end we'll go and see what happens when other people, with better weather and no such history, use the same method.</p>
+<p>In April 2023, at a plant in Ypres, in Belgium, 2,352 cans of American beer were opened, poured away and crushed. There was nothing the matter with it. It was Miller High Life, and it said on the can that it was the Champagne of Beers, as it has said one way or another since 1906. It had been on its way to somebody in Germany. The people who asked for it to be done sit in an office in Épernay, and they sent out a statement afterwards to say that the cans had been recycled.</p>
+<p>You may think that's a bit much. A good many things about Champagne are a bit much. You can't pick with a machine. You can't press more than so many liters out of so many kilos. You can't plant the rows too far apart, or bottle before New Year's Day, or sell before the bottle has lain in the cellar for fifteen months, or bring in as many grapes as your vines have grown. No other wine is so hedged about. But there's hardly one of those rules that hasn't got a reason behind it, and generally it's one of three. It's cold there. The ground's peculiar. Or somebody once cheated.</p>
+<p>So here they are, one at a time, with what's behind them.</p>
 
-<h3>Where it is, and why that matters</h3>
-<p>Champagne lies about 150 kilometers east of Paris, at 49 degrees north, close to the northern limit for wine grapes. Two climates meet there. Ocean air from the west brings mild temperatures and steady rain all year. The continent to the east brings sharp winters and the risk of frost in spring. The growing season was historically cool, averaging about 57.7°F (14.3°C) from the 1950s through the 1980s. In a climate like that, grapes ripen slowly and only just. They reach modest sugar and keep very high acidity.</p>
-<p>For still wine that is a handicap. For sparkling wine it is the ideal raw material, as the previous chapter explained: a thin, sharp base wine is exactly what the second fermentation needs. Champagne's fame rests on making a virtue of a marginal climate.</p>
-<p>The same marginal position explains the region's habits.</p>
-<ul><li><b>Vintages vary greatly,</b> so wines of different years are blended and stocks are held in reserve.</li>
-<li><b>Frost, hail and rot</b> can each destroy a large part of a crop. In 2021 frost and then mildew took around half of it. So the region runs a formal system of reserves, described below.</li>
-<li><b>Ripeness is never guaranteed,</b> so sugar may be added to the juice before fermentation to bring the alcohol up, and the minimum ripeness for picking is set year by year.</li></ul>
-
-<h3>Chalk</h3>
-<p>Under most of the central vineyards lies a bed of chalk hundreds of meters thick, laid down as the shells of marine organisms on the floor of a warm sea some 70 to 90 million years ago. The same bed runs under the Paris Basin and resurfaces across the Channel as the white cliffs and downs of southern England.</p>
-<p>Chalk matters for what it does with water. It is soft and full of fine pores. A cubic meter can hold 300 to 400 liters, and it gives that water up slowly, drawing it upward by capillary action as the surface dries. Rain drains through quickly, so roots never sit in water, and in a dry summer the vine can still drink from below. The vine is kept in mild, steady thirst, which restrains growth and favors ripening. Chalk is also easy to dig. The Romans quarried it for building stone, and the pits they left, along with the tunnels dug since, give the region hundreds of kilometers of cellars that hold a constant cool temperature with no machinery at all. More than a billion bottles lie in them.</p>
-<p>Two points keep the picture accurate. First, pure chalk is thin on nutrients and gives lean, high-acid, slow-maturing wine, which suits Chardonnay best. Second, not all of Champagne is chalk. The Marne valley has more clay and sand, and the southern district, the Aube, sits on a different and older rock, a limestone marl of the same kind as Chablis. About three-quarters of the region's bedrock is limestone of one sort or another.</p>
-
-<h3>The districts and their grapes</h3>
-<p>The appellation covers about 34,200 hectares in 319 villages, called crus. Three grapes account for more than 99% of it: Pinot Noir at 38%, Chardonnay at 32% and Meunier at 30%. Each has its home, and the reasons are practical.</p>
+<h3>You may only do it here</h3>
+<p>Here is about 34,200 hectares in 319 villages, 150 kilometers east of Paris, close to the northern edge of where a grape will ripen. For most of the last century it only just would. The growing season averaged about 57.7°F (14.3°C), and what came in was thin and sour, which is no good at all for a wine you mean to drink still, and exactly right for one that's going to ferment twice.</p>
+<p>Under the middle of it there's chalk, hundreds of meters thick, the shells of things that lived in a warm sea some 70 to 90 million years ago. It goes down under Paris and comes up again on the other side of the Channel as the white cliffs. It's a sponge. A cubic meter of it holds 300 to 400 liters of water and lets the vine have it slowly, and yet you can stand on it after a storm with dry feet. It's soft enough to dig with a spade, too, so there are hundreds of kilometers of cellars in it, all at the same cool temperature winter and summer, with more than a billion bottles lying in the dark.</p>
+<p>It isn't all chalk. There's clay and sand along the Marne, and the Aube, a hundred kilometers to the south, is on the older rock that you find at Chablis. The grapes have sorted themselves out accordingly. There's Pinot Noir on 38 percent of the land, Chardonnay on 32 and Meunier on 30.</p>
 <table><tr><th>District</th><th>Ground</th><th>Main grape</th><th>Why</th></tr>
 <tr><td>Montagne de Reims</td><td>Chalk under a wooded plateau; slopes facing every direction, some north</td><td>Pinot Noir</td><td>Gives structured, firm Pinot Noir; grand crus include Ambonnay, Bouzy, Verzenay and Verzy</td></tr>
 <tr><td>Vallée de la Marne</td><td>Clay, sand and marl along the river</td><td>Meunier</td><td>The valley floor is frost-prone. Meunier buds late and so escapes spring frost, and it tolerates clay</td></tr>
 <tr><td>Côte des Blancs</td><td>Pure chalk, east-facing</td><td>Chardonnay</td><td>The classic home of blanc de blancs: Cramant, Avize, Oger, Le Mesnil-sur-Oger</td></tr>
 <tr><td>Côte de Sézanne</td><td>Chalk with more clay; a little warmer</td><td>Chardonnay</td><td>Riper, softer Chardonnay</td></tr>
 <tr><td>Côte des Bar (the Aube)</td><td>Kimmeridgian marl, over 100 km to the south</td><td>Pinot Noir</td><td>Warmer and fruitier; nearly a quarter of the region's vines, and the source of much of its Pinot Noir</td></tr></table>
-<p>Four other old varieties are permitted and survive on a few hectares: Arbane, Petit Meslier, Pinot Blanc and Pinot Gris. Some growers are replanting them, partly out of curiosity and partly because Arbane and Petit Meslier keep their acidity in warm years. A disease-resistant hybrid, Voltis, has been admitted on a trial basis, the first in a major French appellation.</p>
+<p>The line round it was drawn in 1908, and it left out the Aube, and that's what the riots of 1911 were partly about. One lot of growers rioted to keep the Aube out and the other lot marched to get in. It was settled in 1927, with the Aube inside. People there have long memories, all the same, and they'll tell you that the houses in Reims, a hundred kilometers off, have never minded buying their grapes.</p>
 
-<h3>The ranking of villages</h3>
-<p>Champagne classifies whole villages, not individual vineyards as Burgundy does. The system began as a price list. From 1911 a scale called the <i>échelle des crus</i> rated each village between 80 and 100 percent, and a grower was paid that percentage of the price agreed for the year's grapes. The 17 villages rated 100% became the <b>grands crus</b>. The 42 rated 90 to 99% became the <b>premiers crus</b>.</p>
-<p>The fixed price system was dismantled around the turn of this century, and grapes are now sold by private contract, but the two titles remain on labels. They are a blunt instrument. A whole village shares one rating whatever the slope or soil of a given plot, and since most Champagne is a blend of many villages, the terms appear on a minority of bottles.</p>
-
-<h3>How the region got its borders</h3>
-<p>The name Champagne was worth money long before the law defined it, and the definition was fought over in the streets.</p>
-<p>By 1900 the houses of Reims and Épernay were selling far more wine than the local vineyards could supply, and some bought cheap wine from elsewhere in France and abroad. Meanwhile the growers were ruined by a string of disasters: phylloxera, which reached the region in the 1890s, and then a run of harvests lost to frost, hail and mildew, with almost nothing picked in 1910. A decree of 1908 drew the first boundary, around the Marne and part of the Aisne. It left out the Aube.</p>
-<p>In January 1911 growers in the Marne valley attacked the cellars of merchants accused of using outside wine, smashing barrels and pouring the wine into the streets. In April, when the government seemed ready to let the Aube back in, they rioted again around Aÿ and Épernay, burning buildings, and the army occupied the vineyards with tens of thousands of troops. The growers of the Aube marched in their turn, demanding inclusion. A compromise of June 1911 created a second-class zone for the Aube that satisfied no one.</p>
-<p>The matter was settled by the law of 22 July 1927, which fixed the boundary that applies today, with the Aube inside on equal terms. The appellation followed in 1936, among the first in France. In 1941, under German occupation, growers and houses together formed the body that still governs the region, the <b>Comité Champagne</b>, still widely known by its old initials, CIVC.</p>
-<p>The history explains two things about the present. The boundary is defended fiercely, in courts around the world, because the region learned early what happens when the name is used loosely. And the suspicion between those who grow the grapes and those who sell the wine was built into the region's institutions, which exist to manage it.</p>
-
-<h3>How Champagne became a luxury</h3>
-<p>Until the late 1600s Champagne was known for still wine, pale red and pink, sold in competition with Burgundy. The sparkle, as the last chapter described, began as an accident of the cold and became fashionable first in London and then at the French court in the early 1700s. The first firm founded to sell it, Ruinart, dates from 1729, soon after a royal decree first allowed wine to be shipped in bottle. Moët followed in 1743, and most of the famous names in the hundred years after.</p>
-<p>Three things turned a fragile curiosity into an industry in the 1800s.</p>
-<ul><li><b>Technique.</b> Riddling, the measurement of sugar, stronger bottles and better corks cut the losses from a third or more of every cellar to almost nothing.</li>
-<li><b>Merchants.</b> Champagne was built by salesmen and, unusually, by widows who inherited firms and ran them: Clicquot, Pommery, Bollinger. The widow Clicquot shipped her wine to Russia through a naval blockade in 1814 and made it the drink of that court. Travelling agents did the same in Britain and the United States.</li>
-<li><b>Branding.</b> Champagne was the first wine sold by the maker's name and not the vineyard's. A customer asked for a house, trusted it to taste the same each time, and paid for that assurance. Blending across years and villages made the promise possible.</li></ul>
-<p>The style was set by its customers. Russia wanted the wine very sweet, with far more sugar than any dessert wine today. France liked it sweet. The British preferred it dry, and from the 1870s houses began shipping dry wines for them, which they called Brut. The dry style spread over the following decades and became the standard.</p>
-<p>Production grew from a few hundred thousand bottles a year in the late 1700s to tens of millions by 1900. The twentieth century then nearly destroyed the trade. The Western Front ran through the vineyards for four years, and Reims was shelled to rubble while the population sheltered in the chalk cellars. The Russian Revolution and American Prohibition closed two of the largest markets within three years of each other, and the Depression followed. Recovery came after 1945, and with it growth that outran everything before: from about 30 million bottles in 1950 to more than 300 million by the end of the century.</p>
-
-<h3>Growers and houses</h3>
-<p>Champagne is divided between two groups who need each other and do not always agree.</p>
-<ul><li>About 16,500 <b>growers</b> farm 90% of the vineyards. Most own only a hectare or two.</li>
-<li>About 400 <b>houses</b>, the merchant firms with the famous names, ship more than 70% of the bottles and nearly nine-tenths of the exports by value. They own a small share of the land and must buy most of their grapes.</li>
-<li>About 120 <b>cooperatives</b> press and make wine for their member growers. Some sell under their own brands.</li></ul>
-<p>The grower has the grapes and the house has the market. Each year the Comité Champagne, on which both sit, negotiates the terms. The two letters before the registration number on every label say who made the wine.</p>
-<table><tr><th>Code</th><th>Stands for</th><th>Meaning</th></tr>
-<tr><td>NM</td><td>Négociant manipulant</td><td>A house that buys grapes and makes the wine. All the large brands</td></tr>
-<tr><td>RM</td><td>Récoltant manipulant</td><td>A grower who makes wine from his or her own grapes: "grower Champagne"</td></tr>
-<tr><td>CM</td><td>Coopérative de manipulation</td><td>A cooperative selling wine made from members' grapes</td></tr>
-<tr><td>RC</td><td>Récoltant coopérateur</td><td>A grower selling, under his own label, wine made by the cooperative</td></tr>
-<tr><td>SR</td><td>Société de récoltants</td><td>A group of growers, often a family, making wine together</td></tr>
-<tr><td>ND</td><td>Négociant distributeur</td><td>A merchant who buys finished bottles and labels them</td></tr>
-<tr><td>MA</td><td>Marque d'acheteur</td><td>A buyer's own brand, such as a supermarket label</td></tr></table>
-<p>The rise of grower Champagne since the 1990s changed how the region is discussed. A house blends for consistency across many villages. A grower works a few plots in one or two villages and often bottles them separately, so the wine shows a place and a year. Neither approach is better. They answer different questions, and a good list carries both.</p>
-
-<h3>Yield and the reserve</h3>
-<p>Each July, before the harvest, the Comité Champagne sets the yield that may be turned into Champagne that year. The figure is an economic decision as much as an agricultural one: it is fixed by looking at the size of the crop, the stocks in the cellars and the forecast for sales. For 2025 it was 9,000 kilograms per hectare, and for 2026 a little lower.</p>
-<p>Above that limit, a grower may pick more and set the wine aside as a personal <b>reserve</b>, up to a ceiling. The reserve wine is kept still, in tank, and cannot be sold. In a year when frost or hail cuts the crop, the Comité releases wine from the reserve to make up the shortfall. The region holds reserves equal to most of a year's harvest. The system is the reason Champagne's output and prices stay steady in a climate that would otherwise make them swing wildly, and no other major wine region has anything quite like it.</p>
-<p>Sales show why the yield matters. The region shipped about 266 million bottles in 2025, down from a peak of well over 300 million. A little under half is drunk in France. The United States, the United Kingdom and Japan are the largest export markets. When sales fall, the permitted yield falls with them.</p>
-
-<h3>In the vineyard</h3>
-<p>Vines are planted very densely, around 8,000 to the hectare, in low rows barely a meter apart. Crowding makes each vine compete and limits its crop. Only four <b>pruning systems</b> are permitted, each matched to a grape.</p>
+<h3>You may plant these and no others</h3>
+<p>There are the three, and four more that hardly anybody has: Arbane, Petit Meslier, Pinot Blanc and Pinot Gris. The first two have begun to come back, since they stay sour when it's hot. In 2022 they let in an eighth on trial, <b>Voltis</b>, which was bred to stand up to mildew and has some wild American vine a long way back in it. You may plant it on a twentieth of your land and put it in a tenth of your blend, and they'll think about it again in 2032.</p>
+<p>The rows had to be no more than a meter and a half apart. That rule stood for a hundred years. With 8,000 vines to the hectare they crowd one another, and none of them carries very much. It also means that an ordinary tractor won't fit, and you need one on stilts. In 2022, after fifteen years of trials and a tremendous row, they allowed anyone who wants to go as wide as 2.2 meters. Some say that it's to use less spray and less diesel. Others say it's to use fewer people. Both are probably true.</p>
+<p>There are four ways that you may prune, and in the villages with the best names you're kept to the ones that leave plenty of old wood on the vine. Old wood is where it stores what it needs to get through a bad spring.</p>
 <table><tr><th>System</th><th>Used for</th><th>How it works</th></tr>
 <tr><td>Taille Chablis</td><td>Mainly Chardonnay</td><td>Several long permanent arms, each ending in a short fruiting cane</td></tr>
 <tr><td>Cordon de Royat</td><td>Mainly Pinot Noir</td><td>One permanent horizontal arm with short spurs along it</td></tr>
 <tr><td>Guyot</td><td>All three, in lesser villages</td><td>One or two canes renewed each year</td></tr>
 <tr><td>Vallée de la Marne</td><td>Meunier</td><td>A cane system suited to Meunier's habit and to frost-prone sites</td></tr></table>
-<p>The two systems that keep a lot of old wood, Chablis and Cordon, are required in the best villages. Old wood stores reserves that help the vine through a hard spring.</p>
-<p><b>Hand harvesting is mandatory.</b> The reason is technical. White juice has to be taken from black grapes without color, which is possible only if the berries arrive at the press whole and unbroken. A harvesting machine shakes berries off the stems and splits them. So each autumn more than 100,000 pickers arrive for about three weeks. The opening date is set village by village and grape by grape, after sampling at hundreds of plots.</p>
-<p>The climate is changing what they pick. The average temperature of the growing season rose to about 61.9°F (16.6°C) in the first decade of this century, more than two degrees Celsius above the old norm. Harvest used to begin in late September or October. In 2003 it began in August for the first time since records started in 1822, and August harvests have recurred several times since. Grapes are riper and lower in acid than they were. So far most producers count this a gain: less added sugar is needed, dosage has come down, and poor vintages are rarer. The concern is what happens to acidity if the trend continues.</p>
+<p>One thing that the rules didn't trouble about for a long time was what you put on the ground. For a good part of the last century it was rubbish. Paris had too much of it, the growers wanted compost, and it came out by the truckload, ground up and spread between the rows. While rubbish was cabbage stalks and ashes nobody minded. Then it was plastic. They stopped it for good in the late 1990s, but if you walk in a vineyard that hasn't been plowed much you can still see it, glinting. Little bits of blue.</p>
 
-<h3>Pressing</h3>
-<p>Pressing is regulated more tightly than any other step, because the quality of the juice is fixed here. Nearly 1,900 licensed press houses are scattered through the villages so that grapes travel a short distance and arrive intact.</p>
-<p>Whole bunches go into the press. The traditional press is a wide, shallow basket, and the standard load, a <b>marc of 4,000 kg</b>, is spread thin so that the juice runs out quickly without washing over the skins. The same load may yield at most <b>2,550 liters</b>, and the juice is separated as it runs.</p>
+<h3>You may not use a machine</h3>
+<p>A harvester shakes the berries off, and they split. Two thirds of the grapes in Champagne are black and most of the wine is white, and the only way that can be done is to get the bunches to the press whole, with the color shut up inside the skins. So every year about 120,000 people come for two or three weeks with scissors.</p>
+<p>They used to come at the end of September. In 2003 it was August, for the first time, by the region's own reckoning, since 1822. Then it was August again in 2007, and 2011, and lately it has been August more often than not. The growing season is more than two degrees Celsius warmer than it was. In 2026, after a frost in spring and one heat wave on top of another in the summer, the harvest was opened on August 12, and one man in the village of Montgueux had leave to begin on the 6th because the acid was running out of his grapes while he looked at them. Nobody has ever picked so early. The rulebook had to be altered to fit. No Champagne may be stronger than 13 percent, and some of it was going to be, so for that one year they made it 15.</p>
+<p>So far it has been good for them, on the whole. The grapes are riper, they need less sugar, and there aren't the dreadful years there were. But the whole of Champagne is built on not being quite warm enough, and they're all doing the same sum.</p>
+
+<h3>You'll stop at 2,550 liters</h3>
+<p>The press holds 4,000 kilos. It's wide and shallow, so that the juice hasn't far to run and doesn't wash about over the skins. That load is called a <b>marc</b>, and you may have 2,550 liters out of it. Until 1992 it was a bit more, and they took it down.</p>
 <ul><li>The first <b>2,050 liters</b> are the <b>cuvée</b>. This juice comes from the middle of the berry's flesh, the part richest in both sugar and acid, and is the purest and longest-lived.</li>
 <li>The next <b>500 liters</b> are the <b>taille</b>. This is lower in acid, higher in minerals and color, fruitier and quicker to mature. It is useful in blends meant for early drinking, often those heavy in Meunier, and many top producers sell it off.</li>
 <li>Anything pressed after that may not become Champagne and is sent for distillation.</li></ul>
-<p>The juice is then left to settle for half a day or so, a step called <i>débourbage</i>, and the clear juice is drawn off its sediment for fermentation.</p>
+<p>There are nearly 1,900 places licensed to press, and they're scattered through the villages, so that nothing need go far on a truck. And then, because it was so often a poor year, you're allowed to put sugar in the juice before it ferments, to make up what the sun didn't do.</p>
 
-<h3>Base wine and assemblage</h3>
-<p>Most houses ferment in stainless steel, for clean, neutral wines. A minority ferment in oak, usually old barrels, for a broader, more oxidative style: Krug and Bollinger are the best-known, along with many growers. Malolactic conversion is a choice of style. Most houses carry it out for roundness. Some block it for tension, as Lanson did historically and Gosset and many growers do.</p>
-<p>In the winter the cellar master, the <i>chef de cave</i>, blends dozens or hundreds of base wines across villages, grapes and years. <b>Reserve wines</b>, older still wines kept in tank, in barrel or in a perpetual reserve, give the non-vintage its consistency. A typical non-vintage contains between a tenth and a half reserve wine.</p>
+<h3>You may mix it</h3>
+<p>Nearly everywhere else in France, the more exactly a wine comes from one spot the better it's thought to be. Here they mix villages, and grapes, and years. In the winter somebody sits down with dozens or hundreds of still wines and puts them together, and some of them may be ten years old, as every house keeps wine back. A tenth of an ordinary Brut may be this <b>reserve wine</b>, or half. It started because no single hillside could be relied on. It has turned into the thing that they're best at.</p>
+<p>And you may mix red with white. It's how most of the pink is made, with a dash of still red wine from Bouzy or somewhere like it, and it's the one French appellation of any size where you can. The European Union thought in 2009 of letting everybody do it, and the people who make rosé in Provence were so angry that it was dropped. A few still do it the harder way, by leaving the black grapes to soak for a bit, and call it <b>saignée</b>, and it's darker and tastes more of wine.</p>
 
-<h3>From tirage to disgorgement, in Champagne's terms</h3>
-<p>The steps are those of the previous chapter. The numbers below are the ones set by Champagne's rules and customs.</p>
+<h3>You'll do it in this bottle</h3>
+<p>The second fermentation has to happen in the bottle, and generally it's the one you buy. You mayn't start until January 1, when the wine's had time to finish the first.</p>
 <ul><li><b>Liqueur de tirage:</b> about <b>24 g/L</b> of sugar, selected yeast, nutrients and riddling aids produce about 6 atmospheres and about 1.2 to 1.5% extra alcohol. Bottling may not begin before the January after harvest.</li>
 <li><b>Prise de mousse:</b> the second fermentation, in bottle, under crown cap (or cork and staple for some prestige wines), in cellars at around 50 to 54°F, over several weeks.</li>
 <li><b>Sur lattes:</b> bottles rest stacked on their sides. The minimum is 12 months on lees and 15 months in total for non-vintage, and <b>36 months</b> for vintage. Good houses go much longer: three years for a non-vintage and seven to ten for a prestige wine are common.</li>
 <li><b>Remuage:</b> by hand on pupitres, or now usually by gyropalette in about a week.</li>
 <li><b>Dégorgement:</b> <i>à la glace</i>, with the neck frozen, or rarely <i>à la volée</i>, by hand without freezing.</li>
 <li><b>Dosage:</b> the liqueur d'expédition sets the sweetness, followed by corking, wiring and a rest before sale.</li></ul>
-<p>Why set minimums longer than Europe's general nine months? Because the wine needs it. A high-acid base wine from a cold climate is hard and thin at a year old. Time on lees is what rounds it, and the long minimums are the region's protection against its own wine being sold too young.</p>
-
-<h3>Styles, and the still wines</h3>
-<ul><li><b>Non-vintage</b> is the bulk of production and the test of a house.</li>
-<li><b>Vintage</b> wines come from a single good year and show its character.</li>
-<li><b>Prestige cuvées</b> are each house's best wine, usually vintage-dated, from its best vineyards, with the longest aging.</li>
-<li><b>Blanc de blancs</b> and <b>blanc de noirs</b> are defined by grape color.</li>
-<li><b>Rosé</b> is made in two ways. Most is rosé <b>by assemblage</b>: a little still red wine from Champagne is blended into the white base wine before bottling, which gives exact and repeatable color. A few are made by <i>saignée</i>, a brief soak of black grapes on their skins, which gives a deeper, more vinous wine.</li></ul>
-<p>The region also makes a little still wine. <b>Coteaux Champenois</b> can be red, white or rosé, and the reds, from villages such as Bouzy, are light and sharp in a cool year and increasingly good in warm ones. <b>Rosé des Riceys</b>, from the Aube, is a rare still rosé of Pinot Noir.</p>
-
-<h3>House style: reading the choices</h3>
-<p>Every decision described so far is a dial, and a house's style is the setting of all of them together. Knowing the dials lets you predict the taste from the technical sheet, and it makes a dull sheet of paper surprisingly good reading.</p>
-<table><tr><th>Decision</th><th>One way</th><th>The other way</th></tr>
-<tr><td>Grape balance</td><td>Chardonnay-led: lean, citrus, chalky, slow to open</td><td>Pinot-led: broad, red-fruited, more body</td></tr>
-<tr><td>Fermentation vessel</td><td>Steel: clean, precise, fresh</td><td>Oak: broader, spicy, nutty, more oxidative</td></tr>
-<tr><td>Malolactic conversion</td><td>Carried out: round, creamy</td><td>Blocked: sharp, tense, long-lived</td></tr>
-<tr><td>Reserve wine</td><td>Little: fresh, shows the base year</td><td>Much, and old: depth, honey, dried fruit</td></tr>
-<tr><td>Time on lees</td><td>Near the minimum: fruit first</td><td>Long: pastry, toast, fine texture</td></tr>
-<tr><td>Dosage</td><td>Low or none: austere, exposed</td><td>Toward 12 g/L: rounder, easier</td></tr></table>
-<p>So a house that ferments in old oak, favors Pinot Noir and uses a large share of old reserve wine will make a rich, nutty, golden wine. One that works in steel with a high share of Chardonnay and modest reserves will make a pale, taut, citrus-driven one. Both may sit side by side on a list at the same price, and the guest who dislikes one will often love the other.</p>
-
-<h3>Reading a label</h3>
-<ul><li><b>The word Champagne</b> stands alone. It is one of the few French wines not required to add "appellation contrôlée."</li>
-<li><b>The sweetness term</b>, usually Brut.</li>
-<li><b>The producer code</b>, in small print: NM, RM, CM and the rest.</li>
-<li><b>A vintage</b>, if any. With no year shown, the wine is a blend of years.</li>
-<li><b>Grand cru or premier cru</b>, if all the grapes came from villages of that rank.</li>
-<li><b>Increasingly, a back label</b> giving the base year of the blend, the share of reserve wine, the dosage in grams and the date of disgorgement. These four facts tell a trained reader most of what the wine will taste like, and their appearance on labels is the most useful change in Champagne in a generation.</li></ul>
-
-<h3>Bottle sizes</h3>
+<p>From a half bottle to a jeroboam it's done in the bottle it's sold in. The giants are usually filled from ordinary bottles at the end, as nobody can riddle a thing that weighs as much as a child.</p>
 <table><tr><th>Name</th><th>Volume</th><th>Bottles</th></tr>
 <tr><td>Half</td><td>375 ml</td><td>½</td></tr>
 <tr><td>Bottle</td><td>750 ml</td><td>1</td></tr>
@@ -140,25 +64,48 @@ body:`
 <tr><td>Salmanazar</td><td>9 L</td><td>12</td></tr>
 <tr><td>Balthazar</td><td>12 L</td><td>16</td></tr>
 <tr><td>Nebuchadnezzar</td><td>15 L</td><td>20</td></tr></table>
-<p>Magnums age best. The amount of air that gets past the closure is about the same for a magnum as for a bottle, but it is shared among twice as much wine, so the wine develops more slowly and keeps its gas longer. Half bottles age fastest, for the same reason in reverse. The very large formats are usually filled by transfer from ordinary bottles after the second fermentation, since fermenting and riddling a fifteen-liter bottle is impractical. "Late disgorged" wines rest extra years on their lees before disgorgement.</p>
+<p>A magnum's the one to have. About the same amount of air gets in round the cork as with a bottle, and there's twice as much wine for it to spoil, so it goes more slowly. A half bottle's the other way about, and wants drinking.</p>
 
-<h3>Protecting the name</h3>
-<p>Champagne guards its name more aggressively than any other wine region, and the Comité Champagne keeps lawyers at work on it around the world. The principle is that Champagne is a place and cannot be a style.</p>
-<ul><li>Within Europe, other sparkling wines have been forbidden to use even the phrase <i>méthode champenoise</i> since 1994, which is why labels say traditional method or classic method.</li>
-<li>The name has been defended against products that have nothing to do with wine, including a perfume, a yogurt and a brand of cigarettes.</li>
-<li>The United States is the main exception. It never ratified the treaty that protected the name after the First World War. Under an agreement with the European Union in 2006, American producers who were already using the word may continue to, on domestic labels with the place of origin added, and no new ones may start. This is why a few inexpensive American wines are still called Champagne.</li></ul>
+<h3>You'll wait</h3>
+<p>It was a year. In 1952 they made it three years for a wine with a vintage on it, and in 1997 they made it fifteen months for the rest, twelve of them on the yeast. Elsewhere in Europe it's nine. At a year old it's hard and green, and the yeast hasn't begun to do it any good. The rule's there to stop people who need the money.</p>
+<p>The ones who don't need it wait a great deal longer, three years for the ordinary wine, and seven or ten for the best. That's what all those cellars are for, and why there are four years of sales or more lying in them at any time, which somebody has had to pay for.</p>
 
-<h3>What a bottle costs to make</h3>
-<p>Champagne is expensive for reasons that can be counted.</p>
-<ul><li><b>Land.</b> A hectare of vines in the best villages sells for well over a million euros, the highest price for farmland in France.</li>
-<li><b>Grapes.</b> About 1.2 kilograms of grapes go into each bottle, and Champagne grapes are among the dearest in the world. The fruit alone costs more than most finished bottles of wine sell for.</li>
-<li><b>Labor.</b> Everything is picked by hand, on a tight schedule, by a temporary workforce that must be housed and fed.</li>
-<li><b>Time.</b> A house holds three to four years of sales in its cellars. The cost of financing that stock is one of the largest items in its accounts.</li>
-<li><b>Marketing.</b> The large houses spend heavily to keep the wine a symbol of celebration, and that image is part of what the customer buys.</li></ul>
-<p>The comparison with Crémant or Cava at a third of the price is therefore not like for like. The grapes cost a fraction as much, the wine is sold after one year in place of three, and nobody is paying for a century of advertising.</p>
+<h3>You won't pick as much as you've got</h3>
+<p>This is the one that surprises people. About 16,500 growers farm nine tenths of the vines, and about 400 houses sell more than 70 percent of the bottles, and every July the two sides meet and decide how much there's going to be. They look at what's in the cellars and guess what they'll sell. For 2025 it was 9,000 kilograms per hectare. For 2026 it was 8,800, the fourth cut running. The region shipped about 266 million bottles in 2025, and there had been years with well over 300 million.</p>
+<p>If your vines have more than that on them you may bring in some of the extra, up to a point, and it's kept as still wine, and you can't sell it. It's your <b>reserve</b>. Then when the frost comes they let you have it out again. In 2021 frost and mildew took about half the crop, and in 2026 what was picked came to about 7,000 kilos a hectare, well short of what they'd been told they could have. Hardly any other wine region in the world has a savings account.</p>
 
-<h3>The traditional method around the world</h3>
-<p>The method travels. The climate and the rules do not, and the differences in the glass follow from those.</p>
+<h3>You'll say who you are</h3>
+<p>There are two small letters on every label, next to a number.</p>
+<table><tr><th>Code</th><th>Stands for</th><th>Meaning</th></tr>
+<tr><td>NM</td><td>Négociant manipulant</td><td>A house that buys grapes and makes the wine. All the large brands</td></tr>
+<tr><td>RM</td><td>Récoltant manipulant</td><td>A grower who makes wine from his or her own grapes: "grower Champagne"</td></tr>
+<tr><td>CM</td><td>Coopérative de manipulation</td><td>A cooperative selling wine made from members' grapes</td></tr>
+<tr><td>RC</td><td>Récoltant coopérateur</td><td>A grower selling, under his own label, wine made by the cooperative</td></tr>
+<tr><td>SR</td><td>Société de récoltants</td><td>A group of growers, often a family, making wine together</td></tr>
+<tr><td>ND</td><td>Négociant distributeur</td><td>A merchant who buys finished bottles and labels them</td></tr>
+<tr><td>MA</td><td>Marque d'acheteur</td><td>A buyer's own brand, such as a supermarket label</td></tr></table>
+<p>The village may be on it too. In 1911, after the riots, they drew up a list with a percentage for every village, and that was the share of the full price that your grapes would fetch. Eleven of them got a hundred. The one at the bottom got 22.55, and you wonder who was the man who worked out the last two figures. Later on nobody was put below 80. The fixed prices have gone, but the ones on 100 percent, 17 of them by the end, are still the <b>grands crus</b>, and the 42 from 90 to 99 are the <b>premiers crus</b>. It's the whole village that has the title, the good slope and the bad one and the bit behind the football field.</p>
+<p>What you needn't put is the most useful thing, and more and more of them do. Look on the back for which harvest it's mostly from, how much reserve wine there is, how many grams of sugar, and what month the yeast came out. With those four you can tell pretty well what it'll taste like.</p>
+<table><tr><th>Decision</th><th>One way</th><th>The other way</th></tr>
+<tr><td>Grape balance</td><td>Chardonnay-led: lean, citrus, chalky, slow to open</td><td>Pinot-led: broad, red-fruited, more body</td></tr>
+<tr><td>Fermentation vessel</td><td>Steel: clean, precise, fresh</td><td>Oak: broader, spicy, nutty, more oxidative</td></tr>
+<tr><td>Malolactic conversion</td><td>Carried out: round, creamy</td><td>Blocked: sharp, tense, long-lived</td></tr>
+<tr><td>Reserve wine</td><td>Little: fresh, shows the base year</td><td>Much, and old: depth, honey, dried fruit</td></tr>
+<tr><td>Time on lees</td><td>Near the minimum: fruit first</td><td>Long: pastry, toast, fine texture</td></tr>
+<tr><td>Dosage</td><td>Low or none: austere, exposed</td><td>Toward 12 g/L: rounder, easier</td></tr></table>
+<div class="fine"><p><b>The words on the front.</b> <b>Non-vintage</b> is most of what's made, and it's what a house should be judged on. <b>Vintage</b> is from one good year. A <b>prestige cuvée</b> is the best they can do, usually with a year on it. <b>Blanc de blancs</b> is from white grapes and <b>blanc de noirs</b> from black. "Late disgorged" has been left on the yeast for years longer than it need have been. The word Champagne is enough by itself: it's one of the few French wines that needn't say that it's an appellation. They make some still wine too, called <b>Coteaux Champenois</b>, which is mostly red, from Bouzy and places like that, light and sharp, and better than it was since the summers got hot. <b>Rosé des Riceys</b> is a still pink one from the Aube, and it's rare.</p></div>
+
+<h3>And nobody else may use the name</h3>
+<p>They've been going to court about it since 1843, when it was some people in Touraine. In 1984 it was a cigarette. In 1987 it was a mineral water. There was a bubble bath. In 1993 Yves Saint Laurent brought out a perfume called Champagne, and a court in Paris stopped it, and in the end it had to be called Yvresse. In 2002 it was a Swedish yogurt that said it had the taste of Champagne. Since 1994 nobody else in Europe may even say <i>méthode champenoise</i>, and that's why you see "traditional method" on everything.</p>
+<p>It's easy to see the point of it. By 1900 there was a good deal more Champagne being sold than there were grapes in Champagne, and the growers starved. But there's a village in Switzerland, in the canton of Vaud, with about seven hundred people in it and some vineyards, and it's called Champagne. They made a still white wine there and put the name of the village on it. At the end of the 1990s the Swiss government was negotiating with Brussels, and what it wanted, as they tell it in the village, was landing rights for Swissair, and it gave the name away. From 2004 they had to call the wine something else. They'd been selling 110,000 bottles a year, and it went down to 32,000. They have been back to court several times. In 2021 they lost, and in 2022 they lost again.</p>
+<p>The great exception is the United States, which never ratified the treaty that was meant to settle it after the First World War. In 2006 it was agreed that any American firm already using the word could keep it, for sale at home, as long as it says California or wherever it is, and that no new ones could start. So there's still some very cheap Champagne about, with a plastic stopper.</p>
+
+<h3>What it all costs</h3>
+<p>You can add it up. A hectare in one of the good villages is well over a million euros, and no farmland in France is dearer. There's about 1.2 kilos of fruit in a bottle, and that by itself costs more than most bottles of wine do with the wine in them. Then there are the 120,000 people to feed and put to bed. There's all that stock to be paid for. And there's the advertising, which is a part of what you're buying, whether you like it or not. It wouldn't be the same if it hadn't been poured over so many racing drivers.</p>
+<p>So when somebody says that a Crémant's just as good at a third of the price, he may be right. It hasn't cost a third as much through anybody's cleverness, though. They pay less for the grapes and they don't wait.</p>
+
+<h3>The same thing without the rules</h3>
+<p>Anyone can use the method, and what you find is that each place has written itself a rulebook of its own, and has looked over its shoulder at this one while doing it.</p>
 <table><tr><th>Wine</th><th>Main grapes</th><th>Minimum lees aging (base level)</th></tr>
 <tr><td>Champagne NV</td><td>Chardonnay, Pinot Noir, Meunier</td><td>12 months (15 total)</td></tr>
 <tr><td>Crémant (French regions)</td><td>Local grapes</td><td>9 months</td></tr>
@@ -167,17 +114,14 @@ body:`
 <tr><td>Trento DOC</td><td>Chardonnay, Pinot Nero</td><td>15 months</td></tr>
 <tr><td>Cap Classique</td><td>Chardonnay, Pinot Noir</td><td>12 months</td></tr>
 <tr><td>English sparkling</td><td>Chardonnay, Pinot Noir, Meunier</td><td>Varies by scheme</td></tr></table>
-<p><b>Crémant.</b> Eight French regions make it, with Alsace the largest (40.8 million bottles in 2025), followed by the Loire and Burgundy. The rules borrow Champagne's logic: hand picking, whole-bunch pressing with a limit on juice, and bottle fermentation. The grapes are each region's own, so Crémant d'Alsace leans on Pinot Blanc, Crémant de Loire on Chenin Blanc, and Crémant de Bourgogne on Chardonnay and Pinot Noir. With nine months on lees, most taste of fruit more than of yeast, and they cost a third of the price.</p>
-<p><b>Cava.</b> Spain's traditional-method wine was first made in 1872 at Codorníu, in Sant Sadurní d'Anoia in the Penedès, west of Barcelona, where nearly all of it still comes from. The climate is Mediterranean, so the grapes are local varieties that hold acidity in the heat. Xarel·lo is the backbone, with an earthy, herbal character that makes Cava recognizable. Because the fruit is riper and lower in acid than Champagne's, Cava is softer and broader. A reform that took effect from 2020 created tiers by aging: Cava de Guarda at nine months, and Guarda Superior for Reserva, Gran Reserva and the single-estate Paraje Calificado, with stricter yields and organic farming. Some leading estates left the appellation in 2019 to form their own group, Corpinnat, in protest at the low price and image of basic Cava.</p>
-<p><b>Franciacorta.</b> Lombardy's wine comes from hills south of Lake Iseo and is a recent creation, dating from the 1960s. It set out to match Champagne and wrote stricter rules: 18 months on lees for the basic wine, against Champagne's 12. The climate is warmer, so the wines are riper and rounder, with less bite. <b>Satèn</b> is its own invention: white grapes only, at lower pressure, with at least 24 months on lees, giving a soft, creamy wine.</p>
-<p><b>Trento DOC.</b> In the mountains of Trentino, Giulio Ferrari began making sparkling wine in 1902 after training in Champagne. Altitude does here what latitude does in France: vineyards high on the valley sides give grapes with firm acidity despite the southern sun.</p>
-<p><b>Cap Classique.</b> South Africa's version began in 1971 and is mostly Chardonnay and Pinot Noir from cooler sites. The minimum time on lees was raised to 12 months in 2021.</p>
-<p><b>England.</b> The chalk of the South Downs is the same formation as Champagne's, and the climate is like Champagne's of fifty years ago: marginal, cool, high in acid. Serious production began around 1990, and the best wines now stand comparison with Champagne, with a sharper, more apple-like acidity. Champagne houses have bought land there, which is the most telling verdict on the region's future. Vineyard area has grown several-fold this century.</p>
-<p><b>Elsewhere.</b> California's cooler districts, Tasmania and New Zealand all make good traditional-method wines, often from estates founded by Champagne houses from the 1970s onward.</p>
-<p>The pattern across all of them is one idea. Where the climate is cool, the wine is sharp and needs long aging to come round, and tastes of chalk, citrus and pastry. Where it is warm, the wine is ripe and ready sooner, and tastes of orchard fruit. A taster who identifies the method first and then asks how sharp the acidity is has usually narrowed the field to two or three regions.</p>
+<p><strong>Crémant</strong> comes from eight regions of France, and the rules are Champagne's with the hard parts eased: by hand, whole bunches, so much juice and no more, but nine months and not fifteen. They use what they've got. In Alsace, which makes the most (40.8 million bottles in 2025), it's largely Pinot Blanc. On the Loire it's Chenin, and in Burgundy it's Chardonnay and Pinot Noir. It tastes more of fruit than of yeast, and there's nothing wrong with that.</p>
+<p><strong>Cava</strong> has been made since 1872, when Josep Raventós of Codorníu did it at Sant Sadurní d'Anoia, outside Barcelona. It's warm there, so the grapes are local ones that keep their acid. Xarel·lo is the one that matters, and it tastes of earth and herbs. For a long time it was sold on being cheap, and it's hard to stop once you've begun. In 2019 a number of the best growers walked out and set up as <b>Corpinnat</b>. The rest have since tightened things up, with nine months for the plain wine, which is called Cava de Guarda, and 18 for Reserva and 30 for Gran Reserva, and those have to come from lower yields and organic grapes.</p>
+<p><strong>Franciacorta</strong>, in the hills below Lake Iseo in Lombardy, has only existed since the 1960s, and it set out to be stricter than Champagne. Champagne said twelve months on the yeast, so they said 18. It's warmer and it tastes it. <b>Satèn</b>, white grapes only, with less gas and 24 months, is an idea of their own, and it's as soft as it sounds. In the mountains at <strong>Trento</strong> they do with height what the French do with latitude. Giulio Ferrari went to Champagne to learn how, and came home and started in 1902.</p>
+<p>South Africa calls it <strong>Cap Classique</strong>. It began in 1971, and the minimum went up to twelve months in 2021. There's good stuff in California, Tasmania and New Zealand, often from places that the Champagne houses themselves set up, starting in the 1970s.</p>
+<p>And there's <strong>England</strong>. It's the same chalk, having gone under the Channel and come up the other side, and the weather's what Champagne had fifty years ago. They only began in earnest about 1990. The wine's as sharp as an apple, and some of it's very good indeed. Some of the Champagne houses have bought land there. They haven't said it's because they're worried.</p>
 `,
 floor:`<p>Serve vintage and prestige Champagne in a white wine glass, not a flute, and not too cold (around 48-52°F) so its complexity shows. Magnums are the best value for a table of six or more.</p>`,
-analyst:`<p>D4 questions: explain the role of reserve wines; compare cuvée and taille; explain how lees aging changes a wine; compare the production rules of Champagne, Cava and Franciacorta.</p>`,
+analyst:`<p>For any rule, give the number and then the reason; the reason is where the marks are. Two uses of the word reserve get confused: a house's <b>reserve wines</b> go into the blend, while a grower's <b>reserve</b> is crop above the limit, held until the Comité releases it. D4 questions: explain the role of reserve wines; compare cuvée and taille; explain how lees aging changes a wine; compare the production rules of Champagne, Cava and Franciacorta.</p>`,
 terms:[["Marc","A 4,000 kg load of grapes pressed in Champagne."],["Cuvée / taille","First 2,050 L and next 500 L of juice from a marc."],["Prise de mousse","Second fermentation creating bubbles in bottle."],["Sur lattes","Bottles aging horizontally on their lees."],["Gyropalette","Machine for automated riddling."],["Comité Champagne","Champagne's interprofessional body (CIVC)."]],
 quiz:[
 [2,"From a 4,000 kg marc, the cuvée is the first:","2,050 liters",["500 liters","2,550 liters","1,000 liters"],"The taille is the next 500 L."],

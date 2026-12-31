@@ -325,7 +325,7 @@
   },
   {
    "lesson": "sp1",
-   "text": "About 16,500 <b>growers</b> farm 90% of the vineyards",
+   "text": "About 16,500 growers farm nine tenths of the vines",
    "checked": "2026-11-13",
    "months": 24,
    "source": "https://www.champagne.fr/en/find-out-more/champagne-at-a-glance"
@@ -1029,6 +1029,20 @@
    "checked": "2026-12-29",
    "months": 12,
    "source": "https://www.vinetur.com/en/20261123111707/champagne-producers-rework-vineyards-to-protect-the-regions-signature-style.html"
+  },
+  {
+   "lesson": "sp1",
+   "text": "the harvest was opened on August 12",
+   "checked": "2026-12-30",
+   "months": 12,
+   "source": "https://www.vinetur.com/en/20260916107220/champagne-recorded-its-earliest-harvest-in-modern-history-following-a-ripening-surge-from-45-to-83-in-a-week.html"
+  },
+  {
+   "lesson": "sp1",
+   "text": "For 2026 it was 8,800, the fourth cut running",
+   "checked": "2026-12-30",
+   "months": 12,
+   "source": "https://harpers.co.uk/news/fullstory.php/aid/36166/Champagne_announces_yield_adjustment_for_2026_harvest_.html"
   }
  ]
 }

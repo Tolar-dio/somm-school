@@ -68,7 +68,7 @@ const STORY_SHELVES = [
     ["f7", "One bunch of grapes, three colors", "A truck of black grapes backs up at seven in the morning. By next year it's a white wine, a pink one and a red one.", "Everywhere"],
     ["f8", "The life of an oak", "From an acorn in about 1820 to a flowerpot outside a restaurant. There's some wine in the middle.", "Everywhere"],
     ["f9", "A list of things that went wrong", "It fizzed. It exploded. It was full of mud. Put the troubles in order and you've got Champagne.", "Everywhere"],
-    ["sp1", "Why Champagne is so fussy", "Behind nearly every rule is a small, cold, chalky place without quite enough sun.", "France"],
+    ["sp1", "Why Champagne is so fussy", "Every rule has a reason: it was cold, the ground was peculiar, or somebody once cheated.", "France"],
     ["f10", "Rot, frost and brandy", "Start with a hundred kilos of grapes. See how many bottles are left once somebody's made it sweet.", "Everywhere"],
     ["fo1", "The man with the chalk", "He sniffs, thinks, and marks the cask. With that he's decided how the wine will live.", "Spain"],
     ["fo2", "The sweet cousins nobody visits", "Left out in the sun in glass jars till it tastes of walnuts. The nearest thing in wine to Christmas pudding.", "Everywhere"],
