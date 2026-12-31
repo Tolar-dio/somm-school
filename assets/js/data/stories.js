@@ -70,7 +70,7 @@ const STORY_SHELVES = [
     ["f9", "A list of things that went wrong", "It fizzed. It exploded. It was full of mud. Put the troubles in order and you've got Champagne.", "Everywhere"],
     ["sp1", "Why Champagne is so fussy", "Every rule has a reason: it was cold, the ground was peculiar, or somebody once cheated.", "France"],
     ["f10", "Rot, frost and brandy", "Start with a hundred kilos of grapes. See how many bottles are left once somebody's made it sweet.", "Everywhere"],
-    ["fo1", "The man with the chalk", "He sniffs, thinks, and marks the cask. With that he's decided how the wine will live.", "Spain"],
+    ["fo1", "What everybody knew about Sherry", "It has to be fortified. It hasn't got a year. It'll keep for ever. Then somebody checked.", "Spain"],
     ["fo2", "The sweet cousins nobody visits", "Left out in the sun in glass jars till it tastes of walnuts. The nearest thing in wine to Christmas pudding.", "Everywhere"],
     ["f12", "The argument in the wine bar", "It began with a chemist who trained his nose with the perfumers of Grasse. Then came the bars, the mouse, and the quarrel. A fair hearing for both sides.", "Everywhere"],
     ["f14", "How long is a rosé?", "No time at all, two hours, eight, twenty. You can make every pink wine in the world with a watch.", "Everywhere"]
