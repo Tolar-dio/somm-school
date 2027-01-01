@@ -591,7 +591,7 @@ body:`
 <p>It isn't only Japan. They make good malt in Taiwan now, and in India and Tasmania and Wales. <b>Canadian</b>'s mostly a light whisky with a little of something stronger in, and they call it rye, out of habit, whether there's any rye in it or not.</p>
 
 <h3>Whether older is better</h3>
-<p>Older's dearer. Some of it evaporates every year, and somebody's had to pay for the shed. But a barrel doesn't know when to stop. There's a time when it's had the harshness taken off and picked up what it needs, and after that it begins to taste of the barrel, and then of nothing else. In Scotland that might be twelve years or twenty-five. In Kentucky, where it's far hotter in the summer, it might be eight. In Taiwan it might be five. Once it's in glass nothing happens to it at all. A twelve-year-old that your grandfather bought is a twelve-year-old.</p>
+<p>Older's dearer. Some of it evaporates every year, and somebody's had to pay for the shed. But a barrel doesn't know when to stop. There's a time when it's had the harshness taken off and picked up what it needs, and after that it begins to taste of the barrel, and then of nothing else. In Scotland that might be twelve years or twenty-five. In Kentucky, where it's far hotter in the summer, it might be eight. In Taiwan it might be five. Once it's in glass it isn't getting any older. A twelve-year-old that your grandfather bought is a twelve-year-old.</p>
 
 <h3>Water</h3>
 <p>This is the one that ends in blows. There are people who'll tell you that putting water in a good malt is a crime. They'll generally be drinking it at forty percent, and it came off the still at seventy.</p>

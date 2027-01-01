@@ -82,7 +82,7 @@ const STORY_SHELVES = [
     ["g4", "One vine, six names", "Wrong labels, a missing mother in Brittany, a breeder who was mistaken, and how a red grape turns white.", "Everywhere"]
   ]],
   ["Other bottles", "It isn't all grapes.", [
-    ["b1", "Catching what boils first", "Every spirit begins as something you wouldn't want to drink.", "Everywhere"],
+    ["b1", "Catching what boils first", "Some of what's in the pot can fly. The rest has to be put in afterward.", "Everywhere"],
     ["b4", "Grain, fire and a long argument", "What there is to know about whisky fits in a sentence. People have fallen out for life over the rest.", "Everywhere"],
     ["b5", "Thin wine, slow agave, leftover sugar", "Cognac, agave, rum and gin, and the unpromising things they started as.", "Everywhere"],
     ["b2", "Finding the key to the starch", "Grapes turn into wine by themselves. Barley and rice have to be talked into it.", "Everywhere"],
