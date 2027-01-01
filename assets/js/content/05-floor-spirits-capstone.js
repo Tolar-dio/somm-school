@@ -366,15 +366,40 @@ quiz:[
 [2, "A screwcapped white smells of struck match on opening. What is the best first response?", "Give it air, since it is likely reduction", ["Reject it as corked", "Reject it as oxidized", "Serve it colder"], "Reduction forms in the absence of oxygen and usually lifts with air."]
 ]});
 
-L.push({id:"s4", unit:"S1", title:"Food and Wine Pairing", mins:15,
-summary:"How components of food change wine, congruent and contrasting matches, finding the dominant element, flexible wines, and sequencing a meal.",
-body:`
-<p>Pairing advice is full of romance. The part that holds up is chemistry: certain components in food change how you perceive wine. Once you know what lemon or salt or sugar does to a glass of wine, you can work out most of the rest at the stove.</p>
+L.push({id:"s4", unit:"S1", title:"Food and Wine Pairing", mins:13,
+summary:"Lemon, salt, jam, soy sauce, chili, a steak and a bit of fish: what each one does to a glass of wine, and how to use that on any dinner.",
+body:` 
+<p>You can learn most of this in about twenty minutes, at the kitchen table, and it'll stay with you longer than anything you read here. You want a bottle of red with some grip to it, a young Cabernet or a Chianti, and a glass of plain dry white. Then get out a lemon, the salt, some sugar or a spoonful of jam, a bit of soy sauce, and a chili if you're brave. Have a sip of the wine. Have a little of one of the others. Have the wine again.</p>
+<p>It'll have changed. Nobody's touched it. It's the same wine, out of the same glass, and it's turned sour, or gone soft, or it's suddenly all bones. The food does far more to the wine than the wine ever does to the food, and it does it every time, and there are only about half a dozen things it does.</p>
 
+<h3>The lemon</h3>
+<p>Suck the lemon and then try the white. It was sharp before. Now it's round and a bit sweet, as if somebody had been at it. Your mouth has got used to acid, so it's stopped noticing it, and what's left is the fruit.</p>
+<p>That's why a wine that's rather too sour by itself can be just right with a salad or a plate of fried fish with lemon on it. It works against you as well. If the wine was soft to begin with, the lemon leaves it with nothing at all, and it tastes like the water that the flowers were in. So when there's vinegar or lemon or tomato about, have a wine that's at least as sharp as the food.</p>
 
-<p>The subject has two halves. The first is a small set of reliable interactions between components of food and components of wine, which can be learned in an afternoon and demonstrated with a lemon, some salt and a glass of tannic red. The second is judgment: how to apply those interactions to a real dish, with a sauce, a cooking method and several ingredients, for a real guest with preferences of their own. This chapter gives the mechanisms and then the method.</p>
+<h3>The salt</h3>
+<p>Now a pinch of salt, and then the red. It's the nearest thing there is to a trick. The bitterness goes down, and the fruit comes up, and a wine that was scratching at you lies down by the fire. In 1997 two scientists in Philadelphia, Paul Breslin and Gary Beauchamp, gave people mixtures of something bitter and something sweet, and then put salts in. It cut the bitterness much more than the sweetness. That's what salt's for. It isn't there to make things taste of salt.</p>
+<p>It makes salty food the easiest there is. Ham, olives, fries, anchovies, a hard old cheese: nearly anything will do.</p>
 
-<h3>How food changes wine</h3>
+<h3>The jam</h3>
+<p>Sugar does the opposite. Have a spoonful of jam and go back to the white, and it's like biting a coin. All the fruit's gone out of it and there's only the acid and the bitter. This is what happens to the last of the good Burgundy when the cake comes in.</p>
+<p>So the wine has to be at least as sweet as what you're eating. It's the one rule that nobody argues with. It also catches people out in the middle of dinner, because there's sugar in barbecue sauce, and in hoisin, and in a good many things that no one would call sweet.</p>
+
+<h3>The soy sauce</h3>
+<p>There's a fifth taste, the savory one, that the Japanese call <b>umami</b>. It's in soy sauce and mushrooms and ripe tomatoes and old cheese and anything that's been cured or dried or cooked for a long time. By itself it does what sugar does. It makes wine harder, and it's worst with tannin. A plain boiled mushroom can wreck a big red.</p>
+<p>You don't notice it much, and the reason is that the cook has generally put salt on. A mushroom with salt and a squeeze of lemon is a different thing altogether. If a wine and a dish are fighting, try the salt before you change the bottle. And if there's going to be a lot of it, have a wine with more fruit and less tannin. Or have <b>sake</b>, which has no tannin to go wrong.</p>
+
+<h3>The chili</h3>
+<p>That isn't a taste. It's a pain. Chili sets off the same nerve that tells you when your soup's too hot, and alcohol sets it off as well, so a wine at fifteen percent is gasoline. It makes tannin worse, and bitterness. In 2019 they tried it properly at Penn State, with seventy-two people and a spicy Bloody Mary mix without the vodka, to see what put it out. Milk was the best, and after that it was cherry Kool-Aid. Anything with bubbles did badly.</p>
+<p>No one's going to serve you Kool-Aid with your green curry. But it tells you what you want, which is something sweet and cold that isn't strong. In wine that's a <b>Riesling Kabinett</b> from the Mosel, at about eight or nine percent, with a bit of sugar in it. It might have been made for the purpose, and it's pretty certain that it wasn't.</p>
+
+<h3>The steak</h3>
+<p>Everyone knows that red wine goes with steak, and everyone's been told why: the tannin sticks to the protein and the fat, and not to you. There's a Master of Wine in California called Tim Hanni who says that that's nonsense. He says it's only the salt. Cook two bits of steak, he'd tell you, leave the salt off one of them, and see what it does to your Cabernet.</p>
+<p>It's worth doing. He's partly right, and the salt's doing more of the work than it gets credit for. But there's something in the old story as well. Breslin again, in 2012, had people sip at things that were rough and drying, like tea, over and over, and found that the roughness builds up, sip by sip. Fat does the reverse, it makes your mouth slippery. Have one and then the other and they pull each other back to the middle. It would explain the wine with the steak, and also the ginger with the sushi, and the pickle in the sandwich. And when they gave cheese to people at Davis before red wine, the wine was less rough, every time.</p>
+<p>So keep the steak, and salt it.</p>
+
+<h3>The fish</h3>
+<p>Red wine with fish can be horrible, and it's a particular sort of horrible, like licking a railing that someone's gutted a mackerel on. People had put it down to the tannin. In 2009 some chemists who worked for a Japanese wine company published what had happened when they sat their tasters down with dried scallops and sixty-odd wines, and then took the wines to bits to see what the nasty ones had in common. It was <b>iron</b>. The more there was, the fishier it got. They could make a harmless wine do it by putting iron in, and cure a bad one by tying the iron up.</p>
+<p>The trouble is that you can't see it. It isn't on the label, and it varies with the place and the year. On the whole there's more in reds, but there are whites that have it and reds that don't. That's why you'll meet somebody who swears by Pinot Noir with salmon, and someone else who tried it once. They're both right. A light red, not too tannic, slightly cold, with a fish that's got some fat on it, like salmon or seared tuna, is a good bet. But it's a bet.</p>
 <table class="t"><tr><th>Food component</th><th>Effect on the wine</th><th>So...</th></tr>
 <tr><td>Sweetness</td><td>Wine tastes drier, more acidic, more bitter, less fruity</td><td>Wine must be at least as sweet as the food</td></tr>
 <tr><td>Umami (mushroom, aged cheese, cured meat, soy)</td><td>Same hardening effect as sweetness; tannin feels harsher</td><td>Choose low-tannin, fruity wines, or add salt/acid to the dish</td></tr>
@@ -384,18 +409,14 @@ body:`
 <tr><td>Chili heat</td><td>Amplifies alcohol burn, tannin and bitterness</td><td>Low alcohol, off-dry, fruity: Kabinett Riesling</td></tr>
 <tr><td>Fat and protein</td><td>Softens tannin</td><td>Steak with Cabernet; the classic is real</td></tr></table>
 
-
-<h3>The interactions explained</h3>
-<p>Taste is relative. The palate adapts to what it has just encountered, so each mouthful of food changes how the next sip of wine is perceived, and the effects are consistent enough to predict. <strong>Sweetness</strong> in food makes a wine seem less sweet, less fruity, more acid and more bitter. A dry wine with dessert therefore tastes thin and sour, and the rule follows that the wine should be at least as sweet as the dish. <strong>Umami</strong>, the savory taste found in mushrooms, cured meat, aged cheese, ripe tomato, soy and shellfish, has the same hardening effect, increasing the perception of bitterness and astringency, and is the hidden reason some pairings fail.</p>
-<p><strong>Salt</strong> and <strong>acid</strong> in food work in the wine's favor. Salt softens the perception of tannin and acidity and makes a wine seem fruitier and fuller, which is why a seasoned steak flatters a tannic red and why salty foods are so easy to pair. Acid in food makes a wine seem less acid, rounder and sweeter, so a sharp dressing or a squeeze of lemon can make a tart wine taste balanced, and will make a low-acid wine taste flat. A wine served with an acid dish should have acidity to match.</p>
-<p><strong>Fat and protein</strong> coat the mouth and bind with tannin, which is why tannic wines feel smoother with red meat and hard cheese, and acidity or bubbles cut through richness and refresh the palate. <strong>Chili heat</strong> is a sensation of pain, and alcohol intensifies it, as does tannin; sweetness and low alcohol calm it, so off-dry, light, aromatic whites suit spicy food. <strong>Bitterness</strong> in food adds to bitterness in wine.</p>
-<p>These effects explain the classic rules. Tannic red with beef works through protein, fat and salt. White wine with fish works because delicate flesh is overwhelmed by tannin, and because tannin with oily fish can produce a metallic taste. Sweet wine with blue cheese works because salt and sweetness set each other off.</p>
-
-<h3>Matching weight and intensity</h3>
-<p>Delicate food with delicate wine, powerful with powerful. A light sole meunière would vanish under Barossa Shiraz; a braised short rib would flatten a Muscadet.</p>
-
-
-<h3>The cooking method sets the weight</h3>
+<h3>Now look at the plate</h3>
+<p>That's all the science, or all that you need. The rest is a matter of looking at what's for dinner and seeing what's going to get to the wine first. It's hardly ever the meat. Chicken doesn't taste of much, and nor does veal, or cod. It's what has been done to it. So don't ask what goes with chicken. Ask what the loudest thing on the plate is.</p>
+<table class="t"><tr><th>Chicken with...</th><th>Pour</th></tr>
+<tr><td>Lemon and herbs</td><td>Sancerre, Vermentino</td></tr>
+<tr><td>Cream and mushrooms</td><td>Oaked Chardonnay, or red Burgundy</td></tr>
+<tr><td>Tomato and olives</td><td>Chianti, Barbera</td></tr>
+<tr><td>Barbecue sauce</td><td>Zinfandel, off-dry rosé</td></tr></table>
+<p>The next thing is how heavy it is. A piece of sole in butter would disappear under an Australian Shiraz, and you'd never find it again. A short rib that's been in the oven since breakfast would flatten a Muscadet; it wants something full and red with a few years on it. Something fried wants acid, and bubbles if you've got them, and it's a great pity that people don't drink Champagne with fried chicken more, since it's one of the best things that either of them can do.</p>
 <table class="t"><tr><th>Method</th><th>What it does</th><th>Wine direction</th></tr>
 <tr><td>Raw, steamed, poached</td><td>Delicate, clean</td><td>Light, unoaked, high acid: Muscadet, Chablis, Fino</td></tr>
 <tr><td>Sautéed, pan-roasted</td><td>Some browning and butter</td><td>Medium whites, light reds: white Burgundy, Pinot Noir</td></tr>
@@ -404,75 +425,28 @@ body:`
 <tr><td>Roasted</td><td>Caramelized, savory</td><td>Medium to full reds: Rioja, Bordeaux, Chianti Classico</td></tr>
 <tr><td>Braised, stewed</td><td>Rich, deep, soft</td><td>Full, mature reds: Barolo, Châteauneuf-du-Pape, Madiran</td></tr>
 <tr><td>Smoked, cured</td><td>Salt and smoke</td><td>Off-dry Riesling, Fino, Pinot Noir, Syrah</td></tr></table>
+<p>After that you can please yourself. You can go with what's there, an earthy Pinot with mushrooms, a nutty old Sherry with almonds. Or you can go against it, something sharp with something rich, or a sweet <b>Port</b> with a salty <b>Stilton</b>. Both work. If you do the first all evening it's like being agreed with for four hours.</p>
+<div class="fine"><p><b>The same thing in five lines.</b> How rich is it? What's the loudest thing in it, the sauce or the cooking? Is there sugar, chili, or a lot of savory in it, any of which will rule something out? Then pick the bones of the wine: acid for fat and salt, tannin for red meat with salt on, a bit of sugar for heat, bubbles for anything fried. And if there's a flavor that they might share, a herb or a mushroom or some pepper, so much the better. That's last.</p></div>
 
+<h3>What they don't know</h3>
+<p>It ought to be said that when people try to test whole matches, and not just salt and lemon, it goes to pieces. They've had panels of experts at it, and panels of ordinary people, and they don't agree with each other, or among themselves. A review of it all in 2020, by a man at Oxford who's spent his life on this kind of thing, came to the view that a good deal of it's in the head, and the same man has written elsewhere that it's as much to do with habit and price and what there is to be had as with chemistry.</p>
+<p>Some of it is simply that we aren't the same. What's bitter to one person isn't there at all for the next, and it's partly in the genes. If somebody wants a big red wine with a bit of sole, he may be tasting something that you can't. Give it to him. It's his dinner.</p>
 
-<h3>Congruent and contrasting matches</h3>
-<p>A pairing can work by similarity or by opposition. A congruent match echoes a quality of the dish in the wine: an earthy Pinot Noir with mushrooms, a nutty Amontillado with almonds, a buttery Chardonnay with lobster in butter, a peppery Syrah with pepper-crusted meat. The effect is harmony and intensification. A contrasting match sets a quality of the wine against the dish: sharp Champagne against fried food, sweet Sauternes against salty Roquefort, crisp Riesling against rich pork. The effect is balance and refreshment. Neither is better. Contrast keeps the palate lively through a meal, and a menu of nothing but rich, congruent pairings is tiring.</p>
-<p>Regional pairing, "what grows together goes together", is a third approach and a useful shortcut. The food and wine of a place have developed together over centuries, and combinations such as Sancerre with Crottin de Chavignol, the goat cheese of its own district, Muscadet with oysters, Albariño with octopus, Fino with jamón, or Chianti with bistecca are reliable because local taste has already done the selecting. The principle fails where the cuisine and the wine do not share a history.</p>
+<h3>When they've all ordered something different</h3>
+<p>There are six of you and one bottle. Someone has the steak and someone has the curry. What you want is a wine without any sharp corners: plenty of acid, not much tannin, no new oak, not too strong. There are four that people come back to, and they're <b>Champagne</b>, <b>Riesling</b>, dry or nearly, <b>Pinot Noir</b>, and a dry <b>rosé</b>. They won't be perfect with anything. They won't be rude to anybody either. The great big wines, the ones that win the medals, are marvelous with one dish and a menace at a party.</p>
+<p>If it isn't going to be wine, a dry cider is good with pork, and stout with oysters. A bone-dry <b>Fino</b>, straight out of the refrigerator, will manage olives, anchovies, artichokes, fried fish and soup, and there isn't much else that'll face all of those.</p>
 
-<h3>A five-step method for any dish</h3>
-<ol><li><b>Weigh it.</b> How rich is the dish as a whole? Match the wine's body to it.</li>
-<li><b>Find the loudest element.</b> It is usually the sauce or the cooking method, not the protein.</li>
-<li><b>Check for trouble.</b> Sweetness, chili heat, strong umami or bitterness in the dish each rule out certain wines.</li>
-<li><b>Choose the structure.</b> Acid for fat and salt; tannin for protein; sugar for heat or sweetness; bubbles for fried food.</li>
-<li><b>Add a flavor bridge</b> if one offers itself: herbs with Sauvignon Blanc, mushrooms with Pinot Noir, pepper with Syrah.</li></ol>
+<h3>People who never had any wine</h3>
+<p>The French and the Italians had centuries to get the food and the wine used to each other. Most of the world was eating very well in the meantime and drinking something else. The same half-dozen things still hold. There's only more of them at once, and louder.</p>
+<p>In <b>Japan</b> it's salt and savory and hardly any fat, so keep away from tannin and oak: Champagne, Chablis, a dry Riesling, or sake, which got there first. In <b>Thailand</b> and <b>Vietnam</b> there's lime, chili, sugar and fish sauce in one mouthful, and it wants a wine with both acid and a bit of sweetness. <b>China's</b> too big to have one answer, but off-dry whites and soft reds will go a long way, and Peking duck with Pinot Noir is as good as anything in Burgundy. <b>India</b> has chili and cream together; try rosé, or a fruity red with no oak. In <b>Mexico</b> there's corn and smoke and lime, and Grenache likes it, and so does beer.</p>
+<div class="fine"><p><b>No meat.</b> It's no different. Find the loudest thing. Mushrooms and lentils and anything earthy are happy with Pinot Noir or an old Nebbiolo. Green things like green wines, Sauvignon Blanc and Grüner Veltliner. Tomatoes want something Italian and sharp. But if someone's <b>vegan</b> they may ask you about the wine itself, and it's a fair question. It may have been cleared with egg white, or milk protein, or gelatin, or the swim bladder of a fish. Nearly all of that comes out again with the sediment, but it was there. A wine that's been cleared with <b>bentonite</b>, which is clay, or with pea protein, or not cleared at all, is all right. Some of them say so on the back.</p></div>
 
-
-<h3>One protein, four sauces</h3>
-<table class="t"><tr><th>Chicken with...</th><th>Pour</th></tr>
-<tr><td>Lemon and herbs</td><td>Sancerre, Vermentino</td></tr>
-<tr><td>Cream and mushrooms</td><td>Oaked Chardonnay, or red Burgundy</td></tr>
-<tr><td>Tomato and olives</td><td>Chianti, Barbera</td></tr>
-<tr><td>Barbecue sauce</td><td>Zinfandel, off-dry rosé</td></tr></table>
-
-
-<h3>Find the dominant element</h3>
-<p>The commonest mistake is to pair with the protein. Chicken, veal, pork and most fish are mild, and the flavor of the dish comes from elsewhere: the sauce, the seasoning, the method of cooking, the accompaniment. Poached chicken in a cream sauce wants a rounded white; the same bird roasted with herbs can take a light red; grilled with a spicy glaze it wants something off-dry and fruity. The sommelier should ask what the strongest flavor on the plate is, and how rich the dish feels, and choose the wine for that.</p>
-<p>Cooking method contributes its own flavors. Poaching and steaming add nothing and leave a dish delicate. Sautéing and roasting brown the surface and add savory, caramelized notes that welcome more body and some oak. Grilling and smoking add char and bitterness, which strong, fruity reds absorb. Braising produces deep, concentrated sauces that need wines of substance. Raw preparations call for the lightest, most precise wines.</p>
-
-<h3>Red wine with fish</h3>
-<p>The old rule has a real cause: tannic reds can taste metallic with fish, especially oily fish. The exception is just as real: low-tannin reds work with meaty or fatty fish. Pinot Noir with salmon or seared tuna, and chilled Beaujolais with grilled fish, are sound calls.</p>
-
-
-<h3>Classic pairings to know</h3>
-<p>Oysters + Muscadet or Chablis. Goat cheese + Sancerre. Foie gras + Sauternes or Tokaji. Lamb + Pauillac or Rioja. Duck + Pinot Noir. Salmon + Pinot Noir or rosé. Stilton + Vintage Port. Chocolate + Banyuls, Maury or Ruby Port. Thai or Sichuan + off-dry Riesling or Gewürztraminer. Pizza + Barbera or Chianti. Asparagus and artichoke + Grüner Veltliner or Sauvignon Blanc.</p>
-
-
-<h3>Four wines that rarely fail, and why</h3>
-<p>When a table orders six different dishes and wants one bottle, reach for Champagne, dry or off-dry Riesling, Pinot Noir or a dry rosé. Each has high acid, modest tannin and no heavy oak, which is why they are called the universal pairings.</p>
-<p>The wines that sommeliers reach for when a table has ordered very different dishes share a profile: high acidity, moderate alcohol, little or no new oak, and low or supple tannin. Acidity is the key, since it refreshes the palate and stands up to acid and salt in food, and the absence of heavy tannin, oak and alcohol removes the features that clash most often. Champagne and other dry sparkling wines, dry and off-dry Riesling, Chablis and similar unoaked whites, dry rosé, and light, fresh reds such as Pinot Noir, Gamay and Barbera all fit. The difficult wines at the table are the opposite: very tannic, very oaky, very alcoholic or very low in acid. They can be magnificent with the right dish and awkward with most others.</p>
-
-<h3>A tasting menu</h3>
-<p>Seven courses at 2.5 to 3 oz a pour is about three-quarters of a bottle per person. Plan it as an arc: sparkling to open; light whites to fuller whites; a light red, then a structured one; a sweet wine no bigger than the dessert needs. Keep alcohol modest in the first half. Offer a half-pour pairing and a non-alcoholic one built with the same logic: acid, bitterness, tannin from tea, bubbles.</p>
-
-
-<h3>Sequencing wines</h3>
-<p>The order of wines through a meal follows the adaptation of the palate. Each wine should be able to follow the one before without seeming thin, so the progression runs from light to full, from dry to sweet, from simple to complex, and usually from white to red and from young to old. A powerful wine early in a meal makes everything after it taste weak. Sweetness is saved for the end because it makes subsequent dry wines taste sour. The convention can be broken with care: a sweet wine with foie gras at the start, or a white with the cheese, provided what follows is planned to recover.</p>
-<p>With a long tasting menu the practical concerns are quantity and fatigue. Pours are small, two to three ounces, the total alcohol across the menu should be considered, and one wine can often serve two courses. Variety of style keeps attention: a run of six still dry whites is less interesting than a sequence that includes sparkling, an aromatic wine, something oxidative such as a dry Sherry, a light red served cool, and a sweet wine.</p>
-
-<h3>Beyond wine</h3>
-<ul><li><b>Sake</b> has no tannin, low acid and plenty of amino acids, so it flatters umami: sushi, mushrooms, aged cheese, even oysters.</li>
-<li><b>Beer:</b> stout with oysters and chocolate; saison with cheese and roast chicken; wheat beer with salads and shellfish. Very hoppy beers sharpen chili heat.</li>
-<li><b>Cider</b> with pork, washed-rind cheese and crêpes.</li>
-<li><b>Fino and Manzanilla</b> are the sommelier's secret: bone dry and savory, they handle olives, anchovies, fried fish, artichokes and soup.</li></ul>
-
-
-<h3>Selling it</h3>
-<p>The CMS service exam asks you to choose a pairing and explain it, then recommend a wine naming <b>region, producer and vintage</b>. A good formula: name the wine, give one reason tied to the dish, describe how it tastes in guest language. "With the halibut in beurre blanc I'd pour the 2022 Domaine Roulot Bourgogne Blanc: enough richness for the butter sauce, and the acidity keeps every bite fresh."</p>
-
-
-<h3>The guest decides</h3>
-<p>Pairing is advice, and the guest's preference is the governing fact. Sensitivity to bitterness, sweetness and acidity varies greatly between people, for reasons that are partly genetic, and a combination one person finds perfect another finds unpleasant. A guest who wants a big red with a delicate fish should be given it, perhaps with a quiet suggestion of an alternative, and never a correction. The principles in this chapter are most useful when a guest asks for guidance, when a menu is being designed, and when the sommelier needs to explain a recommendation in a sentence: this wine has the acidity to cut the richness, or the sweetness to match the dessert, or the weight to stand up to the sauce. Guests trust a reason more than an assertion.</p>
-
-<h3>Pairing with world cuisines</h3>
-<p>Many restaurant menus draw on cuisines that developed without wine, and the principles of pairing apply with particular force there. <strong>Japanese</strong> food, built on umami, salt and delicate flavors, suits wines with acidity, low tannin and little oak: Champagne, Chablis, dry Riesling, Grüner Veltliner, light Pinot Noir and, above all, sake. <strong>Chinese</strong> cooking varies by region; the sweet-and-sour, spicy and fermented flavors of many dishes suit off-dry Riesling, Gewürztraminer, fruity reds with soft tannin and sparkling wine, and a Peking duck takes Pinot Noir. <strong>Indian</strong> food, with chili, spice and often cream, calls for off-dry whites, aromatic varieties, rosé and soft, fruity reds; tannic, oaky reds clash with the spice. <strong>Thai</strong> and <strong>Vietnamese</strong> food, with chili, lime, fish sauce and herbs, suits off-dry Riesling, Sauvignon Blanc and Grüner Veltliner. <strong>Mexican</strong> food, with chili, lime, corn and smoke, suits fruity reds, Zinfandel and Grenache, aromatic whites, and beer.</p>
-<p>The common thread is that chili, umami, sweetness and acidity in these cuisines are often stronger than in European cooking, which raises the stakes. Wines with high acidity, low tannin, moderate alcohol, some residual sugar where there is heat, and little oak succeed most often.</p>
-
-<h3>Pairing with vegetarian and vegan dishes</h3>
-<p>Vegetarian dishes follow the same principles as any other: identify the dominant element and match the weight. Mushrooms and earthy vegetables suit Pinot Noir, Nebbiolo and aged reds; roasted root vegetables suit fuller whites and medium-bodied reds; green vegetables and herbs suit Sauvignon Blanc and Grüner Veltliner; tomato-based dishes suit Sangiovese and Barbera; cheese-based dishes follow the rules of cheese. Legumes and grains are neutral and take their character from the sauce. Plant-based dishes that imitate meat take the wines the meat would.</p>
-<p>For vegan guests, a sommelier should know that many wines are fined with animal products, egg white, casein from milk, gelatin or isinglass from fish, which are removed but may leave traces, and that some producers label their wines as vegan or unfined. Bentonite clay and pea protein are common vegan alternatives. A list that indicates which wines are suitable is a service to these guests.</p>
+<h3>Doing it for seven courses</h3>
+<p>You go from light to heavy, and from dry to sweet, because you can't easily go back. After a big wine a small one tastes of nothing, and after a sweet one a dry one tastes of lemon juice; you've done that with the jam. Something with bubbles first. Then the whites, then a light red, then the serious one, and the sweet one last. People break the rule, and have a sweet wine at the start with the foie gras. Then they've got to give you something in between, to let you recover.</p>
+<p>And keep them small. Seven glasses of three ounces is about <b>three-quarters of a bottle</b> each, which is more than it sounds and is a lot more than it feels like while it's going on. Six dry whites in a row would be correct, and very dull. Put a Sherry in the middle.</p>
+<p>If you've only got time for one thing, though, do the one with the salt.</p>
 `,
-floor:`<p>Practice the 20-second pitch for every Certified examinable wine. Upselling isn't pushing price; it's suggesting the wine that will make the dish better, with a range of price points.</p>`,
+floor:`<p>In the CMS service exam you choose a pairing, explain it, and recommend a wine by region, producer and vintage. Name the wine, give one reason tied to the dish, then say how it tastes: "With the halibut in beurre blanc I'd pour the 2022 Domaine Roulot Bourgogne Blanc: enough richness for the butter sauce, and the acidity keeps every bite fresh."</p><p>Practice the 20-second pitch for every Certified examinable wine. Upselling isn't pushing price; it's suggesting the wine that will make the dish better, with a range of price points.</p>`,
 analyst:`<p>WSET Level 3 LO5 expects the full table of food and wine interactions, including the effect of umami, salt, bitterness and chili. Answer pairing questions by naming the component, the effect, and the resulting choice.</p>`,
 terms:[["Umami","Savory taste; makes wine seem harder and more tannic."],["Complement","Pairing by similar flavors."],["Contrast","Pairing by opposing components (salt and sweet)."],["Flavor bridge","A shared flavor that links dish and wine, such as herbs with Sauvignon Blanc."],["Universal pairing","A wine that suits many dishes: Champagne, Riesling, Pinot Noir, dry rosé."],["Pairing flight","A set of small pours matched course by course to a menu."]],
 quiz:[

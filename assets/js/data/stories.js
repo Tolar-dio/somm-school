@@ -91,7 +91,7 @@ const STORY_SHELVES = [
   ]],
   ["Your own table", "For when there's a bottle open.", [
     ["s4", "What dinner does to the wine", "Lemon, salt, sugar, chili. The food changes the glass more than the glass changes the food.", "Everywhere"],
-    ["s9", "The cheese course, honestly", "Red wine and cheese is mostly a bad idea. Here's what isn't.", "Everywhere"],
+    ["s9", "Who says it goes with that?", "Sauternes with the fish, Champagne with the cake. The rules keep changing, and nobody's right about the cheese.", "Everywhere"],
     ["s3", "Heat, light and air", "What kills a bottle, how long an open one lasts, and whether the glass matters.", "Everywhere"]
   ]]
 ];
